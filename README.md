@@ -24,9 +24,11 @@ V1 會繼續發佈，直到 V2 取代它。設計見 [docs/Design.zh-TW.md](docs
 
 ```bash
 tools/fetch_stats.sh                                         # 下載統計包（stats.lock）
+tools/fetch_libchewing_lm.sh                                 # 取得 libchewing 的語言模型（混入 30%）
 # 或在有語料的機器上重新計數：CORPUS_ROOT=../ChiaKey-Lexicon/tmp tools/count_corpus.sh data/counts
 ./build.sh k10s3                                             # -> out/k10s3.db
-eval/score.sh k10s3                                          # 各測試集答對句數
+eval/score.sh k10s3                                          # 各測試集答對句數（dev 切分）
+python3 eval/compare.py NEW k10s3                            # 兩個建置逐句比較，McNemar 檢定
 ```
 
 做成套件：ChiaKey 的 `Scripts/make-dev-lexicon-v2.sh`。
@@ -36,12 +38,12 @@ eval/score.sh k10s3                                          # 各測試集答�
 | 路徑 | 內容 |
 |---|---|
 | `build.sh` | 建置；預設即採用的設定 k10s3 |
-| `tools/` | 建置各步驟、計數、讀音工具 |
+| `tools/` | 建置各步驟、計數、讀音、libchewing 匯入工具 |
+| `crates/segment/` | 重新計數用的斷詞程式（Rust） |
 | `sources/` | 詞與讀音、引擎用的表、熱詞、讀音補充、異體字、人工 bigram；各檔授權見 [sources/README.md](sources/README.md) |
 | `corpus/local/` | 語料清單與爬蟲（不進版控） |
 | `eval/` | 評分；`probe.tsv` 是公開的探測句，其他測試集在 ChiaKey 的 `tmp/` |
 | `stats.lock` | 建置用的統計包版本 |
-| `count-tool.ref` | 重新計數用的斷詞程式（暫時還在 V1，固定在這個 commit） |
 
 ## 授權
 

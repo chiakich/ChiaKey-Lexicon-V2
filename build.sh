@@ -21,12 +21,19 @@ export WORD_READING_FIXES="${WORD_READING_FIXES:-$S/readings/word-reading-fixes.
 export VARIANT_POLICY="${VARIANT_POLICY:-$S/lexicon/opencc-variant-policy.tsv}"
 export OVERLAY="${OVERLAY:-$S/overlays/bigrams.tsv}"
 export HOTWORDS="${HOTWORDS:-$S/hotwords/hotwords.tsv}"
+# libchewing's LM mixed in at this weight (tools/fetch_libchewing_lm.sh); 0 leaves it out
+CHEWING_LM="${CHEWING_LM:-$ROOT/data/libchewing-lm}"; CHEWING_MIX="${CHEWING_MIX:-0.3}"
 
 LM="$ROOT/out/lm-$NAME"
 mkdir -p "$LM-raw" "$LM"
 python3 "$ROOT/tools/combine.py" "$COUNTS/all-c4.tsv" "$LM-raw" "$WEIGHTS" "$START_WEIGHTS"
+if [ "$CHEWING_MIX" != 0 ]; then
+  python3 "$ROOT/tools/mix_lm.py" "$LM-raw" "$CHEWING_LM" "$CHEWING_MIX" "$LM-mix"
+  rm -rf "$LM-raw"; mv "$LM-mix" "$LM-raw"
+fi
 python3 "$ROOT/tools/merge_variants.py" "$LM-raw" "$LM" | tail -1
 python3 "$ROOT/tools/variant_fill.py" "$LM" "$BASE_LEXICON" | cut -c1-200
 python3 "$ROOT/tools/number_class.py" "$LM" "$BASE_LEXICON" | cut -c1-200
 python3 "$ROOT/tools/build_lexicon.py" "$BASE_LEXICON" "$ROOT/out/$NAME.db" "$LM" "$MU"
+python3 "$ROOT/tools/finish_tables.py" "$ROOT/out/$NAME.db" "$BASE_LEXICON"
 rm -rf "$LM-raw" "$BASE_LEXICON"

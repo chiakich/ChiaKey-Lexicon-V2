@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# usage: CORPUS_ROOT=DIR tools/count_corpus.sh OUT_DIR
+# usage: CORPUS_ROOT=DIR [SEG_LEXICON=FILE] tools/count_corpus.sh OUT_DIR
 # Rebuilds data/counts (per-source pair and token counts, and the merged sorted pair files)
 # from the local corpus text listed in corpus/local/inputs.tsv. Only counts are written to OUT_DIR;
 # intermediate text goes to OUT_DIR/.text and is deleted at the end.
@@ -7,27 +7,21 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="${1:?usage: CORPUS_ROOT=DIR $0 OUT_DIR}"
 : "${CORPUS_ROOT:?set CORPUS_ROOT to the directory the paths in corpus/local/inputs.tsv are relative to}"
+CORPUS_ROOT="$(cd "$CORPUS_ROOT" && pwd)"   # symlinks below must not be relative
 INPUTS="${INPUTS:-$ROOT/corpus/local/inputs.tsv}"
-V1_REPO="${V1_REPO:-$ROOT/../ChiaKey-Lexicon}"
-SEG_LEXICON="${SEG_LEXICON:-$ROOT/data/seg-lexicon/current.tsv}"
-TOOL_REF="$(cat "$ROOT/count-tool.ref")"
 SORT_MEM="${SORT_MEM:-6G}"
 
-# The segmenter still lives in V1; build it at a pinned commit so the counts never follow V1's working tree.
-TOOL_DIR="$ROOT/out/count-tool/${TOOL_REF:0:12}"
-B="$TOOL_DIR/chiakey-bigram-pipeline"
-if [ ! -x "$B" ]; then
-  WT="$ROOT/out/count-tool-wt"
-  git -C "$V1_REPO" worktree remove --force "$WT" 2>/dev/null || true
-  git -C "$V1_REPO" worktree add --detach "$WT" "$TOOL_REF" >/dev/null
-  CARGO_TARGET_DIR="$ROOT/out/count-tool-target" cargo build --release --quiet \
-    --manifest-path "$WT/sources/chiaki-tw-homophone-bigram/pipeline/Cargo.toml"
-  mkdir -p "$TOOL_DIR"; cp "$ROOT/out/count-tool-target/release/chiakey-bigram-pipeline" "$B"
-  git -C "$V1_REPO" worktree remove --force "$WT"
-fi
+cargo build --release --quiet --manifest-path "$ROOT/Cargo.toml"
+B="$ROOT/target/release/chiakey-segment"
 
 mkdir -p "$OUT"; T="$OUT/.text"; rm -rf "$T"; mkdir -p "$T"
 trap 'rm -rf "$T"' EXIT
+# Segment with the words in sources/. Stats pack 2026.12.11 used V1's list: pass SEG_LEXICON (sha in BUILD-INFO) to reproduce it.
+if [ -z "${SEG_LEXICON:-}" ]; then
+  python3 "$ROOT/tools/make_base.py" "$T/base.db" >&2
+  sqlite3 -separator $'\t' "$T/base.db" "select qstring, current, probability from unigrams where probability < 0" > "$T/seg-lexicon.tsv"
+  SEG_LEXICON="$T/seg-lexicon.tsv"
+fi
 SOURCES=(); CRAWL=""
 : > "$OUT/inputs.sha256"
 while IFS=$'\t' read -r src prep paths; do
@@ -67,5 +61,5 @@ if [ -n "$CRAWL" ]; then
   tail -n +2 "$OUT/plurk-crawl-full.pairs.tsv" | awk -F'\t' -v k=$((${#SOURCES[@]}+1)) 'NF>=4 && $4>=2{print $1"\t"$2"\t"k"\t"$3}' \
     | LC_ALL=C sort -t$'\t' -k1,1 -k2,2 | LC_ALL=C sort -m -t$'\t' -k1,1 -k2,2 "$OUT/all-sorted.tsv" - > "$OUT/all-c4.tsv"
 fi
-{ echo "seg-lexicon  $(shasum -a 256 < "$SEG_LEXICON" | cut -d' ' -f1)"; echo "count-tool  $TOOL_REF"; } > "$OUT/build-info.txt"
+{ echo "seg-lexicon  $(shasum -a 256 < "$SEG_LEXICON" | cut -d' ' -f1)"; echo "count-tool  $(git -C "$ROOT" rev-parse HEAD)"; } > "$OUT/build-info.txt"
 echo "sources: ${SOURCES[*]} ${CRAWL}" >&2

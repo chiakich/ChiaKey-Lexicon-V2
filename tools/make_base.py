@@ -25,6 +25,7 @@ def note(path, kind, n):
 
 for path in sorted(glob.glob(S + '/engine/*.tsv')):
     t = os.path.basename(path)[:-4]
+    if t.startswith('bpmf-cin-'): continue   # read by finish_tables.py
     if t == 'unigrams':
         r = [(q, w, float(p), 0.0) for q, w, p in rows(path)]
         db.executemany("insert into unigrams values(?,?,?,?)", r)

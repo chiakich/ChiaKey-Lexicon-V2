@@ -1,0 +1,49 @@
+name: release
+# Builds, packages and signs a lexicon package, then opens a DRAFT release tagged with its
+# version. Publishing the draft (which makes it "latest") stays a manual step.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Package version, YYYY.MM.N
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the engine at engine.lock
+        run: |
+          git clone -q https://github.com/chiakich/ChiaKey.git "$RUNNER_TEMP/ChiaKey"
+          git -C "$RUNNER_TEMP/ChiaKey" checkout -q "$(awk '$1=="commit"{print $2}' engine.lock)"
+      - name: Fetch statistics and the libchewing model
+        run: |
+          brew list zstd >/dev/null 2>&1 || brew install zstd
+          tools/fetch_stats.sh
+          tools/fetch_libchewing_lm.sh
+      - name: Build
+        run: ./build.sh release
+      - name: Package
+        env:
+          ENGINE_REPO: ${{ runner.temp }}/ChiaKey
+        run: tools/package.sh release "${{ inputs.version }}" pkg
+      - name: Sign
+        env:
+          LEXICON_SIGNING_KEY: ${{ secrets.LEXICON_SIGNING_KEY }}
+        run: tools/sign_manifest.sh pkg
+      - name: Draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="${{ inputs.version }}"
+          cp pkg/manifest.json pkg/manifest-f2.json
+          cp pkg/manifest.json.sig pkg/manifest-f2.json.sig
+          gh release create "$v" --draft --target "$GITHUB_SHA" --title "$v" \
+            --notes "Lexicon package $v (format 2), signed with $(python3 -c 'import json;print(json.load(open("pkg/manifest.json"))["key_id"])'). Built from $GITHUB_SHA with engine $(awk '$1=="commit"{print $2}' engine.lock)." \
+            pkg/manifest.json pkg/manifest.json.sig pkg/manifest-f2.json pkg/manifest-f2.json.sig pkg/lexicon.db pkg/bigrams.ckb

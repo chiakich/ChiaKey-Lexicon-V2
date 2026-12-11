@@ -1,0 +1,59 @@
+name: cdn-publish
+# Mirrors a published package release to R2 (cdn.chiaki.ch/chiakey/lexicon-v2/f2/).
+# Runs on publish, not on draft, because clients read the CDN manifest first.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Published package release to mirror, YYYY.MM.N
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: cdn-publish
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mirror to R2
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version || github.event.release.tag_name }}
+          R2_S3_ENDPOINT: ${{ secrets.R2_S3_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -euo pipefail
+          # stats-* and any other non-package releases are not mirrored
+          if [[ ! "$VERSION" =~ ^[0-9]{4}\.[0-9]{2}\.[0-9]+$ ]]; then echo "not a package release: $VERSION"; exit 0; fi
+          [[ -n "$R2_S3_ENDPOINT" && -n "$R2_ACCESS_KEY_ID" ]] || { echo "R2 secrets not configured" >&2; exit 1; }
+          mkdir pkg
+          gh release download "$VERSION" --repo "$GITHUB_REPOSITORY" --dir pkg \
+            --pattern manifest.json --pattern manifest.json.sig --pattern lexicon.db --pattern bigrams.ckb
+          python3 - <<'P'
+          import json, hashlib, os
+          m = json.load(open('pkg/manifest.json'))
+          assert m['version'] == os.environ['VERSION'] and m['format'] == 2
+          for f in m['files']:
+              p = 'pkg/' + f['name']
+              assert os.path.getsize(p) == f['size'], f['name']
+              assert hashlib.sha256(open(p, 'rb').read()).hexdigest() == f['sha256'], f['name']
+          P
+          r2() {
+            local key="$1" file="$2" type="$3" cache="$4"
+            curl --fail --silent --show-error --aws-sigv4 "aws:amz:auto:s3" \
+              --user "${R2_ACCESS_KEY_ID}:${R2_SECRET_ACCESS_KEY}" -X PUT --upload-file "$file" \
+              -H "Content-Type: $type" -H "Cache-Control: $cache" \
+              "${R2_S3_ENDPOINT}/${R2_BUCKET}/chiakey/lexicon-v2/f2/${key}"
+          }
+          for n in lexicon.db bigrams.ckb manifest.json manifest.json.sig; do
+            r2 "$VERSION/$n" "pkg/$n" application/octet-stream "public, max-age=31536000, immutable"
+          done
+          # the only mutable keys, written last and back to back; a short max-age keeps daily checks cheap 304s
+          r2 manifest.json pkg/manifest.json application/json "public, max-age=300"
+          r2 manifest.json.sig pkg/manifest.json.sig application/octet-stream "public, max-age=300"
+          echo "Mirrored $VERSION to https://cdn.chiaki.ch/chiakey/lexicon-v2/f2/" >> "$GITHUB_STEP_SUMMARY"

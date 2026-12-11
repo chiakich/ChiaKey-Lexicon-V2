@@ -1,0 +1,9 @@
+# Probes every package carries: the engine types them before installing (Standard layout).
+# Most depend on context, so only a working bigram file passes them.
+# readings	expected	guessed_readings
+\O :W	你好	0
+a\ u? L` _d mG	等一下再聊	0
+L` rq 6d tf n_ CE vU	下個月要去台北	0
+Ib rq tf kO p? 3e	這個要五十塊	0
+}Q 3E nq HE :W	我覺得還好	0
+}Q w[ Q_	我想吐	0

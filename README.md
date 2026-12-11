@@ -29,6 +29,7 @@ tools/fetch_libchewing_lm.sh                                 # 取得 libchewing
 ./build.sh k10s3                                             # -> out/k10s3.db
 eval/score.sh k10s3                                          # 各測試集答對句數（dev 切分）
 python3 eval/compare.py NEW k10s3                            # 兩個建置逐句比較，McNemar 檢定
+tools/package.sh k10s3 2026.12.1 out/pkg                     # 打包成 V2 套件（簽章由 release workflow 做）
 ```
 
 做成套件：ChiaKey 的 `Scripts/make-dev-lexicon-v2.sh`。

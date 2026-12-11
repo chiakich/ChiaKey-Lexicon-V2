@@ -345,7 +345,11 @@ ChiaKey-Lexicon-V2/
 
 1. **計數腳本化**：用現有的詞表，重現現有的 `data/counts/`，逐位元相同。
 2. **一次性匯出 V1 底成來源表**（2026-12-11 完成）：按來源分檔到 `sources/lexicon/`，熱詞併入 `sources/hotwords/`，引擎用的表到 `sources/engine/`，由 `tools/make_base.py` 建出底。重建後所有表都和切換前逐列相同。和第 3 節的格式還有兩點不同：讀音欄是按鍵碼（qstring）不是注音，也還沒有 `kind` 欄（目前每列都等於 `pin`）；等第 6 步改由證據推分數時一起改。
-3. **打包、manifest、契約版本、簽章、回滾演練**：做完就出第一個 V2 詞庫。簽章金鑰 `2026a` 已建立（2026-12-11）：公鑰在 `keys/2026a.pub`，私鑰在 GitHub secret `LEXICON_SIGNING_KEY`，備份在擁有者的 iCloud 密碼；`tools/sign_manifest.sh` 簽完會用公鑰自我驗證，`signing-key-check` workflow 可確認 secret 與公鑰相符。打包、release CI、回滾演練尚未做。
+3. **打包、manifest、契約版本、簽章、回滾演練**：做完就出第一個 V2 詞庫。簽章金鑰 `2026a` 已建立（2026-12-11）：公鑰在 `keys/2026a.pub`，私鑰在 GitHub secret `LEXICON_SIGNING_KEY`，備份在擁有者的 iCloud 密碼；`tools/sign_manifest.sh` 簽完會用公鑰自我驗證，`signing-key-check` workflow 可確認 secret 與公鑰相符。
+   - 打包（2026-12-11）：`tools/package.sh NAME VERSION OUT` 用 `engine.lock` 釘住的 ChiaKey commit 編 BigramStoreTool，產出 `lexicon.db`（去掉 bigrams 表，寫入 `sources/parameters.tsv` 與 pairing_id）、`bigrams.ckb`、`manifest.json`。probe 來自 `eval/package-probes.tsv`（大千鍵位），打包時先用打包後的檔案跑一次 walker，有一句不過就失敗。
+   - `release` workflow（手動觸發，輸入版本）：下載統計包與 libchewing 模型 → 建置 → 打包 → 簽章 → 建 **draft** release（附 `manifest-f2.json` 指標）。按下發佈才會成為 latest。發佈後 `cdn-publish` workflow 把套件鏡像到 R2（`cdn.chiaki.ch/chiakey/lexicon-v2/f2/`），資料檔不可變，`manifest.json` 與 `.sig` 最後寫入、max-age 300。用戶端先向 CDN 取 manifest（每台每天一次、條件式請求），資料檔仍先走 GitHub；啟用中的安裝數從 Cloudflare 的請求統計看，不加任何識別碼。
+   - 使用者學習相容性：用擁有者學習資料庫的唯讀副本跑 dev 引擎，沒有錯誤；舊紀錄裡只有「炎上」和 5 個使用者自建詞不在 V2 詞表，照常運作。帶學習資料時 V2 在 line-d1 少對 118 句，V1 也少 94 句，屬於學習本身的行為，不是 V2 不相容。
+   - 回滾演練要等引擎的下載程式。
 4. **非語言模型表改由 `sources/engine` 產生**（2026-12-11 完成）：`tools/finish_tables.py` 依機率重排同讀音的詞（5,370 組同分），並由詞表產生注音字表和聯想詞（4,945 個字頭、160,799 個接續詞；V1 為 221,150）。各測試集 0 修 0 壞。
 5. **Rust 斷詞移植**（2026-12-11 完成）：見 2.3。之後改用 V2 自己的詞表斷詞重新計數，出了統計包 `stats-2026.12.11b`（`tools/pack_stats.sh` 打包）：dev 多對 18、多錯 5。
 6. **讀音先驗改由證據推得**：逐步拿掉讀音相關的 `pin`。2026-12-11 試了第 4 項（教育部審訂過的讀音，其他讀音壓低 0.5／1.0）：dev 10 對 10 錯、14 對 23 錯，沒有收益，不採用。V1 的分數差大多已經同分（Rime 與教育部同詞 13,628 組同分），剩下的問題要靠 g2pW 計數擴大覆蓋，尚未完成。

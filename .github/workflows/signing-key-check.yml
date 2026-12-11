@@ -1,0 +1,19 @@
+name: signing-key-check
+# Signs a throwaway manifest with the LEXICON_SIGNING_KEY secret and verifies it against keys/.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          LEXICON_SIGNING_KEY: ${{ secrets.LEXICON_SIGNING_KEY }}
+        run: |
+          d="$(mktemp -d)"
+          for id in $(ls keys | sed 's/\.pub$//'); do
+            printf '{"key_id": "%s", "version": "check"}\n' "$id" > "$d/manifest.json"
+            tools/sign_manifest.sh "$d" && exit 0 || true
+          done
+          echo "the secret matches no key in keys/" >&2; exit 1

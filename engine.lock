@@ -1,3 +1,3 @@
 # chiakich/ChiaKey commit whose BigramStoreTool and walker eval the release uses
-# 22810a1 is chiakich/ChiaKey#79 (Linux build of the walker tools), not yet merged
-commit 22810a14429d9391cecd68a88ea49c149c1a9d9e
+# lexicon-v2 after the reviewed engine PRs through #89 were merged
+commit 6dece0fa4a6809771ae9b0f9eba585517ccbac74

@@ -34,10 +34,11 @@ jobs:
       - name: Compare with the reference build
         run: |
           python3 tools/db_digest.py out/release.db > digest.txt
-          if diff <(grep -v '^#' eval/reference.digest) digest.txt; then
+          cat digest.txt
+          if diff <(grep -v '^#' eval/reference.digest) digest.txt > digest.diff; then
             echo "tables identical to eval/reference.digest" >> "$GITHUB_STEP_SUMMARY"
           else
-            { echo '```'; diff <(grep -v '^#' eval/reference.digest) digest.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            { echo 'differs from eval/reference.digest (rows, key hash, float hash):'; echo '```'; cat digest.diff; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Package
         env:

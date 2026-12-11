@@ -35,7 +35,12 @@ jobs:
       - name: Compare with the reference build
         run: |
           python3 tools/db_digest.py out/release.db > digest.txt
-          diff <(grep -v '^#' eval/reference.digest) digest.txt >> "$GITHUB_STEP_SUMMARY" && echo "tables identical to eval/reference.digest" >> "$GITHUB_STEP_SUMMARY" || true
+          cat digest.txt
+          if diff <(grep -v '^#' eval/reference.digest) digest.txt > digest.diff; then
+            echo "tables identical to eval/reference.digest" >> "$GITHUB_STEP_SUMMARY"
+          else
+            { echo 'differs from eval/reference.digest (rows, key hash, float hash):'; echo '```'; cat digest.diff; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Package
         env:
           ENGINE_REPO: ${{ runner.temp }}/ChiaKey
@@ -44,6 +49,12 @@ jobs:
         env:
           LEXICON_SIGNING_KEY: ${{ secrets.LEXICON_SIGNING_KEY }}
         run: tools/sign_manifest.sh pkg
+      # kept for a few days so a failed draft step does not cost a rebuild
+      - uses: actions/upload-artifact@v7
+        with:
+          name: package-${{ inputs.version }}
+          path: pkg/
+          retention-days: 5
       - name: Draft release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -51,6 +62,9 @@ jobs:
           v="${{ inputs.version }}"
           cp pkg/manifest.json pkg/manifest-f2.json
           cp pkg/manifest.json.sig pkg/manifest-f2.json.sig
-          gh release create "$v" --draft --target "$GITHUB_SHA" --title "$v" \
+          # tag the built commit explicitly; creating it through the release API was refused (403) once main had moved on
+          git tag "$v" "$GITHUB_SHA"
+          git push origin "refs/tags/$v"
+          gh release create "$v" --draft --verify-tag --title "$v" \
             --notes "Lexicon package $v (format 2), signed with $(python3 -c 'import json;print(json.load(open("pkg/manifest.json"))["key_id"])'). Built from $GITHUB_SHA with engine $(awk '$1=="commit"{print $2}' engine.lock)." \
             pkg/manifest.json pkg/manifest.json.sig pkg/manifest-f2.json pkg/manifest-f2.json.sig pkg/lexicon.db pkg/bigrams.ckb

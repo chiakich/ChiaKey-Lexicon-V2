@@ -1,0 +1,29 @@
+# sources
+
+`lexicon/`、`engine/` 在 2026-12-11 從 V1（ChiaKey-Lexicon 53ffead）匯出一次，之後由 V2 獨立維護。`tools/make_base.py` 用它們建出詞與讀音的底。
+
+## lexicon/：詞與讀音
+
+每列 `qstring<TAB>word<TAB>weight<TAB>tags`。`weight` 是 V1 的分數，只用在讀音之間的差距與語料沒有的詞；語料有的詞由統計決定。
+
+| 檔案 | 列數 | 來源 | 授權 |
+|---|---|---|---|
+| `libchewing-data` | 154,688 | 新酷音 libchewing-data | LGPL-2.1-or-later（[全文](licenses/libchewing-data.LGPL-2.1.txt)） |
+| `rime-essay` | 165,166 | Rime essay，經 OpenCC t2tw | LGPL-3.0（[全文](licenses/rime-essay.LGPL-3.0.txt)） |
+| `keykey-boneyard-bootstrap`、`keykey-punctuations-cin` | 5,541 | Yahoo! KeyKey（經 vChewing KeyKey-Boneyard） | BSD-3-Clause（[全文](licenses/yahoo-keykey.BSD-3-Clause.txt)） |
+| `bpmf-ext-cin` | 12,916 | KeyKey Boneyard `bpmf-ext.cin` | 公有領域（[說明](licenses/bpmf-ext-cin.public-domain.txt)） |
+| `reading-supplements` | 18,376 | 教育部《重編國語辭典修訂本》讀音 | CC BY-ND 3.0 TW，姓名標示：中華民國教育部 |
+| `chiaki-*`、`*-policy`、`generated-character-phrase-evidence` | 15,722 | 本專案 | CC BY 4.0 |
+
+## engine/：引擎用的表
+
+CIN 字表、標點、聯想詞、預載訊息，照 V1 資料庫原樣保存（`schema.sql` 是表結構）。來自 Yahoo! KeyKey（BSD-3-Clause），顏文字來自 Mozc（BSD-3-Clause，[全文](licenses/mozc.BSD-3-Clause.txt)）。`Mandarin-bpmf-cin`、`associated_phrases` 是 V1 從詞表產生的，新增的詞目前不會出現在裡面。
+
+## 其他
+
+| 路徑 | 內容 | 授權 |
+|---|---|---|
+| `hotwords/` | 熱詞與狀態 | CC BY 4.0 |
+| `readings/` | 讀音補充；`concise-readings.tsv` 取自教育部《國語辭典簡編本》 | CC BY 4.0；簡編本讀音 CC BY-ND 3.0 TW |
+| `variants/` | 簡體與日文字形對照（OpenCC 產生） | CC BY 4.0 |
+| `overlays/` | 人工 bigram | CC BY 4.0 |

@@ -1,0 +1,5 @@
+# Unigram rows the engine needs that are not words (sentence marks).
+# qstring	word	weight
+!		0.0
+$		0.0
+*		-99.0

@@ -1,0 +1,37 @@
+__property_gen_inp	
+__property_ename	Half-Width Punctuations
+__property_encoding	UTF-8
+__property_endkey	,./;'[]\`-=<>?:"{}|~!@#$%^&*()_+
+,	，
+.	。
+/	/
+;	;
+'	'
+[	[
+]	]
+\	\
+`	`
+-	-
+=	=
+<	<
+<	,
+>	>
+>	.
+?	?
+:	:
+"	"
+{	{
+}	}
+|	|
+~	~
+!	!
+@	@
+$	$
+%	%
+^	^
+&	&
+*	*
+(	(
+)	)
+_	_
++	+

@@ -43,7 +43,7 @@ hot = {}
 if env("HOTWORDS"):
     for l in open(env("HOTWORDS"), encoding='utf-8'):
         if l.startswith('#') or not l.strip(): continue
-        w, status = l.rstrip('\n').split('\t')[:2]; hot[w] = HOT[status]
+        f = l.rstrip('\n').split('\t'); hot[f[0]] = HOT[f[2]]
 share = {}
 prob = {}   # (word, qstring) -> linear P
 upd = []; mapped = 0
@@ -98,16 +98,16 @@ for fx in (fixes.split(':') if fixes else []):
         prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, old)]; fixed += 1
 if fixes: print("word readings added", fixed, flush=True)
 
-# V1's variant policy (OpenCC t2tw, 妳/你) names a standard form for each pair. It holds
+# The OpenCC t2tw variant policy names a standard form for each pair. It holds
 # unless the corpus clearly writes the other form more often (污染 over 汙染).
 demoted = kept_usage = 0
 policy = env("VARIANT_POLICY")
 if policy:
     rowof = {(w, q): rid for w, v in byword.items() for rid, q, _ in v if rid is not None}
     for l in open(policy, encoding='utf-8'):
+        if l.startswith('#'): continue
         f = l.rstrip('\n').split('\t')
-        if len(f) < 5 or not ('opencc-variant-policy' in f[3] or 'ni-gender-variant-policy' in f[3]): continue
-        q, w, b = f[0], f[1], f[4].split(',')[-1]
+        q, w, b = f[0], f[1], f[3].split(',')[-1]
         rv, rb = rowof.get((w, q)), rowof.get((b, q))
         if rv is None or rb is None: continue
         if uni0.get(w, 0.0) > uni0.get(b, 0.0): kept_usage += 1; continue

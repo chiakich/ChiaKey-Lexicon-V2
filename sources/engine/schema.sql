@@ -1,0 +1,25 @@
+CREATE TABLE cooked_information (key, value);
+CREATE TABLE prepopulated_service_data (key, value);
+CREATE TABLE unigrams (qstring, current, probability, backoff);
+CREATE TABLE bigrams (qstring, previous, current, probability);
+CREATE TABLE 'Mandarin-bpmf-cin' (key, value);
+CREATE INDEX unigrams_index ON unigrams (qstring);
+CREATE INDEX unigrams_current_index ON unigrams(current);
+CREATE INDEX bigrams_index ON bigrams (qstring);
+CREATE INDEX 'Mandarin-bpmf-cin-index-on-key' ON 'Mandarin-bpmf-cin' (key);
+CREATE INDEX 'Mandarin-bpmf-cin-index-on-value' ON 'Mandarin-bpmf-cin' (value);
+CREATE INDEX prepopulated_service_data_index
+         ON prepopulated_service_data (key);
+CREATE TABLE "Generic-cj-cin" (key, value);
+CREATE INDEX "Generic-cj-cin-index-on-key" ON "Generic-cj-cin" ("key");
+CREATE INDEX "Generic-cj-cin-index-on-value" ON "Generic-cj-cin" ("value");
+CREATE TABLE "Generic-simplex-cin" (key, value);
+CREATE INDEX "Generic-simplex-cin-index" ON "Generic-simplex-cin" ("key");
+CREATE TABLE "Punctuations-cj-halfwidth-cin" (key, value);
+CREATE INDEX "Punctuations-cj-halfwidth-cin-index" ON "Punctuations-cj-halfwidth-cin" ("key");
+CREATE TABLE "Punctuations-cj-mixedwidth-cin" (key, value);
+CREATE INDEX "Punctuations-cj-mixedwidth-cin-index" ON "Punctuations-cj-mixedwidth-cin" ("key");
+CREATE TABLE "BopomofoCorrection-bopomofo-correction-cin" (key, value);
+CREATE INDEX "BopomofoCorrection-bopomofo-correction-cin-index" ON "BopomofoCorrection-bopomofo-correction-cin" ("key");
+CREATE TABLE associated_phrases (headchar, data);
+CREATE INDEX associated_phrases_index ON associated_phrases (headchar);

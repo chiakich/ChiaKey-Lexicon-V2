@@ -1,1771 +1,1771 @@
 # Hotwords, imported from V1 53ffead on 2026-12-11. CC BY 4.0.
-# word	status	first_seen	last_seen	source
-一中街	decay	2026-11-10	2026-11-15	google-trends
-一詮	dormant	2026-08-28	2026-09-09	google-trends
-一護	decay	2026-08-25	2026-11-11	ptt-cchat
-一隻阿圓	strong30	2026-10-17	2026-12-06	google-trends
-丁守中	active	2026-11-17	2026-11-23	google-trends
-丁小芹	cooling	2026-10-20	2026-10-26	google-trends
-丁柔安	decay	2026-07-27	2026-11-20	google-trends+google-trends-trending
-丁瑀	cooling	2026-07-26	2026-10-20	google-trends+google-trends-trending
-三吉彩花	cooling	2026-10-02	2026-10-08	google-trends
-三媽	strong14	2026-11-25	2026-12-01	google-trends
-三鶯線	decay	2026-08-12	2026-11-10	google-trends
-上官秋燕	decay	2026-11-04	2026-11-17	google-trends
-上昊	cooling	2026-10-22	2026-10-28	google-trends
-上泓園	cooling	2026-10-14	2026-10-20	google-trends
-上詮	cooling	2026-09-04	2026-10-28	google-trends
-下酒祭	strong14	2026-12-06	2026-12-07	google-trends
-不二坊	dormant	2026-08-11	2026-09-16	google-trends
-不翻杯	strong30	2026-12-05	2026-12-07	google-trends
-世芯	cooling	2026-08-12	2026-10-13	google-trends
-丞磊	strong14	2026-11-01	2026-12-07	google-trends
-中介層	cooling	2026-10-12	2026-10-18	google-trends
-中川大志	strong14	2026-12-06	2026-12-07	google-trends
-中彰大橋	dormant	2026-09-09	2026-09-14	google-trends
-中本聰	strong14	2026-12-06	2026-12-07	google-trends
-中田乃愛	active	2026-11-17	2026-11-23	google-trends
-中砂	dormant	2026-09-05	2026-09-24	google-trends
-中鼎	active	2026-11-17	2026-11-23	google-trends
-久留美	strong14	2026-11-10	2026-11-26	google-trends+ptt-cchat
-之血	dormant	2026-09-04	2026-09-10	google-trends
-亂彈阿翔	strong30	2026-11-17	2026-11-28	google-trends
-事欣科	strong30	2026-12-01	2026-12-07	google-trends
-二刀流	cooling	2026-11-03	2026-11-03	google-trends
-五互集團	dormant	2026-09-03	2026-09-09	google-trends
-井口資仁	decay	2026-11-13	2026-11-20	google-trends
-井柏然	cooling	2026-09-01	2026-10-15	google-trends
-井雲蓉	cooling	2026-10-23	2026-11-05	google-trends
-亞翔	decay	2026-11-10	2026-11-16	google-trends
-亞電	cooling	2026-07-21	2026-10-23	google-trends+google-trends-trending
-京城喬姐	decay	2026-11-05	2026-11-10	google-trends
-仁寶	active	2026-07-10	2026-12-07	google-trends
-仁新	strong30	2026-09-01	2026-11-30	google-trends
-今國光	cooling	2026-09-02	2026-10-22	google-trends
-今森茉耶	cooling	2026-10-15	2026-10-20	google-trends
-今永昇太	strong30	2026-08-02	2026-12-06	google-trends
-今週刊	strong30	2026-07-18	2026-12-04	google-trends+google-trends-trending
-以太坊	decay	2026-11-17	2026-11-22	google-trends
-仲川瑠夏	cooling	2026-10-12	2026-10-18	google-trends
-伍婉華	cooling	2026-08-10	2026-10-24	google-trends
-伍宗德	cooling	2026-10-21	2026-10-27	google-trends
-伍程嶸	dormant	2026-09-02	2026-09-08	google-trends
-佀廣洋	strong30	2026-07-04	2026-11-30	google-trends
-低軌	strong30	2026-11-27	2026-12-07	google-trends
-低鈉富	decay	2026-11-11	2026-11-17	google-trends
-佐藤輝明	strong30	2026-10-10	2026-12-01	google-trends
-何勇	dormant	2026-09-05	2026-09-11	google-trends
-何如芸	cooling	2026-10-13	2026-10-19	google-trends
-何妤玟	strong30	2026-09-04	2026-12-07	google-trends
-何璦芸	dormant	2026-09-14	2026-09-20	google-trends
-何篤霖	dormant	2026-09-06	2026-10-02	google-trends
-何芝寧	strong14	2026-11-30	2026-12-02	google-trends
-佛羅裡達	cooling	2026-11-03	2026-11-05	google-trends
-佳世達	strong30	2026-08-15	2026-12-07	google-trends
-佳必琪	dormant	2026-09-03	2026-09-09	google-trends
-侯彥西	cooling	2026-10-27	2026-11-02	google-trends
-侯湘婷	dormant	2026-09-01	2026-10-06	google-trends
-侯漢廷	strong30	2026-08-22	2026-12-04	google-trends+ptt-gossiping
-俐蓁	decay	2026-11-05	2026-11-11	google-trends
-保利澄香	dormant	2026-09-14	2026-09-19	google-trends
-俞承豪	cooling	2026-10-09	2026-10-09	google-trends
-信昌電	cooling	2026-08-20	2026-10-14	google-trends
-信驊	decay	2026-07-16	2026-11-20	google-trends+google-trends-trending
-倪詩蓓	decay	2026-11-12	2026-11-18	google-trends
-假面美顏	dormant	2026-09-18	2026-09-24	google-trends
-健康幣	strong30	2026-08-28	2026-12-06	google-trends
-健策	strong14	2026-08-05	2026-11-29	google-trends
-傅兆玄	dormant	2026-09-28	2026-10-04	google-trends
-傅國淵	cooling	2026-10-13	2026-10-19	google-trends
-傅天穎	dormant	2026-09-24	2026-09-30	google-trends
-傅子純	decay	2026-08-23	2026-11-14	google-trends
-優裡	cooling	2026-07-14	2026-10-14	google-trends
-元晶	strong30	2026-11-10	2026-12-07	google-trends
-元炫埈	dormant	2026-09-16	2026-09-22	google-trends
-光聖	cooling	2026-08-13	2026-10-14	google-trends
-光鼎	dormant	2026-07-29	2026-09-25	google-trends
-內壢車站	strong14	2026-11-19	2026-11-25	google-trends
-全友	cooling	2026-09-11	2026-10-20	google-trends
-八曜和茶	cooling	2026-10-20	2026-11-02	google-trends
-八村壘	strong30	2026-10-28	2026-11-30	google-trends
-八炯	strong30	2026-11-18	2026-12-01	google-trends
-八重山丸	dormant	2026-09-19	2026-09-25	google-trends
-公主麵	cooling	2026-10-08	2026-10-14	google-trends
-公督盟	strong30	2026-11-10	2026-12-07	google-trends
-六旗	cooling	2026-10-14	2026-10-20	google-trends
-共伴效應	dormant	2026-09-06	2026-09-08	google-trends
-冬盟	strong30	2026-11-04	2026-12-07	google-trends
-冰炫風	cooling	2026-07-31	2026-10-28	google-trends
-冼迪琦	decay	2026-09-19	2026-11-14	google-trends
-凌濤	decay	2026-10-07	2026-11-20	google-trends
-凱美	cooling	2026-10-16	2026-10-22	google-trends
-前鼎	dormant	2026-09-02	2026-09-17	google-trends
-劉世芳	strong30	2026-10-22	2026-12-01	google-trends+ptt-gossiping
-劉任右	strong30	2026-09-08	2026-12-07	google-trends
-劉兆銘	dormant	2026-09-03	2026-09-09	google-trends
-劉冠廷	strong30	2026-07-13	2026-11-29	google-trends
-劉品妡	cooling	2026-10-12	2026-10-18	google-trends
-劉品言	strong30	2026-11-21	2026-12-07	google-trends
-劉喬安	strong14	2026-10-05	2026-12-07	google-trends
-劉基鴻	cooling	2026-10-27	2026-11-02	google-trends
-劉婧文	decay	2026-11-10	2026-11-15	google-trends
-劉學義	cooling	2026-09-17	2026-10-21	google-trends
-劉宸希	strong14	2026-12-07	2026-12-07	google-trends
-劉寅娜	dormant	2026-09-12	2026-09-17	google-trends
-劉寶傑	strong30	2026-08-05	2026-12-07	google-trends+ptt-gossiping
-劉尚謙	cooling	2026-09-06	2026-10-26	google-trends
-劉揚偉	strong30	2026-09-03	2026-11-30	google-trends
-劉暢	dormant	2026-09-06	2026-09-11	google-trends
-劉曉憶	dormant	2026-07-17	2026-09-16	google-trends+google-trends-trending
-劉樂妍	cooling	2026-07-15	2026-10-13	google-trends+google-trends-trending
-劉沛穎	cooling	2026-10-22	2026-10-27	google-trends
-劉涵竹	strong30	2026-07-22	2026-11-30	google-trends+google-trends-trending
-劉祝華	cooling	2026-10-25	2026-10-31	google-trends
-劉美芳	strong30	2026-11-30	2026-12-05	google-trends
-劉育育	strong30	2026-11-29	2026-12-05	google-trends
-劉致妤	strong30	2026-09-06	2026-12-05	google-trends
-劉致榮	dormant	2026-07-19	2026-10-07	google-trends+google-trends-trending
-劉芩妤	strong30	2026-11-29	2026-12-05	google-trends
-劉芷伊	cooling	2026-10-18	2026-10-24	google-trends
-劉鑾雄	decay	2026-11-10	2026-11-15	google-trends
-劉雨柔	dormant	2026-09-07	2026-09-13	google-trends
-劉雯	dormant	2026-08-29	2026-10-02	google-trends
-劉靜怡	strong30	2026-12-02	2026-12-07	google-trends
-力旺	strong14	2026-12-05	2026-12-07	google-trends
-力積電	strong30	2026-06-28	2026-11-28	google-trends+google-trends-trending
-勁蜂	strong14	2026-10-17	2026-12-07	google-trends
-包偉銘	dormant	2026-09-27	2026-10-03	google-trends
-北士科	strong30	2026-11-23	2026-11-29	google-trends
-北香湖	dormant	2026-09-27	2026-10-03	google-trends
-匿蹤戰機	cooling	2026-08-20	2026-10-17	google-trends
-區桂芝	dormant	2026-08-15	2026-09-23	google-trends
-十勝嶽	dormant	2026-07-23	2026-09-23	google-trends+google-trends-trending
-十銓科技	decay	2026-10-29	2026-11-16	google-trends
-千葉徹彌	cooling	2026-10-28	2026-11-03	google-trends
-千賀滉大	dormant	2026-08-02	2026-09-14	google-trends
-半季	decay	2026-07-28	2026-11-11	google-trends
-卓冠廷	strong30	2026-11-29	2026-12-05	google-trends
-南京柱	strong30	2026-11-28	2026-12-04	google-trends
-南屏	cooling	2026-10-09	2026-10-14	google-trends
-南柱赫	cooling	2026-11-02	2026-11-05	google-trends
-南珉貞	cooling	2026-09-06	2026-10-14	google-trends
-南田南	cooling	2026-10-22	2026-10-26	google-trends
-南茂	dormant	2026-07-07	2026-09-29	google-trends+google-trends-trending
-南電	strong30	2026-06-25	2026-12-04	google-trends+google-trends-trending
-卡巴迪	dormant	2026-09-23	2026-10-03	google-trends
-卡蜜拉	decay	2026-07-20	2026-11-11	google-trends+google-trends-trending
-友克鑫	dormant	2026-09-02	2026-09-08	google-trends
-反町隆史	dormant	2026-07-23	2026-09-21	google-trends+google-trends-trending+ptt-gossiping
-古振豐	active	2026-11-18	2026-11-24	google-trends
-古林睿煬	strong30	2026-08-23	2026-11-30	google-trends
-古謝玄太	dormant	2026-09-14	2026-09-20	google-trends
-合晶	decay	2026-06-26	2026-11-13	google-trends+google-trends-trending
-吉二夫婦	cooling	2026-10-24	2026-10-30	google-trends
-吉力吉撈	cooling	2026-09-10	2026-11-01	google-trends
-吉田正尚	strong14	2026-12-07	2026-12-07	google-trends
-同欣電	dormant	2026-08-07	2026-09-11	google-trends
-名間鄉長	strong30	2026-11-30	2026-12-05	google-trends
-君悅排骨	decay	2026-11-13	2026-11-19	google-trends
-吳乃仁	strong30	2026-08-06	2026-12-01	google-trends
-吳亦凡	cooling	2026-10-12	2026-10-18	google-trends
-吳佩芸	strong30	2026-11-30	2026-12-04	google-trends
-吳俊立	cooling	2026-10-21	2026-11-02	google-trends
-吳卓源	decay	2026-08-19	2026-11-11	google-trends
-吳品叡	strong30	2026-10-28	2026-12-04	google-trends
-吳哲源	strong30	2026-11-24	2026-11-30	google-trends
-吳姍儒	decay	2026-11-14	2026-11-19	google-trends
-吳子嘉	cooling	2026-06-27	2026-10-29	google-trends+google-trends-trending
-吳安琪	cooling	2026-08-04	2026-11-01	google-trends
-吳宗學	strong30	2026-11-29	2026-12-05	google-trends
-吳崑玉	cooling	2026-10-05	2026-10-11	google-trends
-吳崢	strong30	2026-07-17	2026-11-28	google-trends
-吳德榮	strong14	2026-07-14	2026-12-06	google-trends
-吳念真	strong14	2026-11-27	2026-11-27	google-trends
-吳怡農	strong30	2026-10-05	2026-12-05	google-trends
-吳慷仁	cooling	2026-08-22	2026-11-01	google-trends
-吳敏求	cooling	2026-11-03	2026-11-05	google-trends
-吳旭智	decay	2026-09-01	2026-11-15	google-trends+ptt-gossiping
-吳昇峰	strong30	2026-12-01	2026-12-07	google-trends
-吳映潔	decay	2026-07-31	2026-11-14	google-trends
-吳欣岱	strong14	2026-09-10	2026-11-29	google-trends
-吳欣岱有	strong30	2026-11-30	2026-12-05	google-trends
-吳沛憶	active	2026-10-09	2026-12-06	google-trends
-吳泱潾	decay	2026-11-12	2026-11-18	google-trends
-吳淑敏	dormant	2026-09-22	2026-09-28	google-trends
-吳玫如	cooling	2026-10-11	2026-10-17	google-trends
-吳申梅	active	2026-07-15	2026-11-23	google-trends+google-trends-trending
-吳秀華	strong30	2026-12-05	2026-12-07	google-trends
-吳蓓雅	decay	2026-11-12	2026-11-18	google-trends
-吳謹言	cooling	2026-08-06	2026-10-25	google-trends
-吳進成	cooling	2026-10-27	2026-11-02	google-trends
-吳釗燮	dormant	2026-08-31	2026-09-12	google-trends+ptt-gossiping
-吳雪芬	cooling	2026-08-26	2026-10-31	google-trends
-吳靜怡	strong30	2026-11-25	2026-12-01	google-trends
-吳音寧	decay	2026-08-27	2026-11-22	google-trends
-吾往矣	strong14	2026-12-05	2026-12-07	google-trends
-吾恩	cooling	2026-11-01	2026-11-05	google-trends
-呂嘉興	active	2026-11-23	2026-11-24	google-trends
-呂坤修	decay	2026-07-03	2026-11-18	google-trends+google-trends-trending
-呂家愷	strong30	2026-11-30	2026-12-05	google-trends
-呂建德	decay	2026-11-05	2026-11-11	google-trends
-呂彥青	cooling	2026-08-22	2026-10-19	google-trends
-呂雪鳳	strong30	2026-09-24	2026-11-28	google-trends
-周丹薇	dormant	2026-09-15	2026-09-21	google-trends
-周佳聖	strong30	2026-11-23	2026-11-29	google-trends
-周彥農	dormant	2026-09-25	2026-10-01	google-trends
-周思潔	strong30	2026-08-29	2026-12-05	google-trends
-周意	cooling	2026-10-10	2026-10-18	google-trends
-周明增	dormant	2026-09-07	2026-09-13	google-trends
-周映君	strong30	2026-11-29	2026-12-05	google-trends
-周曉芸	strong30	2026-11-11	2026-11-27	google-trends
-周玉蔻	cooling	2026-08-05	2026-11-05	google-trends
-周興哲	dormant	2026-09-11	2026-09-16	google-trends
-周軒	strong30	2026-10-25	2026-12-07	google-trends
-周阿司	dormant	2026-09-23	2026-09-23	google-trends
-呱吉	active	2026-08-16	2026-11-25	google-trends+ptt-gossiping
-和益	dormant	2026-09-19	2026-09-25	google-trends
-咪嚕炎上	dormant	2026-09-05	2026-09-11	google-trends
-品川徹	dormant	2026-09-08	2026-09-14	google-trends
-員林火災	decay	2026-11-16	2026-11-22	google-trends
-唐嘉鴻	cooling	2026-10-27	2026-11-02	google-trends
-唐婧	cooling	2026-10-03	2026-10-09	google-trends
-唐從聖	cooling	2026-07-13	2026-11-02	google-trends
-唐振剛	cooling	2026-10-21	2026-10-27	google-trends
-唐湘龍	cooling	2026-10-10	2026-10-16	google-trends
-唐藝婷	dormant	2026-09-29	2026-10-04	google-trends
-喝光電水	active	2026-11-18	2026-11-30	ptt-gossiping
-單厚之	cooling	2026-10-08	2026-10-09	google-trends
-嗨啾	cooling	2026-10-12	2026-10-18	google-trends
-嘉晶	cooling	2026-06-26	2026-11-04	google-trends
-囚生記	cooling	2026-10-27	2026-11-02	google-trends
-四叉貓	decay	2026-09-12	2026-11-22	google-trends
-四巫日	dormant	2026-09-18	2026-09-24	google-trends
-四貸同堂	cooling	2026-10-31	2026-11-05	google-trends
-國喬	cooling	2026-08-27	2026-10-20	google-trends
-土下座	dormant	2026-09-13	2026-09-17	google-trends
-土方凜輝	decay	2026-11-05	2026-11-11	google-trends
-圳光藝節	strong14	2026-12-06	2026-12-07	google-trends
-坂口	dormant	2026-09-07	2026-09-13	google-trends
-坂口杏裡	dormant	2026-08-20	2026-09-21	google-trends
-坎沙諾	dormant	2026-09-13	2026-09-19	google-trends
-坤侑科技	cooling	2026-10-13	2026-10-20	google-trends
-坪林老街	cooling	2026-10-09	2026-10-15	google-trends
-基富通	dormant	2026-08-14	2026-09-24	google-trends
-基泰大直	decay	2026-09-11	2026-11-20	google-trends
-堀大輔	dormant	2026-09-16	2026-09-24	google-trends
-堂姑	cooling	2026-10-21	2026-10-24	google-trends
-夏宇童	strong30	2026-10-18	2026-12-02	google-trends
-夏帆	dormant	2026-09-16	2026-09-22	google-trends
-夏莉絲	strong30	2026-11-20	2026-11-27	google-trends
-夜衝武嶺	dormant	2026-09-13	2026-09-19	google-trends
-夢魘絕鎮	strong30	2026-11-25	2026-12-01	google-trends
-大佳	decay	2026-11-15	2026-11-21	google-trends
-大判燒	strong30	2026-11-21	2026-11-27	google-trends
-大坂直美	dormant	2026-09-09	2026-09-14	google-trends
-大士爺	dormant	2026-09-03	2026-09-10	google-trends
-大慶夜市	cooling	2026-11-02	2026-11-05	google-trends
-大成鋼	decay	2026-07-23	2026-11-19	google-trends+google-trends-trending
-大苦薯	decay	2026-11-04	2026-11-10	google-trends
-大茗	dormant	2026-09-16	2026-09-21	google-trends
-大茗抹茶	dormant	2026-09-17	2026-09-21	google-trends
-天気	strong30	2026-08-10	2026-11-30	google-trends
-天瀚	dormant	2026-09-09	2026-09-15	google-trends
-天赦日	dormant	2026-07-15	2026-10-02	google-trends+google-trends-trending
-奚夢瑤	cooling	2026-10-20	2026-10-26	google-trends
-妮基資安	decay	2026-11-05	2026-11-11	google-trends
-妮妃雅	decay	2026-11-13	2026-11-19	google-trends
-始源	active	2026-08-07	2026-11-28	google-trends
-姜保紅	dormant	2026-09-11	2026-09-17	google-trends
-姜妍	decay	2026-11-10	2026-11-13	google-trends
-威克	dormant	2026-07-25	2026-09-18	google-trends+google-trends-trending
-娜然	strong30	2026-11-12	2026-12-06	google-trends
-媽爹	cooling	2026-10-15	2026-10-21	google-trends
-嫁金釵	cooling	2026-10-13	2026-11-02	google-trends
-子兔音	cooling	2026-11-03	2026-11-05	google-trends
-孔晨羽	cooling	2026-10-30	2026-11-04	google-trends
-孔曉振	strong30	2026-08-27	2026-12-02	google-trends
-孔鏘	dormant	2026-07-27	2026-10-01	google-trends+google-trends-trending
-孫佩霞	dormant	2026-09-18	2026-09-23	google-trends
-孫可芳	strong30	2026-11-25	2026-11-29	google-trends
-孫娜恩	cooling	2026-10-19	2026-10-25	google-trends
-孫德榮	strong30	2026-10-08	2026-11-28	google-trends
-孫心然	cooling	2026-10-06	2026-10-12	google-trends
-孫易磊	active	2026-07-15	2026-11-23	google-trends+google-trends-trending
-孫穎莎	cooling	2026-10-08	2026-10-14	google-trends
-孫維君	cooling	2026-10-28	2026-11-03	google-trends
-孫藝真	strong30	2026-06-26	2026-12-07	google-trends
-孫麥傑	active	2026-10-15	2026-12-01	google-trends
-安孝燮	active	2026-12-07	2026-12-07	google-trends
-安成生技	cooling	2026-10-20	2026-10-26	google-trends
-安洗瑩	decay	2026-08-23	2026-11-15	google-trends
-安真慧	strong30	2026-12-04	2026-12-07	google-trends
-安芝儇	cooling	2026-08-14	2026-10-20	google-trends
-宋仲基	decay	2026-07-14	2026-11-11	google-trends
-宋品葳	strong30	2026-10-14	2026-12-04	google-trends
-宋家豪	cooling	2026-11-04	2026-11-05	google-trends
-宋岡陵	decay	2026-11-11	2026-11-17	google-trends
-宋晟睿	dormant	2026-07-27	2026-09-23	google-trends+google-trends-trending
-宋智孝	strong14	2026-07-22	2026-12-07	google-trends+google-trends-trending
-宏匯廣場	cooling	2026-07-11	2026-10-14	google-trends
-宏捷科	cooling	2026-08-08	2026-10-15	google-trends
-宏福苑	strong30	2026-11-27	2026-12-02	google-trends
-宏致	dormant	2026-08-13	2026-09-18	google-trends
-宗山塁	decay	2026-11-14	2026-11-20	google-trends
-宗山壘	decay	2026-11-14	2026-11-20	google-trends
-定穎投控	strong30	2026-09-02	2026-12-07	google-trends
-宜鼎	decay	2026-07-12	2026-11-16	google-trends
-宮崎勤	strong30	2026-11-27	2026-12-02	google-trends
-家登	dormant	2026-09-01	2026-09-15	google-trends
-寇世勳	cooling	2026-10-13	2026-10-19	google-trends
-富世達	cooling	2026-10-09	2026-10-10	google-trends
-富喬	strong30	2026-08-07	2026-12-04	google-trends
-富岡漁港	cooling	2026-10-24	2026-10-30	google-trends
-富採	decay	2026-09-04	2026-11-16	google-trends
-富衛	decay	2026-11-12	2026-11-18	google-trends
-富錦樹	cooling	2026-10-11	2026-10-13	google-trends
-寧夏夜市	cooling	2026-11-04	2026-11-05	google-trends
-寬褲	cooling	2026-07-15	2026-10-19	google-trends+google-trends-trending
-寶山街	decay	2026-11-10	2026-11-13	google-trends
-寶珠陸劇	active	2026-11-20	2026-11-26	google-trends
-封關民調	decay	2026-11-17	2026-11-22	google-trends
-小園海鬥	cooling	2026-09-01	2026-10-08	google-trends
-小小彬	cooling	2026-10-15	2026-10-21	google-trends
-小島秀夫	cooling	2026-09-15	2026-10-26	google-trends
-小嶋陽菜	decay	2026-11-10	2026-11-14	google-trends
-小柑	decay	2026-11-14	2026-11-21	google-trends
-小池淳義	dormant	2026-09-13	2026-09-18	google-trends
-小滿上鍋	decay	2026-11-11	2026-11-17	google-trends
-小玥	cooling	2026-10-13	2026-10-19	google-trends
-小禎	cooling	2026-10-26	2026-10-26	google-trends
-小茉	dormant	2026-09-30	2026-10-06	google-trends
-小薰	cooling	2026-10-28	2026-11-02	google-trends
-尚公主	decay	2026-10-23	2026-11-15	google-trends
-尤雅	cooling	2026-07-16	2026-11-04	google-trends+google-trends-trending
-尹崇堯	dormant	2026-09-15	2026-09-21	google-trends
-尹崇恩	dormant	2026-09-29	2026-10-05	google-trends
-尹敬浩	strong14	2026-07-30	2026-12-06	google-trends
-尹昭德	cooling	2026-10-22	2026-10-28	google-trends
-尹立	strong30	2026-11-29	2026-12-05	google-trends
-屍速禁區	strong30	2026-11-26	2026-12-01	google-trends
-山太士	cooling	2026-10-30	2026-11-05	google-trends
-山東小館	dormant	2026-09-03	2026-09-09	google-trends
-岡田紗佳	dormant	2026-09-07	2026-09-13	google-trends
-峮峮男友	dormant	2026-09-12	2026-09-20	google-trends
-島語	strong30	2026-11-22	2026-11-28	google-trends
-崔佛巖	cooling	2026-10-31	2026-11-05	google-trends
-崔傘	dormant	2026-09-27	2026-10-03	google-trends
-崔祐齊	strong30	2026-11-26	2026-12-04	google-trends
-崔秀彬	cooling	2026-10-20	2026-10-29	google-trends
-嶽啟儒	active	2026-11-19	2026-11-24	google-trends
-嶽東華	dormant	2026-08-24	2026-09-14	google-trends
-川上憲伸	cooling	2026-11-01	2026-11-05	google-trends
-川湖	cooling	2026-08-05	2026-10-15	google-trends
-川湖跌停	cooling	2026-10-10	2026-10-10	google-trends
-川習會	dormant	2026-09-22	2026-09-30	google-trends
-巡視船	cooling	2026-10-23	2026-10-30	google-trends
-左左右右	cooling	2026-10-02	2026-10-08	google-trends
-左楠區	strong30	2026-11-29	2026-12-05	google-trends
-巨人傑	decay	2026-11-10	2026-11-13	google-trends
-巨城	strong30	2026-12-04	2026-12-07	google-trends
-巨有科技	dormant	2026-09-12	2026-09-18	google-trends
-巨虹	strong14	2026-10-08	2026-11-26	google-trends
-巫啟賢	dormant	2026-09-28	2026-09-28	google-trends
-巫苡萱	dormant	2026-07-25	2026-09-14	google-trends+google-trends-trending
-巴毛律師	dormant	2026-09-08	2026-09-14	google-trends
-巴逆逆	strong30	2026-07-22	2026-11-30	google-trends+google-trends-trending
-巴鈺	decay	2026-11-04	2026-11-10	google-trends
-帆乃香	cooling	2026-10-24	2026-10-26	google-trends
-師鐸獎	strong30	2026-07-21	2026-11-30	google-trends+google-trends-trending
-席惟倫	dormant	2026-10-01	2026-10-07	google-trends
-席曼寧	cooling	2026-11-02	2026-11-05	google-trends
-常美	cooling	2026-10-13	2026-10-19	google-trends
-幣安被盜	cooling	2026-10-31	2026-11-01	google-trends
-平愛梨	cooling	2026-11-02	2026-11-05	google-trends
-平次和葉	cooling	2026-10-12	2026-10-19	google-trends
-平良海馬	strong30	2026-09-12	2026-12-01	google-trends
-平良翔太	dormant	2026-09-15	2026-09-20	google-trends
-平野惠一	decay	2026-07-08	2026-11-17	google-trends+google-trends-trending
-幻世錄	dormant	2026-09-11	2026-09-17	google-trends
-庇護工場	dormant	2026-08-21	2026-09-12	google-trends
-庭瑄	decay	2026-11-04	2026-11-10	google-trends
-康世明	dormant	2026-09-28	2026-10-04	google-trends
-康舒	strong30	2026-08-14	2026-12-07	google-trends
-康那香	cooling	2026-10-09	2026-10-15	google-trends
-康霈	strong30	2026-08-29	2026-12-07	google-trends
-廈金大橋	decay	2026-11-11	2026-11-17	google-trends
-廖任磊	dormant	2026-08-14	2026-09-20	google-trends
-廖凱原	decay	2026-11-14	2026-11-20	google-trends
-廖國宏	dormant	2026-09-07	2026-09-13	google-trends+ptt-gossiping
-廖國豪	cooling	2026-10-13	2026-10-19	google-trends
-廖宜琨	cooling	2026-10-29	2026-11-04	google-trends
-廖玉蕙	strong14	2026-11-10	2026-11-27	google-trends+ptt-gossiping
-廖碧兒	cooling	2026-10-26	2026-11-01	google-trends
-廖筱君	strong30	2026-11-28	2026-12-01	google-trends
-廟東	decay	2026-11-10	2026-11-13	google-trends
-廣宇	cooling	2026-10-21	2026-10-29	google-trends
-廣洋	active	2026-08-20	2026-11-30	google-trends+ptt-gossiping
-廣照宮	cooling	2026-10-11	2026-10-11	google-trends
-延三夜市	decay	2026-09-23	2026-11-17	google-trends
-建滔積	dormant	2026-09-04	2026-09-10	google-trends
-建滔集團	cooling	2026-10-19	2026-10-25	google-trends
-弘記	dormant	2026-09-13	2026-09-18	google-trends
-張一鳴	dormant	2026-09-17	2026-09-23	google-trends
-張仁瑋	strong30	2026-07-24	2026-12-06	google-trends+google-trends-trending
-張介宗	decay	2026-11-10	2026-11-16	google-trends
-張以理	strong30	2026-10-28	2026-12-07	google-trends
-張佳寧	active	2026-09-23	2026-12-07	google-trends
-張倩	dormant	2026-09-16	2026-09-22	google-trends
-張允曦	decay	2026-11-10	2026-11-14	google-trends
-張凌赫	strong30	2026-07-15	2026-12-07	google-trends+google-trends-trending
-張員瑛	active	2026-11-19	2026-11-24	google-trends
-張啟楷	active	2026-10-28	2026-11-24	google-trends
-張善政	strong30	2026-07-12	2026-12-04	google-trends+ptt-gossiping
-張嘉郡	strong30	2026-09-09	2026-12-01	google-trends+ptt-gossiping
-張土火	dormant	2026-09-23	2026-09-29	google-trends
-張堯	strong30	2026-10-13	2026-12-01	google-trends
-張堯是誰	active	2026-11-26	2026-11-27	google-trends
-張士綸	decay	2026-08-08	2026-11-13	google-trends
-張婉瑩	cooling	2026-10-08	2026-10-14	google-trends
-張家瑋	cooling	2026-10-30	2026-11-04	google-trends
-張小燕	strong14	2026-11-20	2026-11-26	google-trends
-張峻	strong30	2026-09-20	2026-12-01	google-trends
-張庭綺	cooling	2026-10-14	2026-10-20	google-trends
-張惇涵	strong30	2026-09-12	2026-12-07	google-trends
-張政禹	cooling	2026-10-18	2026-11-02	google-trends
-張文綺	cooling	2026-10-31	2026-10-31	google-trends
-張斯綱	dormant	2026-10-02	2026-10-07	google-trends
-張曦雯	strong30	2026-11-30	2026-12-06	google-trends
-張書偉	decay	2026-11-16	2026-11-21	google-trends
-張淑娟	dormant	2026-10-01	2026-10-07	google-trends
-張漢忠	strong30	2026-11-30	2026-12-05	google-trends
-張瀚元	dormant	2026-09-20	2026-09-26	google-trends
-張瓊姿	strong14	2026-12-06	2026-12-07	google-trends
-張皓崴	dormant	2026-08-24	2026-09-17	google-trends
-張秀卿	strong30	2026-07-31	2026-12-07	google-trends
-張立東	decay	2026-08-14	2026-11-14	google-trends
-張翔	decay	2026-11-15	2026-11-21	google-trends
-張詩盈	cooling	2026-10-27	2026-11-02	google-trends
-張誠恩	decay	2026-11-14	2026-11-20	google-trends
-張銘祐	cooling	2026-10-26	2026-11-05	google-trends
-張雅屏	decay	2026-11-11	2026-11-17	google-trends
-張雅琴	strong14	2026-10-24	2026-11-25	google-trends+ptt-gossiping
-張雨軒	strong30	2026-12-04	2026-12-07	google-trends
-張騏晟	strong30	2026-10-13	2026-12-05	google-trends
-張魁	active	2026-11-17	2026-11-23	google-trends
-張麗善	dormant	2026-07-10	2026-09-21	google-trends
-強茂	dormant	2026-10-06	2026-10-06	google-trends
-彩晶	decay	2026-09-13	2026-11-13	google-trends
-彩朱	decay	2026-11-16	2026-11-22	google-trends
-彩領	strong30	2026-11-30	2026-12-06	google-trends
-彭佳慧	cooling	2026-07-29	2026-10-10	google-trends
-彭婉如	strong30	2026-12-01	2026-12-07	google-trends
-彭金隆	strong30	2026-11-13	2026-12-07	google-trends
-彭麗媛	dormant	2026-09-03	2026-09-09	google-trends
-彰濱	decay	2026-11-05	2026-11-11	google-trends
-影之刃零	active	2026-08-13	2026-11-24	google-trends+ptt-cchat
-後藤駿太	active	2026-11-17	2026-11-23	google-trends
-徐乃麟	strong30	2026-08-09	2026-11-28	google-trends
-徐亨	strong30	2026-11-23	2026-11-29	google-trends
-徐佳青	cooling	2026-07-29	2026-10-31	google-trends+ptt-gossiping
-徐千晴	strong30	2026-11-28	2026-12-04	google-trends
-徐國勇	decay	2026-07-26	2026-11-14	google-trends+google-trends-trending
-徐培菁	cooling	2026-10-03	2026-10-09	google-trends
-徐基麟	strong14	2026-09-01	2026-11-25	google-trends
-徐嶔煌	strong30	2026-12-02	2026-12-07	google-trends
-徐巧芯	strong30	2026-07-31	2026-12-07	google-trends+ptt-gossiping
-徐新洋	decay	2026-11-10	2026-11-13	google-trends
-徐東珠	decay	2026-11-10	2026-11-16	google-trends
-徐潔兒	dormant	2026-09-18	2026-09-24	google-trends
-徐熙娣	decay	2026-11-12	2026-11-18	google-trends
-徐立信	decay	2026-07-23	2026-11-17	google-trends+google-trends-trending
-徐翔聖	decay	2026-08-08	2026-11-14	google-trends
-徐若熙	cooling	2026-07-28	2026-11-03	google-trends
-徐蔚民	cooling	2026-10-14	2026-10-20	google-trends
-徐藝洋	cooling	2026-10-17	2026-10-23	google-trends
-得正	dormant	2026-09-19	2026-09-24	google-trends
-御嵿	strong14	2026-07-22	2026-12-07	google-trends+google-trends-trending
-復華夜市	dormant	2026-09-19	2026-09-25	google-trends
-德國盃	strong30	2026-12-02	2026-12-07	google-trends
-忍道	cooling	2026-10-09	2026-10-14	google-trends
-志效	cooling	2026-07-29	2026-10-28	google-trends
-忻厚成	strong30	2026-12-02	2026-12-07	google-trends
-恐怖心展	dormant	2026-09-12	2026-09-17	google-trends
-恬妞	strong30	2026-11-23	2026-11-28	google-trends
-惠中	dormant	2026-09-08	2026-09-20	google-trends
-愛莉	decay	2026-11-10	2026-11-11	ptt-gossiping
-愛莉莎莎	decay	2026-08-01	2026-11-16	google-trends
-慄原陵矢	cooling	2026-10-16	2026-10-16	google-trends
-慈航寺	cooling	2026-10-17	2026-10-23	google-trends
-應佳妤	strong30	2026-11-19	2026-12-05	google-trends
-應繼分	strong30	2026-11-20	2026-12-05	google-trends
-戈偉如	decay	2026-11-11	2026-11-18	google-trends
-成毅	strong30	2026-11-22	2026-12-07	google-trends
-成蕾	strong30	2026-11-26	2026-12-01	google-trends
-成韓彬	active	2026-12-06	2026-12-06	google-trends
-戴培峰	dormant	2026-09-09	2026-09-09	google-trends
-戴於文	strong30	2026-12-01	2026-12-07	google-trends
-戴正吳	cooling	2026-10-11	2026-10-17	google-trends
-戴立安	strong30	2026-08-26	2026-12-05	google-trends+ptt-gossiping
-戴立綱	strong30	2026-12-01	2026-12-07	google-trends
-戴資穎	cooling	2026-07-25	2026-10-14	google-trends+google-trends-trending
-戶鄉翔徵	strong30	2026-11-25	2026-12-01	google-trends
-打狗祭	cooling	2026-10-11	2026-10-16	google-trends
-投控	dormant	2026-09-05	2026-09-15	google-trends
-投錯票匭	strong30	2026-11-29	2026-12-05	google-trends
-拉亞	cooling	2026-10-24	2026-10-25	google-trends
-拾光祭	strong30	2026-11-28	2026-12-02	google-trends
-持械入宋	strong14	2026-11-10	2026-11-25	google-trends
-掀背車	strong30	2026-07-20	2026-12-07	google-trends+google-trends-trending
-採子	strong14	2026-10-30	2026-11-25	google-trends
-揚博	dormant	2026-08-15	2026-09-25	google-trends
-換乘戀愛	strong30	2026-11-29	2026-12-04	google-trends
-搖滾臺中	cooling	2026-10-31	2026-11-05	google-trends
-撒錢哥	decay	2026-11-04	2026-11-10	google-trends
-擇捉島	cooling	2026-10-15	2026-10-21	google-trends
-擷發科技	cooling	2026-10-21	2026-10-21	google-trends
-敬鵬	strong30	2026-10-16	2026-12-07	google-trends
-文廷	dormant	2026-09-15	2026-09-15	google-trends
-文懿	cooling	2026-10-08	2026-10-14	google-trends
-文曄	dormant	2026-08-07	2026-09-10	google-trends
-斯佐科斯	decay	2026-11-03	2026-11-12	google-trends
-新喀裡多	dormant	2026-09-28	2026-10-03	google-trends
-新日興	cooling	2026-08-28	2026-11-02	google-trends
-新纖	dormant	2026-09-02	2026-09-16	google-trends
-方媛	cooling	2026-10-21	2026-10-27	google-trends
-方芳	decay	2026-11-10	2026-11-13	google-trends
-方芳芳	cooling	2026-10-12	2026-10-18	google-trends
-方馨	dormant	2026-09-12	2026-09-17	google-trends
-方鬱婷	cooling	2026-10-27	2026-10-27	google-trends
-於冠華	cooling	2026-08-04	2026-10-18	google-trends
-於子育	cooling	2026-10-27	2026-11-02	google-trends
-施文彬	cooling	2026-08-23	2026-10-30	google-trends
-施昇輝	strong30	2026-11-05	2026-12-05	google-trends
-施晗	cooling	2026-10-13	2026-10-19	google-trends
-日出茶太	strong30	2026-11-26	2026-12-01	google-trends
-日東紡	cooling	2026-10-07	2026-10-13	google-trends
-日股休市	strong30	2026-08-12	2026-11-29	google-trends
-日電貿	cooling	2026-07-22	2026-10-15	google-trends+google-trends-trending
-早田希娜	cooling	2026-10-16	2026-10-22	google-trends
-旺宏	strong30	2026-06-25	2026-12-07	google-trends+google-trends-trending
-旺宏法	cooling	2026-10-28	2026-10-28	google-trends
-旺宏股票	cooling	2026-07-21	2026-10-12	google-trends+google-trends-trending
-旺宏電子	strong14	2026-07-30	2026-12-04	google-trends
-旺矽	cooling	2026-08-18	2026-10-19	google-trends
-昇達科	strong30	2026-07-15	2026-12-07	google-trends+google-trends-trending
-明居正	cooling	2026-09-14	2026-10-18	google-trends
-明晟	strong30	2026-09-02	2026-12-07	google-trends
-星乃	cooling	2026-10-22	2026-10-27	google-trends
-星原	strong30	2026-11-21	2026-12-07	google-trends+ptt-cchat
-星布	active	2026-12-05	2026-12-06	ptt-cchat
-星月茶行	cooling	2026-10-28	2026-11-03	google-trends
-星街彗星	decay	2026-11-13	2026-11-20	google-trends
-星野源	cooling	2026-10-14	2026-10-20	google-trends
-春美	strong30	2026-11-22	2026-11-28	google-trends
-昱承藥局	dormant	2026-09-05	2026-09-11	google-trends
-時之笛	decay	2026-09-09	2026-11-14	google-trends+ptt-cchat
-景燃	dormant	2026-09-09	2026-09-11	ptt-cchat
-晶心科	cooling	2026-10-17	2026-10-26	google-trends
-晶心科技	cooling	2026-10-21	2026-10-27	google-trends
-晶法	cooling	2026-11-04	2026-11-04	google-trends
-晶豪科	strong30	2026-07-31	2026-12-01	google-trends
-智原	cooling	2026-08-01	2026-11-04	google-trends
-智媛	cooling	2026-10-14	2026-10-14	google-trends
-曹佑寧	cooling	2026-10-22	2026-10-28	google-trends
-曹興誠	active	2026-10-15	2026-12-01	google-trends+ptt-gossiping
-曹雅雯	strong30	2026-07-12	2026-11-28	google-trends
-曾之喬	active	2026-11-17	2026-11-23	google-trends
-曾之婕	strong30	2026-11-29	2026-12-05	google-trends
-曾俊欣	decay	2026-11-05	2026-11-11	google-trends
-曾國城	dormant	2026-09-01	2026-09-21	google-trends
-曾寶儀	cooling	2026-10-26	2026-11-01	google-trends
-曾峻嶽	strong30	2026-08-02	2026-12-07	google-trends
-曾心慧	cooling	2026-10-26	2026-11-01	google-trends
-曾智希	strong14	2026-07-15	2026-12-07	google-trends+google-trends-trending
-曾浩哲	strong30	2026-12-01	2026-12-07	google-trends
-曾獻瑩	cooling	2026-10-12	2026-10-18	google-trends
-曾玟學	strong30	2026-11-29	2026-12-05	google-trends
-曾盈富	decay	2026-11-10	2026-11-16	google-trends
-曾盈進	dormant	2026-09-30	2026-10-06	google-trends
-曾祥鈞	dormant	2026-09-14	2026-09-14	google-trends
-曾聖凱	strong30	2026-11-10	2026-12-02	google-trends
-曾莞婷	decay	2026-11-03	2026-11-20	google-trends
-曾鈴媛	strong30	2026-11-24	2026-11-30	google-trends
-曾雅妮	strong30	2026-10-12	2026-12-07	google-trends
-曾頌恩	cooling	2026-07-26	2026-10-25	google-trends+google-trends-trending
-曾馨瑩	strong30	2026-07-25	2026-11-30	google-trends+google-trends-trending
-曾麗燕	cooling	2026-10-29	2026-11-04	google-trends
-朗希	decay	2026-07-19	2026-11-12	google-trends+google-trends-trending
-末路兼職	cooling	2026-11-02	2026-11-05	google-trends
-本獸	cooling	2026-10-18	2026-10-24	google-trends
-本田仁海	cooling	2026-11-01	2026-11-05	google-trends
-朱安雄	dormant	2026-09-11	2026-09-17	google-trends
-朱德庸	cooling	2026-11-03	2026-11-05	google-trends
-朱志生	cooling	2026-10-18	2026-10-24	google-trends
-朱暖英	active	2026-11-30	2026-12-05	google-trends
-朱海君	decay	2026-08-27	2026-11-12	google-trends
-朱珍瑤	cooling	2026-10-17	2026-10-24	google-trends
-朱鳳蓮	dormant	2026-07-16	2026-09-19	google-trends
-朱麗蒨	cooling	2026-10-20	2026-10-26	google-trends
-李㼈	cooling	2026-10-14	2026-10-20	google-trends
-李世乭	cooling	2026-10-25	2026-10-31	google-trends
-李世榮	strong14	2026-11-30	2026-12-06	google-trends
-李伯利	strong30	2026-11-30	2026-12-05	google-trends
-李佳薇	dormant	2026-09-04	2026-09-10	google-trends
-李來希	decay	2026-07-03	2026-11-11	google-trends+google-trends-trending
-李侑菲	dormant	2026-09-06	2026-09-12	google-trends
-李先彬	decay	2026-10-16	2026-11-18	google-trends
-李光洙	strong14	2026-08-02	2026-11-26	google-trends
-李其燊	strong14	2026-12-05	2026-12-07	google-trends
-李到晛	strong30	2026-07-21	2026-11-30	google-trends+google-trends-trending
-李博偉	cooling	2026-11-01	2026-11-05	google-trends
-李又汝	dormant	2026-07-30	2026-09-12	google-trends
-李吳永勤	dormant	2026-09-03	2026-09-09	google-trends
-李善貞	cooling	2026-10-23	2026-10-28	google-trends
-李在明	dormant	2026-08-11	2026-10-07	google-trends
-李多海	strong14	2026-12-05	2026-12-07	google-trends
-李妍慧	cooling	2026-10-08	2026-10-22	google-trends
-李姃垠	dormant	2026-09-11	2026-09-16	google-trends
-李孝悌	dormant	2026-08-27	2026-09-15	google-trends
-李安妮	active	2026-10-13	2026-11-27	google-trends
-李宓	cooling	2026-07-31	2026-10-30	google-trends
-李宗賢	strong14	2026-12-06	2026-12-07	google-trends
-李官熙	dormant	2026-08-30	2026-09-20	google-trends
-李富城	cooling	2026-10-30	2026-11-04	google-trends
-李嶽蒼	cooling	2026-10-28	2026-11-03	google-trends
-李建復	cooling	2026-10-20	2026-10-26	google-trends
-李彥秀	cooling	2026-07-27	2026-10-19	google-trends+google-trends-trending
-李怡貞	decay	2026-09-18	2026-11-22	google-trends
-李恕權	dormant	2026-09-07	2026-09-13	google-trends
-李惠暄	active	2026-11-18	2026-11-24	google-trends
-李慧芝	strong14	2026-07-26	2026-12-04	google-trends+google-trends-trending
-李承泰	cooling	2026-10-18	2026-10-26	google-trends
-李文儀	cooling	2026-11-03	2026-11-05	google-trends
-李新	dormant	2026-09-09	2026-09-15	google-trends
-李旼赫	dormant	2026-09-15	2026-09-20	google-trends
-李昀銳	strong30	2026-08-15	2026-11-30	google-trends
-李昆穎	active	2026-11-18	2026-11-23	google-trends
-李昌鈺	cooling	2026-10-22	2026-10-28	google-trends
-李明璇	strong30	2026-11-29	2026-12-05	google-trends
-李智凱	dormant	2026-09-25	2026-10-01	google-trends
-李李仁	decay	2026-11-12	2026-11-18	google-trends
-李東軒	cooling	2026-10-11	2026-10-17	google-trends
-李柏毅	dormant	2026-09-06	2026-09-14	google-trends+ptt-gossiping
-李榮華	decay	2026-11-19	2026-11-19	google-trends
-李正皓	decay	2026-08-07	2026-11-10	google-trends
-李永萍	strong30	2026-11-25	2026-12-01	google-trends
-李沐	cooling	2026-10-28	2026-11-02	google-trends
-李沛綾	dormant	2026-09-22	2026-09-28	google-trends
-李泳知	dormant	2026-09-23	2026-09-26	google-trends
-李洪基	dormant	2026-09-12	2026-09-18	google-trends
-李浚赫	strong30	2026-12-05	2026-12-07	google-trends
-李清娥	dormant	2026-09-20	2026-09-26	google-trends
-李源德	cooling	2026-11-02	2026-11-02	google-trends
-李灝宇	strong30	2026-06-26	2026-12-04	google-trends+google-trends-trending
-李烈	decay	2026-08-19	2026-11-14	google-trends
-李珉炯	cooling	2026-10-20	2026-10-26	google-trends
-李珠珢	strong30	2026-07-04	2026-12-01	google-trends+google-trends-trending
-李珮瑄	cooling	2026-10-09	2026-10-09	google-trends
-李瑞鎮	strong30	2026-11-26	2026-12-04	google-trends
-李盛新	strong30	2026-11-23	2026-11-29	google-trends
-李相赫	decay	2026-10-11	2026-11-15	google-trends
-李眉蓁	strong30	2026-11-29	2026-12-05	google-trends
-李碩彬	cooling	2026-10-29	2026-11-03	google-trends
-李秀姬	strong14	2026-11-20	2026-11-25	google-trends
-李翔宙	cooling	2026-10-08	2026-10-14	google-trends
-李蒨蓉	cooling	2026-08-28	2026-10-22	google-trends
-李豪宰	active	2026-12-07	2026-12-07	google-trends
-李貴發	decay	2026-11-13	2026-11-19	google-trends
-李赫宰	dormant	2026-09-11	2026-09-17	google-trends
-李道翔	cooling	2026-10-28	2026-11-03	google-trends
-李銘順	cooling	2026-10-19	2026-10-27	google-trends
-李長庚	strong30	2026-11-28	2026-12-04	google-trends
-李雅英	strong30	2026-06-26	2026-11-28	google-trends
-李雪琴	strong30	2026-11-25	2026-11-30	google-trends
-李靚蕾	strong30	2026-12-01	2026-12-07	google-trends
-李飛飛	active	2026-09-30	2026-11-23	google-trends
-李驥	cooling	2026-10-24	2026-10-30	google-trends
-杜德偉	dormant	2026-09-14	2026-09-20	google-trends
-杜忠誥	cooling	2026-10-30	2026-11-05	google-trends
-杜文卿	strong30	2026-11-24	2026-12-07	google-trends
-杜篤之	strong30	2026-11-24	2026-11-29	google-trends
-杜金龍	strong14	2026-08-06	2026-11-26	google-trends
-杭特薛佛	cooling	2026-10-22	2026-10-27	google-trends
-東捷	dormant	2026-09-08	2026-09-16	google-trends
-東泉	active	2026-11-17	2026-11-23	google-trends
-松島輝空	cooling	2026-10-10	2026-11-05	google-trends
-松濤苑	cooling	2026-10-23	2026-10-29	google-trends
-林世柱	cooling	2026-10-10	2026-10-15	google-trends
-林世珠	cooling	2026-10-09	2026-10-15	google-trends
-林乃立	strong14	2026-11-22	2026-11-25	google-trends
-林之昀	dormant	2026-09-05	2026-09-10	google-trends
-林予晞	dormant	2026-09-13	2026-09-19	google-trends
-林亭莉	dormant	2026-09-17	2026-09-23	google-trends
-林亮君	strong14	2026-07-29	2026-12-02	google-trends+ptt-gossiping
-林伯翰	dormant	2026-09-15	2026-09-21	google-trends
-林佾葳	decay	2026-09-22	2026-11-20	google-trends
-林依婷	dormant	2026-09-15	2026-09-21	google-trends
-林俊憲	active	2026-10-12	2026-11-28	google-trends
-林俊易	dormant	2026-07-23	2026-09-22	google-trends+google-trends-trending
-林冠臣	cooling	2026-10-27	2026-11-02	google-trends
-林凱威	cooling	2026-10-30	2026-11-05	google-trends
-林君陽	cooling	2026-10-29	2026-11-02	google-trends
-林國漳	decay	2026-09-04	2026-11-13	google-trends
-林姿妙	decay	2026-11-05	2026-11-11	google-trends
-林宇澤	strong30	2026-11-30	2026-12-05	google-trends
-林宏銘	cooling	2026-08-20	2026-11-05	google-trends
-林岱安	dormant	2026-08-04	2026-09-23	google-trends
-林岱樺	dormant	2026-08-04	2026-09-16	google-trends
-林嶽平	active	2026-07-22	2026-11-23	google-trends+google-trends-trending
-林嶽谷	strong30	2026-12-04	2026-12-07	google-trends
-林庭謙	decay	2026-08-06	2026-11-15	google-trends
-林廷奕	strong30	2026-12-02	2026-12-07	google-trends
-林廷憶	cooling	2026-10-28	2026-11-02	google-trends
-林廷翰	strong30	2026-12-05	2026-12-07	google-trends+ptt-gossiping
-林得恩	decay	2026-10-10	2026-11-22	google-trends
-林志成	strong30	2026-11-17	2026-11-28	google-trends
-林憲銘	dormant	2026-07-25	2026-09-23	google-trends+google-trends-trending
-林採緹	cooling	2026-11-03	2026-11-05	google-trends
-林揚庭	strong30	2026-11-29	2026-12-05	google-trends
-林旺仁	dormant	2026-09-15	2026-09-21	google-trends
-林易霆	dormant	2026-08-24	2026-09-08	google-trends
-林昱珉	strong30	2026-07-24	2026-12-05	google-trends+google-trends-trending
-林智妍	strong14	2026-11-25	2026-11-25	google-trends
-林暉盛	strong14	2026-11-22	2026-11-26	google-trends
-林曉培	dormant	2026-09-13	2026-09-13	google-trends
-林書煒	dormant	2026-09-03	2026-09-11	google-trends
-林書逸	cooling	2026-10-09	2026-10-15	google-trends
-林本堅	dormant	2026-09-13	2026-09-18	google-trends
-林杏兒	cooling	2026-07-27	2026-10-26	google-trends+google-trends-trending
-林柏佑	strong30	2026-11-24	2026-11-30	google-trends
-林楚茵	cooling	2026-07-27	2026-11-05	google-trends+google-trends-trending
-林欽榮	strong14	2026-12-05	2026-12-07	google-trends
-林汝洲	dormant	2026-09-05	2026-09-11	google-trends
-林泓育	cooling	2026-10-30	2026-11-04	google-trends
-林洲民	cooling	2026-10-23	2026-10-29	google-trends
-林淑容	strong14	2026-09-09	2026-12-07	google-trends
-林淑茵	decay	2026-11-11	2026-11-17	google-trends
-林澤彬	dormant	2026-08-09	2026-09-21	google-trends
-林煒	cooling	2026-08-09	2026-11-04	google-trends
-林玟誼	dormant	2026-08-23	2026-09-13	google-trends
-林琇琪	strong30	2026-11-28	2026-12-04	google-trends
-林登義	cooling	2026-10-26	2026-11-01	google-trends
-林祈烽	strong30	2026-12-01	2026-12-07	google-trends+ptt-gossiping
-林秉宥	strong30	2026-11-22	2026-11-28	google-trends
-林穎孟	active	2026-11-18	2026-11-24	google-trends
-林美秀	strong14	2026-12-05	2026-12-07	google-trends
-林莎	cooling	2026-08-10	2026-10-13	google-trends
-林襄	strong30	2026-07-18	2026-12-06	google-trends
-林詔恩	cooling	2026-07-27	2026-10-12	google-trends
-林詩棟	dormant	2026-09-23	2026-09-29	google-trends
-林豐喜	dormant	2026-09-15	2026-09-19	google-trends
-林辰勳	cooling	2026-10-22	2026-10-28	google-trends
-林隆璇	cooling	2026-10-26	2026-11-03	google-trends
-林雨宣	cooling	2026-10-06	2026-10-31	google-trends
-林青蓉	dormant	2026-09-08	2026-09-13	google-trends
-林韋君	cooling	2026-10-23	2026-10-29	google-trends
-林飛帆	strong30	2026-07-14	2026-12-07	google-trends
-林鬱婷	cooling	2026-09-29	2026-10-09	google-trends
-查帕卡	decay	2026-11-05	2026-11-12	google-trends
-柯佳嬿	cooling	2026-08-05	2026-11-02	google-trends
-柯宇綸	cooling	2026-10-12	2026-10-12	google-trends
-柯峰茗	decay	2026-11-13	2026-11-16	google-trends
-柯煒林	strong14	2026-08-19	2026-11-29	google-trends
-柯莉絲汀	strong30	2026-09-05	2026-12-05	google-trends
-柯龍	dormant	2026-09-18	2026-09-24	google-trends
-柳智媛	cooling	2026-10-15	2026-10-20	google-trends
-柳淑芳	cooling	2026-10-28	2026-11-03	google-trends
-柴智屏	strong30	2026-12-02	2026-12-07	google-trends
-格什姆島	strong14	2026-11-04	2026-11-25	google-trends
-桃機	dormant	2026-09-13	2026-09-13	google-trends
-梁洪元	strong30	2026-11-25	2026-12-01	google-trends
-梁社漢	cooling	2026-10-24	2026-10-30	google-trends
-梁雲菲	decay	2026-08-14	2026-11-18	google-trends
-條通	cooling	2026-10-17	2026-10-25	google-trends
-梨泰院	cooling	2026-11-01	2026-11-05	google-trends
-棄臺論	cooling	2026-10-10	2026-10-16	google-trends
-棒棒堂	strong14	2026-12-05	2026-12-07	google-trends
-森之市	strong30	2026-11-22	2026-11-28	google-trends
-楊伊湄	strong14	2026-11-10	2026-12-07	google-trends
-楊俊瀚	dormant	2026-09-29	2026-10-05	google-trends
-楊勇緯	dormant	2026-10-01	2026-10-07	google-trends
-楊哲	active	2026-07-20	2026-11-23	google-trends+google-trends-trending
-楊宗達	dormant	2026-09-17	2026-09-23	google-trends
-楊寶楨	strong30	2026-08-29	2026-12-05	google-trends
-楊承勳	dormant	2026-08-07	2026-09-19	google-trends
-楊植鬥	active	2026-08-21	2026-12-05	google-trends+ptt-gossiping
-楊渡	decay	2026-11-10	2026-11-13	google-trends
-楊渡是誰	decay	2026-11-10	2026-11-14	google-trends
-楊瓊瓔	strong30	2026-11-29	2026-12-05	google-trends
-楊立昆	strong30	2026-12-02	2026-12-07	google-trends
-楊繡惠	strong30	2026-08-27	2026-12-07	google-trends
-楊芷瑜	dormant	2026-09-11	2026-09-16	google-trends
-楊薏霖	cooling	2026-10-14	2026-10-19	google-trends
-楊鉯婷	strong14	2026-11-20	2026-11-26	google-trends
-楊銘威	cooling	2026-10-26	2026-11-01	google-trends
-楊鎮浯	cooling	2026-09-04	2026-10-08	google-trends
-楊閔涵	cooling	2026-10-20	2026-10-21	google-trends
-楊雁雁	strong30	2026-11-23	2026-11-29	google-trends
-榕榕子	decay	2026-11-13	2026-11-19	google-trends
-樸寶劍	cooling	2026-10-17	2026-10-23	google-trends
-樸恩斌	dormant	2026-09-15	2026-09-21	google-trends
-樸星垠	dormant	2026-07-17	2026-09-11	google-trends+google-trends-trending
-樸智煥	strong14	2026-12-06	2026-12-07	google-trends
-橋本環奈	strong14	2026-12-06	2026-12-07	google-trends
-橫田久則	cooling	2026-11-01	2026-11-05	google-trends
-櫻井翔	cooling	2026-07-18	2026-11-01	google-trends+google-trends-trending
-權恩妃	dormant	2026-09-15	2026-09-21	google-trends
-欣欣百貨	active	2026-11-19	2026-11-24	google-trends
-欣銓	cooling	2026-09-19	2026-10-30	google-trends
-欸你	strong30	2026-08-27	2026-12-04	google-trends
-歐協聯	strong30	2026-10-16	2026-12-02	google-trends
-歐聯	strong30	2026-09-19	2026-12-02	google-trends
-正崴	decay	2026-08-15	2026-11-16	google-trends
-正木智也	decay	2026-11-13	2026-11-22	google-trends
-正達	dormant	2026-06-30	2026-09-10	google-trends+google-trends-trending
-武和宮	cooling	2026-10-21	2026-10-27	google-trends
-武嶺	strong14	2026-09-12	2026-11-26	google-trends
-武嶺賓士	cooling	2026-10-13	2026-10-18	google-trends
-武界落石	decay	2026-11-04	2026-11-10	google-trends
-歲男	decay	2026-11-20	2026-11-21	ptt-gossiping
-段宜恩	strong30	2026-11-30	2026-12-06	google-trends
-段慧琳	decay	2026-11-12	2026-11-18	google-trends
-段體佩	strong30	2026-11-29	2026-12-05	google-trends
-殷悅	dormant	2026-09-10	2026-09-16	google-trends
-殷瑋	strong30	2026-09-07	2026-11-28	google-trends
-比奇堡	dormant	2026-09-13	2026-09-19	google-trends
-毛林林	cooling	2026-10-25	2026-10-31	google-trends
-水官大帝	strong30	2026-11-24	2026-11-29	google-trends
-水母哥	strong30	2026-11-26	2026-12-02	google-trends
-水滴寶劍	decay	2026-11-17	2026-11-21	google-trends
-水砲	cooling	2026-10-15	2026-10-21	google-trends
-永和氣爆	strong30	2026-12-02	2026-12-07	google-trends
-永虹先進	dormant	2026-09-16	2026-09-22	google-trends
-永野芽鬱	strong14	2026-09-07	2026-12-07	google-trends
-永靖夜市	cooling	2026-11-03	2026-11-04	google-trends
-江和樹	strong30	2026-08-01	2026-12-05	google-trends
-江坤宇	cooling	2026-08-03	2026-10-19	google-trends
-江夏豐	active	2026-11-18	2026-11-24	google-trends
-江宏恩	strong30	2026-07-19	2026-12-06	google-trends+google-trends-trending
-江少慶	strong14	2026-08-12	2026-11-26	google-trends
-江熊一楓	cooling	2026-10-16	2026-10-22	google-trends
-江羿潔	dormant	2026-09-24	2026-09-29	google-trends
-池昌旭	strong30	2026-09-13	2026-12-07	google-trends
-池睿恩	cooling	2026-09-03	2026-11-03	google-trends
-汪小菲	cooling	2026-10-23	2026-10-29	google-trends
-汪希苓	strong14	2026-12-07	2026-12-07	google-trends
-汪志冰	cooling	2026-10-22	2026-11-05	google-trends
-汪潔民	active	2026-11-17	2026-11-23	google-trends
-汶汶	dormant	2026-09-06	2026-10-05	google-trends
-汽車拖吊	strong14	2026-12-07	2026-12-07	google-trends
-沈大師	cooling	2026-10-26	2026-11-01	google-trends
-沈政男	cooling	2026-09-07	2026-10-09	google-trends
-沈曉明	strong30	2026-12-02	2026-12-07	google-trends
-沐康	strong30	2026-11-30	2026-12-06	google-trends
-沙央	strong30	2026-10-16	2026-11-29	google-trends
-沛爾生醫	dormant	2026-08-28	2026-09-15	google-trends
-河弦丞	dormant	2026-09-14	2026-09-20	google-trends
-河智媛	cooling	2026-07-28	2026-11-03	google-trends
-河正宇	cooling	2026-10-15	2026-10-21	google-trends
-泓德能源	decay	2026-10-23	2026-11-18	google-trends
-法遵長	strong14	2026-12-01	2026-12-01	google-trends
-泥麵人	cooling	2026-10-18	2026-10-28	google-trends
-泰合	cooling	2026-10-08	2026-10-27	google-trends
-泳渡	dormant	2026-09-20	2026-09-26	google-trends
-洪一峰	cooling	2026-10-24	2026-10-29	google-trends
-洪佩瑜	decay	2026-11-17	2026-11-22	google-trends
-洪佳君	cooling	2026-10-20	2026-10-26	google-trends
-洪健益	cooling	2026-09-12	2026-10-25	google-trends
-洪婉臻	strong14	2026-09-16	2026-12-05	google-trends
-洪慈庸	cooling	2026-10-10	2026-11-05	google-trends
-洪榮宏	dormant	2026-07-22	2026-10-04	google-trends+google-trends-trending
-洪麗華	decay	2026-11-18	2026-11-21	google-trends
-派偉俊	cooling	2026-08-01	2026-10-17	google-trends
-浩子	strong30	2026-11-28	2026-12-04	google-trends
-浩鼎	decay	2026-11-14	2026-11-20	google-trends
-浪人祭	decay	2026-11-10	2026-11-12	google-trends
-海鯤級	strong30	2026-10-16	2026-11-30	google-trends
-海鯤號	strong30	2026-06-26	2026-12-07	google-trends+google-trends-trending+ptt-gossiping
-涉華	cooling	2026-10-28	2026-11-03	google-trends
-涵涵	cooling	2026-10-14	2026-10-20	google-trends
-淑行	dormant	2026-09-18	2026-09-24	google-trends
-淞鶴	dormant	2026-09-03	2026-09-09	google-trends+ptt-gossiping
-清六食堂	cooling	2026-10-30	2026-11-05	google-trends
-渋谷謙人	decay	2026-11-10	2026-11-15	google-trends
-湯家豪	dormant	2026-09-13	2026-09-19	google-trends
-湯舒雯	cooling	2026-10-25	2026-10-30	google-trends
-溫世政	dormant	2026-09-04	2026-09-08	google-trends
-溫俊勇	strong30	2026-11-24	2026-11-30	google-trends
-溫兆宇	strong14	2026-11-20	2026-11-25	google-trends
-溫翠蘋	cooling	2026-10-15	2026-10-21	google-trends
-滴能兒	strong14	2026-11-10	2026-12-07	ptt-gossiping
-漁光島	cooling	2026-10-25	2026-10-31	google-trends
-漢光演習	cooling	2026-07-27	2026-10-28	google-trends
-漢測	dormant	2026-09-04	2026-09-29	google-trends
-漢測抽籤	dormant	2026-09-09	2026-09-14	google-trends
-漢磊	cooling	2026-07-14	2026-10-21	google-trends
-漢翔	dormant	2026-07-25	2026-09-15	google-trends+google-trends-trending
-潔晞	dormant	2026-09-15	2026-09-20	google-trends
-潘健成	strong14	2026-08-08	2026-11-26	google-trends
-潘天鴻	dormant	2026-09-11	2026-09-17	google-trends
-潘孟安	strong30	2026-07-20	2026-12-07	google-trends+google-trends-trending
-潘採宸	dormant	2026-09-10	2026-09-11	google-trends
-潮派鹿港	cooling	2026-10-17	2026-10-23	google-trends
-澎恰恰	cooling	2026-09-14	2026-10-17	google-trends
-澤尻英	dormant	2026-09-12	2026-09-16	google-trends
-濱川	cooling	2026-10-14	2026-10-20	google-trends
-火人祭	dormant	2026-09-04	2026-09-10	google-trends
-火球祭	decay	2026-11-11	2026-11-20	google-trends
-無極汰那	strong30	2026-11-21	2026-11-27	google-trends
-無職	dormant	2026-08-18	2026-09-16	ptt-cchat
-焦佑鈞	strong30	2026-11-11	2026-11-29	google-trends
-焦凡凡	cooling	2026-10-17	2026-10-24	google-trends
-然竣	strong14	2026-12-06	2026-12-07	google-trends
-熊海靈	decay	2026-11-11	2026-11-21	google-trends
-營邦	cooling	2026-10-09	2026-10-15	google-trends
-爾羅	cooling	2026-08-18	2026-11-01	google-trends
-牛奶針	cooling	2026-07-14	2026-11-05	google-trends
-物調券	cooling	2026-10-31	2026-11-05	google-trends
-特戰英豪	cooling	2026-10-29	2026-11-03	google-trends
-特留分	strong30	2026-07-26	2026-12-05	google-trends+google-trends-trending+ptt-gossiping
-狄鶯	strong14	2026-07-02	2026-11-25	google-trends+google-trends-trending
-狩野舞子	dormant	2026-09-05	2026-09-11	google-trends
-狼師	dormant	2026-09-16	2026-09-22	google-trends
-猛健樂	decay	2026-11-11	2026-11-11	google-trends+ptt-gossiping
-玉城丹尼	dormant	2026-09-14	2026-09-20	google-trends
-玉城蒂娜	cooling	2026-10-10	2026-10-16	google-trends
-玉璽酒	cooling	2026-10-29	2026-11-04	google-trends
-玉簟秋	cooling	2026-10-13	2026-11-05	google-trends
-王丁築	cooling	2026-10-29	2026-11-04	google-trends
-王乃伃	cooling	2026-10-03	2026-10-08	google-trends
-王俐人	dormant	2026-07-14	2026-09-17	google-trends
-王健陞	dormant	2026-09-08	2026-09-14	google-trends
-王兆傑	cooling	2026-11-02	2026-11-03	google-trends
-王冠閎	decay	2026-09-26	2026-11-13	google-trends
-王勝偉	active	2026-11-26	2026-11-26	google-trends
-王國贊	strong30	2026-10-17	2026-12-07	google-trends
-王夏紅	dormant	2026-09-05	2026-09-11	google-trends
-王妤嫻	cooling	2026-10-09	2026-10-15	google-trends
-王威晨	decay	2026-09-10	2026-11-12	google-trends
-王婉諭	cooling	2026-07-20	2026-11-02	google-trends+google-trends-trending+ptt-gossiping
-王子璇	decay	2026-11-10	2026-11-12	google-trends
-王彥程	cooling	2026-07-24	2026-10-20	google-trends+google-trends-trending
-王心恬	cooling	2026-10-22	2026-10-28	google-trends
-王志豐	dormant	2026-09-12	2026-09-18	google-trends
-王忠銘	strong30	2026-11-29	2026-12-05	google-trends
-王思佳	active	2026-12-07	2026-12-07	google-trends
-王政彥	dormant	2026-09-15	2026-09-21	google-trends
-王文洋	cooling	2026-07-25	2026-11-02	google-trends+google-trends-trending
-王星越	active	2026-10-11	2026-11-23	google-trends
-王曦雨	cooling	2026-10-14	2026-10-20	google-trends
-王柏傑	strong30	2026-12-05	2026-12-07	google-trends
-王柏融	decay	2026-11-10	2026-11-16	google-trends
-王楚欽	strong14	2026-07-27	2026-12-07	google-trends
-王楚然	decay	2026-11-10	2026-11-14	google-trends
-王欣瑜	cooling	2026-10-13	2026-10-19	google-trends
-王沛清	dormant	2026-09-09	2026-09-13	google-trends
-王泉仁	cooling	2026-07-19	2026-11-05	google-trends+google-trends-trending
-王淑麗	cooling	2026-10-23	2026-10-29	google-trends
-王滿嬌	strong30	2026-11-20	2026-11-28	google-trends
-王秋冠	dormant	2026-09-18	2026-09-23	google-trends
-王美惠	strong30	2026-10-12	2026-12-04	google-trends
-王義川	strong14	2026-10-15	2026-11-26	google-trends
-王耀慶	strong30	2026-12-01	2026-12-07	google-trends
-王育敏	decay	2026-08-12	2026-11-18	google-trends+ptt-gossiping
-王銘嶼	dormant	2026-08-12	2026-09-08	google-trends
-王韻築	cooling	2026-11-03	2026-11-05	google-trends
-王顯瑜	active	2026-09-14	2026-12-01	google-trends+ptt-gossiping
-王馨平	cooling	2026-10-07	2026-10-12	google-trends
-王鴻嬪	active	2026-11-18	2026-11-24	google-trends
-王鴻薇	active	2026-10-13	2026-11-23	google-trends
-王鶴棣	dormant	2026-07-23	2026-09-23	google-trends+google-trends-trending
-玩股網	strong14	2026-08-24	2026-11-25	google-trends
-珍琳	dormant	2026-09-19	2026-09-25	google-trends
-班鐵翔	dormant	2026-09-19	2026-09-25	google-trends
-瑞昱	dormant	2026-08-01	2026-09-15	google-trends
-瑞瑪席丹	cooling	2026-10-19	2026-11-02	google-trends
-瑞軒	cooling	2026-08-22	2026-10-27	google-trends
-瑟七	cooling	2026-10-22	2026-10-28	google-trends
-瑪法達	strong30	2026-07-30	2026-12-07	google-trends
-瓦基	decay	2026-11-05	2026-11-11	google-trends
-甘澍宮	strong30	2026-11-22	2026-11-27	google-trends
-甜聿家米	strong30	2026-12-02	2026-12-07	google-trends
-田啟文	active	2026-07-13	2026-11-23	google-trends
-田山盛國	active	2026-08-27	2026-12-07	google-trends
-田曉雯	strong30	2026-12-01	2026-12-07	google-trends
-田曦薇	decay	2026-10-07	2026-11-21	google-trends
-甲亢哥	dormant	2026-09-11	2026-09-17	google-trends
-甲鬼甲怪	active	2026-11-27	2026-11-28	ptt-gossiping
-申惠善	strong30	2026-11-24	2026-11-30	google-trends
-申智恩	dormant	2026-09-25	2026-10-01	google-trends
-申皓瑋	dormant	2026-09-14	2026-09-20	google-trends
-申知原	dormant	2026-09-06	2026-09-12	google-trends
-男大生	active	2026-12-06	2026-12-07	ptt-gossiping
-畢凱艦長	cooling	2026-10-31	2026-11-01	google-trends
-畢書盡	dormant	2026-09-06	2026-09-21	google-trends
-異環	active	2026-08-14	2026-12-07	ptt-cchat
-異病偵探	decay	2026-11-11	2026-11-20	google-trends
-疲老闆	decay	2026-11-05	2026-11-11	google-trends
-白合	active	2026-08-31	2026-11-23	ptt-gossiping
-白喬茵	strong30	2026-10-15	2026-12-05	google-trends
-白嘉莉	strong30	2026-11-27	2026-12-05	google-trends
-白埔	dormant	2026-09-02	2026-09-09	google-trends
-白宇帆	cooling	2026-11-01	2026-11-05	google-trends
-白家綺	strong30	2026-07-17	2026-12-07	google-trends+google-trends-trending
-白珍熙	dormant	2026-09-08	2026-09-14	google-trends
-白蝦	decay	2026-08-31	2026-11-14	google-trends
-白馨儒	active	2026-11-13	2026-11-23	google-trends
-皮可西	strong30	2026-11-29	2026-12-02	google-trends
-盛園	cooling	2026-10-26	2026-11-01	google-trends
-盛夏晴朗	dormant	2026-09-17	2026-09-23	google-trends
-盛艾敬	cooling	2026-10-16	2026-10-29	google-trends
-盟立	strong14	2026-08-12	2026-12-02	google-trends
-監所	cooling	2026-10-27	2026-11-02	google-trends
-盧冠軒	cooling	2026-10-26	2026-11-01	google-trends
-盧可沛	dormant	2026-09-25	2026-09-30	google-trends
-盧東暉	cooling	2026-10-24	2026-10-30	google-trends
-真緒	cooling	2026-11-02	2026-11-02	google-trends
-短今	decay	2026-09-09	2026-11-13	google-trends
-石崇良	strong30	2026-07-22	2026-11-29	google-trends+google-trends-trending+ptt-gossiping
-石川佳純	strong30	2026-11-26	2026-12-01	google-trends
-石舫亙	cooling	2026-10-29	2026-11-04	google-trends
-矽光子學	dormant	2026-07-14	2026-09-12	google-trends
-矽格	cooling	2026-09-19	2026-10-14	google-trends
-矽盾	strong30	2026-09-10	2026-11-29	google-trends
-研傑汽車	decay	2026-11-10	2026-11-12	google-trends
-砷化鎵	active	2026-07-28	2026-11-24	google-trends
-硃色假面	cooling	2026-10-13	2026-10-17	google-trends
-磷化銦	decay	2026-08-02	2026-11-11	google-trends
-磺港	strong30	2026-12-01	2026-12-07	google-trends
-神基	decay	2026-11-11	2026-11-17	google-trends
-神達	strong30	2026-07-02	2026-11-30	google-trends+google-trends-trending
-福士蒼汰	strong30	2026-11-22	2026-11-28	google-trends
-福智	strong30	2026-12-02	2026-12-07	google-trends
-福源	dormant	2026-09-23	2026-09-29	google-trends
-福谷浩司	cooling	2026-10-22	2026-10-28	google-trends
-禮作	decay	2026-11-15	2026-11-21	google-trends
-禾伸堂	strong30	2026-06-26	2026-12-07	google-trends+google-trends-trending
-禾光	decay	2026-11-14	2026-11-20	google-trends
-禾羽	decay	2026-07-31	2026-11-15	google-trends
-秦偉	cooling	2026-10-07	2026-10-13	google-trends
-秦慧珠	decay	2026-08-29	2026-11-21	google-trends+ptt-gossiping
-秦楊	cooling	2026-10-14	2026-10-20	google-trends
-程予希	strong30	2026-11-26	2026-12-01	google-trends
-程萬軍	decay	2026-11-04	2026-11-10	google-trends
-穆熙妍	cooling	2026-10-26	2026-10-31	google-trends
-穎崴	dormant	2026-08-04	2026-09-08	google-trends
-穩懋	decay	2026-07-23	2026-11-19	google-trends+google-trends-trending
-空亡	cooling	2026-10-12	2026-10-17	google-trends
-章澤天	strong30	2026-11-22	2026-11-30	google-trends
-章立衡	strong30	2026-11-27	2026-12-02	google-trends
-竹聯幫	active	2026-07-05	2026-12-07	google-trends+google-trends-trending
-第二杯	dormant	2026-09-10	2026-09-16	google-trends
-等積	dormant	2026-09-06	2026-09-12	google-trends
-管中閔	strong30	2026-08-04	2026-12-07	google-trends
-範國宸	dormant	2026-09-14	2026-09-20	google-trends
-範少勳	cooling	2026-10-27	2026-11-02	google-trends
-範怡文	cooling	2026-06-26	2026-10-26	google-trends
-範振宗	dormant	2026-09-04	2026-09-10	google-trends
-範文偉	cooling	2026-10-30	2026-11-04	google-trends
-範柏絜	strong30	2026-12-02	2026-12-07	google-trends
-範植偉	decay	2026-11-15	2026-11-21	google-trends
-範瑋琪	cooling	2026-09-17	2026-10-27	google-trends
-範立達	decay	2026-11-03	2026-11-11	google-trends
-範雲	strong30	2026-08-06	2026-12-06	google-trends+ptt-gossiping
-築間	strong30	2026-12-01	2026-12-07	google-trends
-簡婕	strong30	2026-12-02	2026-12-07	google-trends
-簡幸甫	dormant	2026-07-29	2026-09-16	google-trends
-簡舒培	cooling	2026-07-17	2026-11-05	google-trends+google-trends-trending
-籤文	cooling	2026-11-03	2026-11-05	google-trends
-米津玄	cooling	2026-10-26	2026-10-27	google-trends
-米津玄師	cooling	2026-10-14	2026-11-05	google-trends
-米玉傑	dormant	2026-09-16	2026-09-22	google-trends
-米高肯恩	strong30	2026-12-02	2026-12-07	google-trends
-精材	active	2026-07-16	2026-11-24	google-trends+google-trends-trending
-精測	cooling	2026-10-30	2026-11-05	google-trends
-紀慶然	dormant	2026-09-14	2026-09-20	google-trends
-紅魔鄉	dormant	2026-09-11	2026-09-14	ptt-cchat
-索羅亞	cooling	2026-10-11	2026-10-17	google-trends
-細野豪志	cooling	2026-11-03	2026-11-05	google-trends
-終末地	active	2026-08-02	2026-11-26	ptt-cchat
-絕命毒師	cooling	2026-10-13	2026-10-20	google-trends
-綠鬣蜥	strong30	2026-08-01	2026-12-04	google-trends
-維格餅家	dormant	2026-10-01	2026-10-07	google-trends
-緒方理貢	cooling	2026-10-30	2026-11-05	google-trends
-緯穎	strong30	2026-07-23	2026-12-02	google-trends+google-trends-trending
-緯穎科技	strong30	2026-07-21	2026-12-02	google-trends+google-trends-trending
-緯穎跌停	cooling	2026-10-17	2026-10-22	google-trends
-織田翔希	decay	2026-09-13	2026-11-16	google-trends
-罪藍之路	strong30	2026-11-21	2026-11-27	google-trends
-羅友志	strong30	2026-12-05	2026-12-07	google-trends
-羅文嘉	strong14	2026-11-20	2026-11-26	google-trends
-羅明才	strong14	2026-07-25	2026-12-07	google-trends+google-trends-trending
-羅智強	strong14	2026-10-08	2026-11-30	google-trends+ptt-gossiping
-羅暎錫	cooling	2026-09-16	2026-10-24	google-trends
-羅淑蕾	strong30	2026-11-22	2026-11-28	google-trends+ptt-gossiping
-美人餘	cooling	2026-10-10	2026-10-20	google-trends
-美時	decay	2026-11-14	2026-11-20	google-trends
-美福倉儲	cooling	2026-10-17	2026-10-23	google-trends
-美秀集團	decay	2026-08-10	2026-11-17	google-trends
-美輪明宏	cooling	2026-10-30	2026-11-05	google-trends
-義有	active	2026-11-30	2026-12-06	google-trends
-翁曉玲	strong30	2026-07-03	2026-11-30	google-trends
-翁語含	strong30	2026-10-30	2026-12-05	google-trends
-翁鈺鈞	dormant	2026-07-20	2026-09-20	google-trends+google-trends-trending
-翟本喬	strong30	2026-11-28	2026-12-02	google-trends
-翠池	active	2026-11-22	2026-11-23	google-trends
-耀華	dormant	2026-09-09	2026-09-15	google-trends
-老藍男	active	2026-11-30	2026-12-02	ptt-gossiping
-耿葳	cooling	2026-11-02	2026-11-05	google-trends
-聖暉	cooling	2026-08-12	2026-10-19	google-trends
-聖槍哥	decay	2026-11-16	2026-11-22	google-trends
-聯一光	cooling	2026-08-28	2026-10-28	google-trends
-聯上澐朗	cooling	2026-10-03	2026-10-09	google-trends
-聯亞	strong30	2026-08-07	2026-12-04	google-trends
-聯友金屬	dormant	2026-07-22	2026-09-14	google-trends+google-trends-trending
-聯茂	strong30	2026-06-26	2026-12-07	google-trends+google-trends-trending
-聯茂電子	active	2026-08-12	2026-12-07	google-trends
-聯鈞	dormant	2026-09-09	2026-09-15	google-trends
-聶雲	cooling	2026-10-26	2026-11-01	google-trends
-肌少症	cooling	2026-07-14	2026-10-28	google-trends
-肖妍倪	dormant	2026-09-19	2026-09-25	google-trends
-股魚	strong30	2026-11-23	2026-11-29	google-trends
-胡宇威	cooling	2026-11-01	2026-11-05	google-trends
-胡小禎	decay	2026-10-15	2026-11-13	google-trends
-胡川安	cooling	2026-11-02	2026-11-05	google-trends
-胡春華	cooling	2026-10-27	2026-11-02	google-trends
-胡漢龑	decay	2026-09-10	2026-11-20	google-trends
-胡玉荷	dormant	2026-09-11	2026-09-17	google-trends
-胡釋安	cooling	2026-10-24	2026-11-05	google-trends
-胡鎮康	cooling	2026-10-18	2026-10-24	google-trends
-臧幼俠	decay	2026-08-18	2026-11-12	google-trends
-致和園	cooling	2026-10-22	2026-10-29	google-trends
-致茂	decay	2026-07-08	2026-11-12	google-trends
-臺亞	cooling	2026-10-09	2026-10-15	google-trends
-臺企銀	decay	2026-09-01	2026-11-11	google-trends
-臺光電	decay	2026-08-16	2026-11-13	google-trends
-臺勝科	cooling	2026-08-11	2026-10-14	google-trends
-臺化	cooling	2026-06-26	2026-10-16	google-trends
-臺所	cooling	2026-10-13	2026-10-19	google-trends
-臺指	cooling	2026-07-22	2026-11-05	google-trends+google-trends-trending
-臺指夜盤	strong30	2026-07-18	2026-12-07	google-trends+google-trends-trending
-臺指期	strong30	2026-08-01	2026-11-30	google-trends
-臺指期貨	strong30	2026-11-25	2026-11-30	google-trends
-臺揚	decay	2026-11-11	2026-11-17	google-trends
-臺新	strong30	2026-07-27	2026-12-07	google-trends
-臺新銀行	decay	2026-10-11	2026-11-13	google-trends
-臺星科	cooling	2026-10-08	2026-10-19	google-trends
-臺期指	decay	2026-11-20	2026-11-20	google-trends
-臺泥	decay	2026-07-02	2026-11-13	google-trends+google-trends-trending
-臺燿	strong30	2026-07-17	2026-11-30	google-trends+google-trends-trending
-臺玻	strong30	2026-08-05	2026-12-07	google-trends
-臺積	decay	2026-10-21	2026-11-21	google-trends
-臺積法說	cooling	2026-10-17	2026-10-21	google-trends
-臺積電	strong14	2026-08-13	2026-12-04	google-trends
-臺股	strong14	2026-08-06	2026-12-01	google-trends
-臺股夜盤	strong30	2026-08-02	2026-12-07	google-trends
-臺股大盤	strong14	2026-09-15	2026-11-25	google-trends
-臺股大跌	strong30	2026-07-30	2026-12-07	google-trends
-臺股斷頭	decay	2026-11-22	2026-11-22	google-trends
-臺股走勢	strong30	2026-11-10	2026-11-30	google-trends
-臺胞證	dormant	2026-09-15	2026-09-15	google-trends
-臺茂	cooling	2026-10-24	2026-10-28	google-trends
-臺茂煙火	cooling	2026-10-10	2026-10-16	google-trends
-臺虹	cooling	2026-07-14	2026-10-28	google-trends+google-trends-trending
-臺表科	cooling	2026-10-15	2026-10-23	google-trends
-臺達電	strong30	2026-07-29	2026-12-07	google-trends
-臺達電子	strong30	2026-10-14	2026-12-01	google-trends
-臺達電法	cooling	2026-07-31	2026-10-30	google-trends
-臺郡	cooling	2026-08-28	2026-10-27	google-trends
-臺鋼雄鷹	dormant	2026-08-16	2026-09-17	google-trends
-臺鐵停駛	strong14	2026-11-10	2026-12-07	google-trends
-臺電停電	cooling	2026-10-25	2026-10-30	google-trends
-臻鼎	cooling	2026-07-21	2026-10-20	google-trends+google-trends-trending
-興南夜市	cooling	2026-10-29	2026-11-04	google-trends
-興記	cooling	2026-10-09	2026-10-15	google-trends
-興達電廠	cooling	2026-11-01	2026-11-05	google-trends
-舒力基	dormant	2026-09-23	2026-09-23	google-trends
-舒華	strong30	2026-10-23	2026-11-29	google-trends
-舒跑杯	decay	2026-11-10	2026-11-14	google-trends
-艾傑旭	cooling	2026-10-06	2026-10-14	google-trends
-艾司摩爾	strong30	2026-07-17	2026-12-04	google-trends+google-trends-trending
-艾敬	cooling	2026-10-23	2026-10-29	google-trends
-艾琳達	cooling	2026-10-19	2026-10-25	google-trends
-艾融	dormant	2026-09-24	2026-09-29	google-trends
-芝芝	dormant	2026-09-20	2026-09-26	google-trends
-英冠	dormant	2026-08-16	2026-09-08	google-trends
-英聯盃	cooling	2026-08-27	2026-11-04	google-trends
-茄子蛋	cooling	2026-10-14	2026-10-20	google-trends
-茲維	decay	2026-11-20	2026-11-20	google-trends
-荒木茜羽	dormant	2026-09-13	2026-09-19	google-trends
-莊人祥	dormant	2026-09-14	2026-09-20	google-trends
-莊凱勛	strong30	2026-11-28	2026-12-04	google-trends
-莊昕諺	decay	2026-09-15	2026-11-14	google-trends
-莊涵雲	dormant	2026-09-12	2026-09-18	google-trends
-莊淑芬	cooling	2026-10-30	2026-11-04	google-trends
-莊瑞雄	decay	2026-08-01	2026-11-19	google-trends
-莊競程	strong30	2026-10-25	2026-11-29	google-trends
-莊維元	decay	2026-11-12	2026-11-18	google-trends
-莊翠雲	cooling	2026-10-15	2026-10-15	google-trends
-莓好	cooling	2026-10-09	2026-10-15	google-trends
-莫彩曦	cooling	2026-10-18	2026-10-24	google-trends
-莫德納	cooling	2026-08-20	2026-10-27	google-trends
-菅野智之	strong30	2026-08-19	2026-12-02	google-trends
-菊展	strong30	2026-11-27	2026-12-04	google-trends
-華城	decay	2026-08-07	2026-11-12	google-trends
-華妃	strong30	2026-11-26	2026-12-01	google-trends
-華莎	strong30	2026-07-20	2026-12-07	google-trends+google-trends-trending
-華錄	strong30	2026-11-30	2026-12-06	google-trends
-萌智子	active	2026-11-21	2026-12-05	ptt-cchat
-落軌	strong14	2026-12-02	2026-12-04	google-trends+ptt-gossiping
-葉人文	decay	2026-11-18	2026-11-19	google-trends
-葉元之	cooling	2026-08-10	2026-11-05	google-trends
-葉建宏	dormant	2026-09-18	2026-09-25	google-trends
-葉林傳	strong30	2026-11-25	2026-11-30	google-trends
-葉芷妤	active	2026-11-23	2026-11-23	google-trends
-葛來儀	strong30	2026-11-25	2026-12-01	google-trends+ptt-gossiping
-葛萊美	active	2026-07-30	2026-11-23	google-trends
-董培倫	cooling	2026-10-30	2026-11-05	google-trends
-董念臺	cooling	2026-10-11	2026-10-17	google-trends
-董璇	dormant	2026-09-07	2026-09-13	google-trends
-蒂蒂	cooling	2026-10-16	2026-10-21	google-trends
-蓋樂世	cooling	2026-09-17	2026-10-18	google-trends
-蔚華科	cooling	2026-09-09	2026-10-22	google-trends
-蔡亦竹	cooling	2026-10-03	2026-10-09	google-trends
-蔡依珊	cooling	2026-08-06	2026-10-31	google-trends
-蔡其昌	strong30	2026-11-02	2026-12-04	google-trends
-蔡凡熙	decay	2026-11-14	2026-11-21	google-trends
-蔡喬菲	cooling	2026-10-27	2026-11-02	google-trends
-蔡坤奇	dormant	2026-09-02	2026-09-08	google-trends
-蔡天鳳	strong30	2026-10-04	2026-12-07	google-trends
-蔡家蓁	decay	2026-10-21	2026-11-14	google-trends
-蔡尚樺	cooling	2026-08-05	2026-11-01	google-trends
-蔡承融	decay	2026-11-10	2026-11-16	google-trends
-蔡政呈	strong30	2026-11-29	2026-12-05	google-trends
-蔡政宜	active	2026-11-30	2026-11-30	google-trends
-蔡文誠	decay	2026-11-16	2026-11-22	google-trends
-蔡文靜	cooling	2026-10-18	2026-10-23	google-trends
-蔡易餘	active	2026-11-18	2026-11-24	google-trends
-蔡正元	dormant	2026-09-08	2026-09-14	google-trends
-蔡沁瑜	active	2026-11-18	2026-11-24	google-trends
-蔡澤俊	cooling	2026-11-01	2026-11-05	google-trends
-蔡玉真	dormant	2026-08-06	2026-09-30	google-trends
-蔡瑞雪	strong30	2026-10-24	2026-11-30	google-trends
-蔡祥	dormant	2026-09-03	2026-09-23	google-trends
-蔡秀彬	cooling	2026-10-11	2026-10-25	google-trends
-蔡詩萍	strong14	2026-10-23	2026-11-26	google-trends+ptt-gossiping
-蔡述彬	dormant	2026-09-03	2026-09-09	google-trends
-蔡黃汝	active	2026-11-01	2026-12-02	google-trends
-蔣孝嚴	strong30	2026-08-05	2026-12-04	google-trends
-蔣少宏	strong30	2026-11-25	2026-12-01	google-trends
-蔣得曦	cooling	2026-09-04	2026-10-22	google-trends
-蔣得聆	dormant	2026-09-04	2026-09-09	google-trends
-蔣惠宇	decay	2026-11-10	2026-11-15	google-trends
-蔣方智怡	cooling	2026-09-14	2026-10-17	google-trends
-蔣智賢	cooling	2026-10-09	2026-10-15	google-trends
-蔣銲	cooling	2026-10-18	2026-11-03	google-trends
-蕭伊	dormant	2026-07-28	2026-09-10	google-trends+ptt-gossiping
-蕭宗煌	active	2026-11-21	2026-11-27	google-trends
-蕭家	strong30	2026-11-24	2026-11-30	google-trends
-蕭敬嚴	cooling	2026-08-17	2026-10-08	google-trends
-蕭文乾	decay	2026-11-18	2026-11-20	google-trends
-蕭燐洪	active	2026-09-03	2026-11-24	google-trends
-蕭玉芬	cooling	2026-10-15	2026-10-21	google-trends
-薑罰新聞	decay	2026-11-10	2026-11-12	google-trends
-薔琵	cooling	2026-10-15	2026-11-01	google-trends
-薔薔	dormant	2026-09-12	2026-09-18	google-trends
-薛仕凌	strong30	2026-11-26	2026-12-01	google-trends
-薛雅俶	cooling	2026-10-26	2026-11-01	google-trends
-藍妮妮	strong30	2026-12-04	2026-12-07	google-trends
-藍心湄	decay	2026-09-20	2026-11-11	google-trends
-藍愷青	strong30	2026-12-02	2026-12-07	google-trends
-藍琪	dormant	2026-10-01	2026-10-02	google-trends
-藝聲	strong30	2026-11-30	2026-12-06	google-trends
-藤浪晉	strong30	2026-11-24	2026-11-30	google-trends
-藥華藥	decay	2026-06-29	2026-11-13	google-trends
-蘇一峰	strong14	2026-07-28	2026-12-07	google-trends
-蘇傳臣	cooling	2026-10-19	2026-10-24	google-trends
-蘇姿豐	strong30	2026-07-20	2026-12-07	google-trends+google-trends-trending
-蘇春槐	cooling	2026-07-20	2026-10-25	google-trends+google-trends-trending
-蘇晏霈	strong30	2026-07-30	2026-12-07	google-trends
-蘇輝湟	decay	2026-10-30	2026-11-20	google-trends
-蘇震清	decay	2026-08-22	2026-11-18	google-trends
-蘭萱	cooling	2026-11-03	2026-11-05	google-trends
-虎行	dormant	2026-09-19	2026-09-22	google-trends
-虞戡平	strong30	2026-11-24	2026-11-29	google-trends
-虞書欣	active	2026-07-12	2026-11-23	google-trends
-蚵仔寮	cooling	2026-10-26	2026-11-01	google-trends
-螺絲粉	active	2026-11-26	2026-11-27	ptt-gossiping
-袁昶平	cooling	2026-09-19	2026-11-03	google-trends
-袁澧林	active	2026-10-14	2026-11-23	google-trends
-袁秀慧	cooling	2026-10-21	2026-10-26	google-trends
-袁騰飛	dormant	2026-09-04	2026-09-09	google-trends
-袒裎相見	strong30	2026-11-27	2026-12-06	google-trends
-被盜轉	strong14	2026-11-21	2026-11-26	google-trends
-裝光電板	decay	2026-11-17	2026-11-20	ptt-gossiping
-裡長	strong30	2026-11-29	2026-12-05	google-trends
-裡長薪水	strong30	2026-12-01	2026-12-07	google-trends
-裡長開票	strong30	2026-11-29	2026-12-05	google-trends
-裴勇浚	strong30	2026-09-13	2026-12-01	google-trends
-裴宗玉	strong14	2026-12-06	2026-12-07	google-trends
-裴洛西	cooling	2026-10-08	2026-10-08	google-trends
-裴琳	dormant	2026-09-16	2026-09-22	google-trends
-西乙	cooling	2026-11-04	2026-11-05	google-trends
-西濱	dormant	2026-09-05	2026-09-11	google-trends
-西田陸浮	strong30	2026-12-02	2026-12-07	google-trends
-見臻科技	strong14	2026-12-06	2026-12-07	google-trends
-許傑程	cooling	2026-10-27	2026-11-02	google-trends
-許光漢	cooling	2026-07-20	2026-11-01	google-trends+google-trends-trending
-許南俊	strong14	2026-12-06	2026-12-07	google-trends
-許原榮	decay	2026-11-21	2026-11-21	google-trends
-許家印	dormant	2026-08-21	2026-09-13	google-trends+ptt-gossiping
-許庭綸	dormant	2026-09-18	2026-09-23	google-trends
-許志豪	strong30	2026-07-19	2026-12-01	google-trends+google-trends-trending
-許採蓁	cooling	2026-11-02	2026-11-03	google-trends
-許智超	cooling	2026-10-29	2026-11-04	google-trends
-許榮哲	cooling	2026-10-22	2026-10-28	google-trends
-許淑華	strong30	2026-10-19	2026-11-27	google-trends+ptt-gossiping
-許琡婷	cooling	2026-10-26	2026-11-01	google-trends
-許美華	cooling	2026-10-31	2026-11-05	google-trends
-許聖梅	cooling	2026-10-08	2026-10-14	google-trends
-許芊芊	dormant	2026-08-15	2026-09-19	google-trends+ptt-gossiping
-許藍方	dormant	2026-09-19	2026-09-25	google-trends
-許雅鈞	cooling	2026-10-09	2026-10-15	google-trends
-許韶恩	strong30	2026-09-12	2026-11-27	google-trends
-詹子萱	decay	2026-09-10	2026-11-14	google-trends
-詹惟中	active	2026-11-22	2026-11-24	google-trends
-詹江村	cooling	2026-07-24	2026-10-26	google-trends+google-trends-trending
-詹為元	cooling	2026-10-24	2026-10-30	google-trends
-誠美材	cooling	2026-10-21	2026-10-30	google-trends
-諸羅搖滾	cooling	2026-10-11	2026-10-17	google-trends
-謝京穎	strong30	2026-08-16	2026-12-07	google-trends
-謝典林	dormant	2026-09-18	2026-09-24	google-trends
-謝典霖	strong30	2026-07-31	2026-12-05	google-trends
-謝和絃	cooling	2026-10-21	2026-10-27	google-trends
-謝啟大	decay	2026-11-10	2026-11-12	google-trends
-謝宜容	strong30	2026-11-26	2026-12-01	google-trends
-謝沛恩	cooling	2026-10-02	2026-10-08	google-trends
-謝淑薇	decay	2026-08-03	2026-11-20	google-trends
-謝玲玲	active	2026-07-21	2026-12-06	google-trends+google-trends-trending
-謝瓊煖	cooling	2026-10-27	2026-11-02	google-trends
-謝盈萱	strong30	2026-10-28	2026-11-29	google-trends
-謝祖武	decay	2026-10-09	2026-11-15	google-trends
-謝章穎	cooling	2026-10-27	2026-11-02	google-trends
-謝衣鳯	dormant	2026-09-08	2026-09-14	google-trends
-謝金晶	dormant	2026-09-07	2026-09-13	google-trends
-謝金河	strong30	2026-06-28	2026-12-07	google-trends
-謝震武	cooling	2026-09-04	2026-10-27	google-trends
-譚伊倫	strong30	2026-11-27	2026-12-04	google-trends
-譚松韻	cooling	2026-09-09	2026-10-27	google-trends
-豬俁周杜	dormant	2026-09-20	2026-09-26	google-trends
-貳路	decay	2026-11-10	2026-11-14	google-trends
-費仔	decay	2026-11-10	2026-11-12	google-trends
-費半	cooling	2026-07-28	2026-11-05	google-trends
-費半大跌	active	2026-10-24	2026-11-23	google-trends
-賀營	dormant	2026-08-12	2026-09-08	google-trends
-資本利得	dormant	2026-09-17	2026-09-17	google-trends
-賈曉晨	strong30	2026-11-21	2026-11-28	google-trends
-賈永婕	strong30	2026-08-05	2026-12-01	google-trends+ptt-gossiping
-賓士男	dormant	2026-09-18	2026-09-24	google-trends
-賓賓哥	dormant	2026-09-08	2026-09-14	google-trends
-賴下沈上	active	2026-11-28	2026-11-30	ptt-gossiping
-賴佩霞	cooling	2026-10-18	2026-10-24	google-trends
-賴冠翟	dormant	2026-09-08	2026-09-14	google-trends
-賴冠霖	dormant	2026-09-10	2026-09-22	google-trends
-賴品妤	strong30	2026-08-01	2026-12-04	google-trends
-賴嶽謙	dormant	2026-09-11	2026-09-11	google-trends
-賴廷與	dormant	2026-10-06	2026-10-06	google-trends
-賴惠員	cooling	2026-10-15	2026-10-21	google-trends
-賴瑞隆	strong30	2026-07-15	2026-12-07	google-trends+google-trends-trending+ptt-gossiping
-賴祥德	strong30	2026-11-23	2026-11-27	google-trends
-賴苡任	strong30	2026-07-30	2026-12-05	google-trends
-賴虹	dormant	2026-09-30	2026-10-06	google-trends
-賴鴻誠	dormant	2026-09-12	2026-09-18	google-trends
-賽揚獎	decay	2026-08-07	2026-11-19	google-trends
-赤峰街	dormant	2026-09-16	2026-09-22	google-trends
-越捷航空	cooling	2026-09-08	2026-10-29	google-trends
-趙今麥	cooling	2026-10-11	2026-10-17	google-trends
-趙寅成	decay	2026-11-10	2026-11-13	google-trends
-趙正平	decay	2026-08-28	2026-11-11	google-trends
-趙震雄	decay	2026-11-10	2026-11-13	google-trends
-趙露思	strong30	2026-08-13	2026-12-02	google-trends
-趙麗穎	cooling	2026-08-26	2026-10-31	google-trends
-路永佳	dormant	2026-09-05	2026-09-11	google-trends
-蹦闆	strong30	2026-07-10	2026-12-07	google-trends+ptt-gossiping
-車侑城	decay	2026-08-23	2026-11-21	google-trends
-車藝蓮	cooling	2026-11-01	2026-11-05	google-trends
-辜仲諒	strong30	2026-08-12	2026-12-01	google-trends
-辜保源	strong30	2026-11-29	2026-12-05	google-trends
-返稅	active	2026-07-29	2026-12-07	google-trends
-迪麗熱巴	decay	2026-07-14	2026-11-16	google-trends+ptt-gossiping
-迷客	cooling	2026-10-29	2026-11-04	google-trends
-迷客夏	decay	2026-10-31	2026-11-18	google-trends
-連定捷	cooling	2026-10-26	2026-11-01	google-trends
-連斐璠	cooling	2026-10-15	2026-10-21	google-trends
-連炳發	cooling	2026-10-28	2026-10-28	google-trends
-逸匯	cooling	2026-10-16	2026-10-22	google-trends
-遇棠	cooling	2026-11-01	2026-11-05	google-trends
-遊佐浩二	cooling	2026-10-16	2026-10-22	google-trends
-遊寶琴	strong30	2026-11-23	2026-11-29	google-trends
-遊庭皓	cooling	2026-10-17	2026-10-23	google-trends
-遊智彬	strong30	2026-09-20	2026-12-04	google-trends
-遊本昌	dormant	2026-09-25	2026-10-01	google-trends
-遊柏芬	active	2026-11-18	2026-11-23	google-trends
-遊淑慧	strong30	2026-09-11	2026-12-07	google-trends
-遊淑貞	cooling	2026-10-28	2026-11-05	google-trends
-遊詩璟	cooling	2026-11-01	2026-11-04	google-trends
-遊錫堃	cooling	2026-10-12	2026-10-25	google-trends
-運動幣	strong14	2026-11-20	2026-11-25	google-trends
-達科塔	cooling	2026-10-20	2026-10-26	google-trends
-邊佑錫	dormant	2026-08-03	2026-10-01	google-trends
-邊荷律	decay	2026-11-10	2026-11-14	google-trends
-邰智源	cooling	2026-10-26	2026-11-01	google-trends
-邱垂正	active	2026-07-30	2026-12-07	google-trends
-邱太三	strong14	2026-12-04	2026-12-07	google-trends
-邱建富	strong30	2026-08-18	2026-12-05	google-trends
-邱慧洳	cooling	2026-10-13	2026-10-16	google-trends
-邱文祥	strong14	2026-11-26	2026-11-27	google-trends
-邱梓銓	active	2026-11-17	2026-11-23	google-trends
-邱毅	strong30	2026-11-30	2026-12-05	google-trends
-邱沁宜	dormant	2026-07-07	2026-10-06	google-trends
-邱澤	decay	2026-11-05	2026-11-19	google-trends
-邱相榤	strong14	2026-11-20	2026-11-26	google-trends
-邱臣遠	strong30	2026-10-14	2026-12-04	google-trends
-邱議瑩	cooling	2026-10-31	2026-11-05	google-trends
-邱軍	strong30	2026-07-09	2026-12-01	google-trends
-邱進益	decay	2026-11-15	2026-11-16	google-trends
-郭世倫	cooling	2026-10-09	2026-11-05	google-trends
-郭信良	strong30	2026-08-06	2026-12-05	google-trends
-郭哲榮	strong30	2026-07-30	2026-11-27	google-trends
-郭婞淳	dormant	2026-09-26	2026-10-02	google-trends
-郭婷筠	cooling	2026-08-22	2026-10-24	google-trends
-郭彬	dormant	2026-09-28	2026-10-04	google-trends
-郭忠祐	strong30	2026-08-09	2026-12-07	google-trends
-郭昭巖	strong30	2026-11-27	2026-12-02	google-trends
-郭昱晴	decay	2026-11-10	2026-11-14	google-trends
-郭時暘	dormant	2026-09-04	2026-09-10	google-trends
-郭晏青	strong30	2026-12-02	2026-12-07	google-trends
-郭永鴻	dormant	2026-09-05	2026-09-10	google-trends
-郭涵煜	cooling	2026-07-13	2026-10-21	google-trends
-郭璽	cooling	2026-10-31	2026-11-03	google-trends
-郭禮伯	dormant	2026-09-09	2026-09-10	google-trends+ptt-gossiping
-郭臺銘	cooling	2026-07-29	2026-11-05	google-trends
-郭貽熹	dormant	2026-09-08	2026-09-13	google-trends
-鄒錫凱	strong30	2026-11-22	2026-11-28	google-trends
-鄧巧佩	strong30	2026-11-29	2026-12-05	google-trends
-鄧愷威	strong30	2026-07-16	2026-11-30	google-trends+google-trends-trending
-鄭人碩	active	2026-11-23	2026-11-23	google-trends
-鄭奇松	cooling	2026-10-09	2026-10-15	google-trends
-鄭宗哲	strong30	2026-06-28	2026-12-07	google-trends+google-trends-trending
-鄭家純	cooling	2026-08-01	2026-10-17	google-trends
-鄭平	cooling	2026-10-16	2026-10-22	google-trends
-鄭平君	cooling	2026-10-06	2026-10-12	google-trends
-鄭怡靜	strong30	2026-08-03	2026-11-27	google-trends
-鄭恩地	dormant	2026-09-06	2026-09-12	google-trends
-鄭方形	dormant	2026-09-12	2026-09-18	google-trends
-鄭明典	decay	2026-07-14	2026-11-12	google-trends+google-trends-trending
-鄭智善	decay	2026-11-10	2026-11-14	google-trends
-鄭朝方	strong30	2026-06-29	2026-12-02	google-trends
-鄭欽文	cooling	2026-09-06	2026-10-17	google-trends
-鄭浩均	cooling	2026-07-19	2026-10-28	google-trends+google-trends-trending
-鄭瑞	dormant	2026-09-05	2026-09-13	google-trends
-鄭英耀	decay	2026-07-14	2026-11-16	google-trends
-鄭進一	cooling	2026-08-28	2026-11-03	google-trends
-鄭運鵬	decay	2026-11-13	2026-11-20	google-trends
-鄭銘謙	cooling	2026-07-22	2026-10-21	google-trends+google-trends-trending
-鄭麗君	cooling	2026-11-01	2026-11-01	google-trends
-重訊	dormant	2026-09-13	2026-09-18	google-trends
-野獸之心	dormant	2026-09-20	2026-09-25	google-trends
-野趣森林	dormant	2026-08-11	2026-09-27	google-trends
-金丸夢鬥	decay	2026-11-13	2026-11-19	google-trends
-金倒永	decay	2026-11-15	2026-11-21	google-trends
-金像電	strong30	2026-10-22	2026-12-04	google-trends
-金劫任務	cooling	2026-10-10	2026-10-15	google-trends
-金十	strong30	2026-11-24	2026-11-30	google-trends
-金娜妍	cooling	2026-08-10	2026-11-05	google-trends
-金子涵	decay	2026-11-10	2026-11-16	google-trends
-金宇彬	cooling	2026-10-09	2026-10-15	google-trends
-金容智	cooling	2026-10-13	2026-10-20	google-trends
-金山電	decay	2026-11-05	2026-11-13	google-trends
-金得春捲	strong30	2026-10-27	2026-12-07	google-trends
-金慧成	cooling	2026-08-31	2026-10-24	google-trends
-金智媛	strong14	2026-09-28	2026-12-04	google-trends
-金武烈	cooling	2026-09-07	2026-10-12	google-trends
-金河成	strong30	2026-08-28	2026-11-27	google-trends
-金泰希	dormant	2026-09-17	2026-09-23	google-trends
-金素梅	cooling	2026-08-21	2026-11-05	google-trends
-金裕貞	decay	2026-10-14	2026-11-10	google-trends
-金賢伊	strong30	2026-10-14	2026-12-07	google-trends
-金賽綸	cooling	2026-07-30	2026-11-02	google-trends
-金鋼狼	dormant	2026-09-11	2026-09-16	ptt-cchat
-針線緣	strong30	2026-07-16	2026-11-28	google-trends+google-trends-trending
-鈴鹿央士	cooling	2026-10-11	2026-10-17	google-trends
-銀赫	dormant	2026-09-12	2026-09-18	google-trends
-鋒燦傳媒	decay	2026-11-14	2026-11-14	google-trends
-錢奕璋	active	2026-11-19	2026-11-24	google-trends
-錢怡君	strong14	2026-10-09	2026-12-07	google-trends
-錢騾	cooling	2026-10-25	2026-10-31	google-trends
-錦明	cooling	2026-10-10	2026-10-19	google-trends
-錦榮	dormant	2026-09-11	2026-09-17	google-trends
-錦雯	cooling	2026-10-20	2026-10-26	google-trends
-鍾佳濱	dormant	2026-09-10	2026-09-16	google-trends+ptt-gossiping
-鍾允華	cooling	2026-11-03	2026-11-05	google-trends
-鍾小平	strong30	2026-09-15	2026-12-05	google-trends+ptt-gossiping
-鍾明軒	strong30	2026-09-04	2026-12-05	google-trends+ptt-gossiping
-鍾東錦	strong30	2026-10-16	2026-12-05	google-trends
-鍾欣凌	strong14	2026-10-27	2026-12-06	google-trends
-鍾沛君	cooling	2026-10-25	2026-10-29	google-trends
-鍾陽	dormant	2026-09-10	2026-09-16	google-trends
-鍾麗淇	dormant	2026-09-12	2026-09-18	google-trends
-鎖螺絲	active	2026-11-25	2026-11-30	ptt-gossiping
-鎧俠	strong30	2026-08-01	2026-12-02	google-trends
-鎬山	decay	2026-11-10	2026-11-15	google-trends
-鏡電視	strong30	2026-12-04	2026-12-07	google-trends
-鑫創	dormant	2026-09-25	2026-10-01	google-trends
-鑫創科技	dormant	2026-09-24	2026-09-30	google-trends
-長科	cooling	2026-10-13	2026-10-19	google-trends
-長鑫	cooling	2026-07-28	2026-10-22	google-trends
-長鑫儲存	cooling	2026-10-19	2026-11-05	google-trends
-長鑫存儲	decay	2026-07-20	2026-11-21	google-trends+google-trends-trending
-閃電狼	dormant	2026-09-01	2026-09-08	google-trends
-開基祖	cooling	2026-10-29	2026-11-02	google-trends
-開市客	decay	2026-11-10	2026-11-13	google-trends
-開幕戦	decay	2026-11-10	2026-11-14	google-trends
-開火開夥	cooling	2026-08-30	2026-10-17	google-trends
-關淑怡	cooling	2026-10-10	2026-10-16	google-trends
-阮慕驊	strong30	2026-06-29	2026-12-06	google-trends+google-trends-trending
-阮經天	dormant	2026-09-09	2026-09-16	google-trends
-阿吉仔	dormant	2026-09-13	2026-09-18	google-trends
-阿圓	cooling	2026-10-23	2026-10-31	google-trends
-阿宏師	dormant	2026-09-02	2026-09-19	google-trends
-阿格麗希	decay	2026-07-25	2026-11-17	google-trends+google-trends-trending
-阿瓦族	strong14	2026-11-20	2026-11-25	google-trends
-阿翰	cooling	2026-08-11	2026-11-02	google-trends
-阿贊初	dormant	2026-09-13	2026-09-17	google-trends
-阿部翔太	strong30	2026-11-22	2026-11-28	google-trends
-限空令	decay	2026-11-10	2026-11-20	google-trends
-陳世凱	strong14	2026-07-21	2026-11-24	google-trends+google-trends-trending
-陳世瑀	dormant	2026-09-10	2026-09-16	google-trends+ptt-gossiping
-陳世軒	strong30	2026-11-10	2026-12-04	google-trends+ptt-gossiping
-陳乃瑜	strong30	2026-11-29	2026-12-05	google-trends
-陳之漢	strong30	2026-07-21	2026-12-02	google-trends+google-trends-trending
-陳亭妃	strong30	2026-07-30	2026-12-07	google-trends+ptt-gossiping
-陳亮妤	strong14	2026-11-19	2026-11-25	google-trends
-陳佩琪	decay	2026-06-26	2026-11-15	google-trends+ptt-gossiping
-陳俞融	strong30	2026-12-01	2026-12-07	google-trends
-陳傑憲	cooling	2026-07-20	2026-10-20	google-trends+google-trends-trending
-陳其邁	strong14	2026-06-26	2026-11-29	google-trends+ptt-gossiping
-陳匡怡	cooling	2026-07-15	2026-10-14	google-trends+google-trends-trending
-陳吉寧	strong30	2026-11-25	2026-12-01	google-trends
-陳善慧	cooling	2026-10-30	2026-11-05	google-trends
-陳嘉偉	dormant	2026-09-20	2026-09-24	google-trends
-陳國在	strong30	2026-11-25	2026-11-30	google-trends
-陳培瑜	cooling	2026-08-02	2026-10-15	google-trends
-陳天仁	strong30	2026-07-12	2026-11-27	google-trends
-陳妍希	cooling	2026-08-08	2026-11-05	google-trends
-陳威達	dormant	2026-09-18	2026-09-24	google-trends
-陳子鴻	dormant	2026-07-11	2026-09-12	google-trends
-陳孝榕	strong30	2026-12-04	2026-12-07	google-trends
-陳孝萱	dormant	2026-07-23	2026-09-21	google-trends+google-trends-trending
-陳孟賢	strong14	2026-08-20	2026-11-26	google-trends
-陳學聖	active	2026-12-04	2026-12-05	google-trends
-陳宥丞	decay	2026-11-15	2026-11-21	google-trends
-陳小菁	dormant	2026-09-04	2026-09-10	google-trends
-陳尚潔	dormant	2026-09-17	2026-09-23	google-trends
-陳峙穎	cooling	2026-10-23	2026-10-29	google-trends
-陳希	strong14	2026-11-25	2026-11-25	google-trends
-陳彥夆	dormant	2026-09-06	2026-09-12	google-trends
-陳彥廷	strong30	2026-11-21	2026-11-29	google-trends
-陳德修	dormant	2026-10-02	2026-10-07	google-trends
-陳忞昕	decay	2026-11-10	2026-11-12	google-trends
-陳念琴	cooling	2026-10-03	2026-10-09	google-trends
-陳思伃	strong30	2026-12-04	2026-12-07	google-trends
-陳怡君	strong30	2026-09-04	2026-12-05	google-trends
-陳怡潔	cooling	2026-10-18	2026-10-24	google-trends
-陳惠珠	strong30	2026-11-29	2026-12-05	google-trends
-陳慕義	cooling	2026-08-16	2026-10-16	google-trends
-陳敏賜	dormant	2026-09-11	2026-10-02	google-trends
-陳昭瑋	strong30	2026-07-30	2026-12-06	google-trends
-陳昭賢	dormant	2026-09-26	2026-10-02	google-trends
-陳晉興	cooling	2026-10-03	2026-10-09	google-trends
-陳晨威	dormant	2026-09-08	2026-09-14	google-trends
-陳智菡	strong14	2026-10-12	2026-11-25	google-trends
-陳曼青	dormant	2026-07-29	2026-09-21	google-trends
-陳柏惟	strong30	2026-10-09	2026-12-07	google-trends
-陳柏渝	dormant	2026-09-17	2026-09-23	google-trends
-陳柏豪	strong30	2026-08-08	2026-12-07	google-trends
-陳沂	strong14	2026-08-11	2026-12-07	google-trends
-陳泰銘	cooling	2026-07-16	2026-10-08	google-trends
-陳淑芳	cooling	2026-07-18	2026-10-19	google-trends+google-trends-trending
-陳澤耀	strong30	2026-10-28	2026-11-29	google-trends
-陳為廷	dormant	2026-09-04	2026-09-10	google-trends+ptt-gossiping
-陳熠	dormant	2026-09-15	2026-09-20	google-trends
-陳玉珍	strong30	2026-10-17	2026-12-05	google-trends+ptt-gossiping
-陳玟卉	dormant	2026-09-28	2026-10-04	google-trends
-陳珮騏	decay	2026-07-29	2026-11-14	google-trends
-陳瑩	strong14	2026-08-02	2026-11-29	google-trends
-陳盈潔	cooling	2026-08-13	2026-10-16	google-trends+ptt-gossiping
-陳盈連	cooling	2026-10-10	2026-10-16	google-trends
-陳盈駿	dormant	2026-07-26	2026-09-17	google-trends+google-trends-trending
-陳睦衡	dormant	2026-08-10	2026-10-02	google-trends
-陳福陽	active	2026-12-06	2026-12-07	google-trends
-陳立武	decay	2026-11-10	2026-11-22	google-trends
-陳竹音	strong14	2026-09-07	2026-11-25	google-trends
-陳紫渝	active	2026-09-09	2026-11-23	google-trends
-陳縕儂	decay	2026-11-11	2026-11-15	google-trends
-陳翠蓮	dormant	2026-08-11	2026-09-21	google-trends
-陳耀訓	dormant	2026-07-29	2026-09-12	google-trends
-陳聖文	strong30	2026-12-01	2026-12-07	google-trends
-陳見賢	dormant	2026-08-01	2026-09-10	google-trends
-陳觀泰	dormant	2026-09-03	2026-09-09	google-trends
-陳語謙	cooling	2026-09-04	2026-10-14	google-trends
-陳謙文	dormant	2026-08-18	2026-09-19	google-trends
-陳超明	active	2026-10-19	2026-11-24	google-trends
-陳重羽	cooling	2026-10-31	2026-11-01	google-trends
-陳重銘	dormant	2026-07-24	2026-09-14	google-trends+google-trends-trending
-陳銳	dormant	2026-09-02	2026-09-08	google-trends
-陳錦錠	strong14	2026-11-29	2026-11-29	google-trends
-陳雅琳	dormant	2026-09-03	2026-09-30	google-trends
-陳雪甄	dormant	2026-07-13	2026-09-13	google-trends
-陳順勝	strong30	2026-12-01	2026-12-07	google-trends
-陳飛宇	dormant	2026-09-11	2026-09-17	google-trends
-陳駿季	cooling	2026-10-30	2026-11-05	google-trends
-陳鳳馨	dormant	2026-08-07	2026-09-23	google-trends
-陳鴻	cooling	2026-07-08	2026-11-01	google-trends
-陸股	decay	2026-11-10	2026-11-13	google-trends
-陽岱鋼	strong30	2026-07-27	2026-11-29	google-trends
-陽柏翔	dormant	2026-09-03	2026-09-09	google-trends
-陽靚	cooling	2026-10-07	2026-10-13	google-trends
-隆豪營造	active	2026-12-02	2026-12-04	google-trends
-集邦科技	active	2026-11-23	2026-11-29	google-trends
-雙帝	strong30	2026-11-24	2026-11-29	google-trends
-雙鴻	decay	2026-07-25	2026-11-18	google-trends+google-trends-trending
-雷嘉汭	dormant	2026-09-19	2026-09-25	google-trends
-雷宇揚	dormant	2026-09-12	2026-09-18	google-trends
-雷皓博	decay	2026-11-15	2026-11-21	google-trends
-電法說	decay	2026-11-04	2026-11-10	google-trends
-電馭叛客	cooling	2026-10-23	2026-10-26	google-trends
-霍啟山	decay	2026-11-13	2026-11-19	google-trends
-霍華	dormant	2026-09-14	2026-09-19	google-trends
-霧鎖王國	cooling	2026-10-18	2026-10-22	google-trends
-霸牛堡	strong30	2026-11-25	2026-12-01	google-trends
-靈糧堂	strong30	2026-11-23	2026-11-29	google-trends
-青山宮	strong30	2026-11-19	2026-12-06	google-trends
-韓瑩	strong14	2026-11-29	2026-11-29	google-trends
-韓秀雅	decay	2026-11-13	2026-11-17	google-trends
-韓華	cooling	2026-11-02	2026-11-05	google-trends
-韓菲	strong30	2026-11-30	2026-12-06	google-trends
-韭留美	decay	2026-11-10	2026-11-20	ptt-cchat
-音文碩	strong14	2026-12-07	2026-12-07	google-trends
-頎邦	cooling	2026-07-24	2026-11-05	google-trends+google-trends-trending
-頎邦科技	dormant	2026-09-18	2026-09-24	google-trends
-預見娛樂	decay	2026-11-12	2026-11-17	google-trends
-頭份市	active	2026-11-30	2026-11-30	google-trends
-顏寬恆	dormant	2026-09-02	2026-09-08	google-trends
-顏正國	cooling	2026-10-09	2026-10-15	google-trends
-顏翎熹	strong30	2026-09-04	2026-11-29	google-trends
-顏若芳	cooling	2026-07-18	2026-10-13	google-trends+google-trends-trending
-顧安生	strong30	2026-11-04	2026-11-29	google-trends
-顧立雄	active	2026-07-10	2026-12-04	google-trends
-飯舖	dormant	2026-09-13	2026-09-18	google-trends
-餘命	decay	2026-11-10	2026-11-12	google-trends
-餘國基	cooling	2026-10-26	2026-10-26	google-trends
-餘祥銓	active	2026-08-14	2026-11-23	google-trends
-餘苑綺	dormant	2026-09-05	2026-09-11	google-trends
-餘謙	dormant	2026-07-25	2026-09-25	google-trends+google-trends-trending
-館嫂	cooling	2026-11-03	2026-11-03	google-trends
-香鬆	decay	2026-11-05	2026-11-11	google-trends
-馬國弼	cooling	2026-09-18	2026-11-04	google-trends
-馬幼興	decay	2026-08-28	2026-11-20	google-trends
-馬文君	strong30	2026-12-02	2026-12-07	google-trends
-馬筱梅	cooling	2026-06-26	2026-10-10	google-trends+google-trends-trending
-馬荔	dormant	2026-09-12	2026-09-18	google-trends
-馬鬱雯	strong30	2026-11-01	2026-12-05	google-trends
-馮翊新	cooling	2026-09-04	2026-10-15	google-trends
-駒刀小兵	strong30	2026-11-22	2026-11-28	google-trends
-駱武昌	dormant	2026-09-11	2026-09-17	google-trends
-高乘載	cooling	2026-09-25	2026-10-15	google-trends
-高偉強	decay	2026-11-13	2026-11-22	google-trends
-高啟全	decay	2026-11-11	2026-11-17	google-trends
-高嘉瑜	strong30	2026-08-01	2026-12-05	google-trends
-高嘉瑜有	strong30	2026-11-30	2026-12-05	google-trends
-高屏大橋	dormant	2026-09-22	2026-09-25	google-trends
-高希均	dormant	2026-08-07	2026-09-12	google-trends
-高庚杓	decay	2026-11-15	2026-11-21	google-trends
-高欣欣	dormant	2026-07-25	2026-09-17	google-trends+google-trends-trending
-高為元	decay	2026-08-01	2026-11-18	google-trends
-高秀玲	cooling	2026-10-13	2026-10-18	google-trends
-高英工商	decay	2026-11-10	2026-11-12	google-trends
-高英旭	cooling	2026-10-30	2026-11-05	google-trends
-鬱方	decay	2026-11-10	2026-11-13	google-trends
-魂環	decay	2026-11-10	2026-11-12	google-trends
-魏嘉賢	strong30	2026-11-21	2026-11-27	google-trends
-魏大勛	cooling	2026-10-11	2026-10-16	google-trends
-魏應交	cooling	2026-10-27	2026-11-02	google-trends
-魏東河	strong30	2026-11-24	2026-11-30	google-trends
-魏碩成	cooling	2026-09-16	2026-10-13	google-trends
-魏辰洋	strong30	2026-11-25	2026-12-01	google-trends
-魏造文	cooling	2026-10-28	2026-11-03	google-trends
-魔鷹	cooling	2026-10-14	2026-10-19	google-trends
-魯辛	cooling	2026-10-23	2026-10-23	google-trends
-鱷魔盃	dormant	2026-09-04	2026-09-14	google-trends+ptt-cchat
-鴻準	decay	2026-08-07	2026-11-16	google-trends
-鶴茶樓	strong14	2026-12-06	2026-12-07	google-trends
-鸚哥魚	cooling	2026-10-04	2026-10-10	google-trends
-鹿溪宴	cooling	2026-10-30	2026-11-05	google-trends
-麗寶樂園	strong14	2026-07-21	2026-11-26	google-trends+google-trends-trending
-麗晨	active	2026-12-07	2026-12-07	google-trends
-麗臺	decay	2026-11-13	2026-11-18	google-trends
-麗茲波頓	dormant	2026-09-19	2026-09-25	google-trends
-麵包祭	cooling	2026-11-02	2026-11-05	google-trends
-麵膜	cooling	2026-10-09	2026-10-15	google-trends
-麻善大橋	decay	2026-11-14	2026-11-20	google-trends
-麻枝準	cooling	2026-10-20	2026-10-26	google-trends
-麻竹莖桿	dormant	2026-09-20	2026-09-25	google-trends
-黃世聰	strong30	2026-12-02	2026-12-07	google-trends
-黃之鋒	decay	2026-09-03	2026-11-12	google-trends
-黃仁動	strong14	2026-11-24	2026-11-24	google-trends
-黃仁勛	strong14	2026-11-24	2026-11-24	google-trends
-黃侰程	cooling	2026-10-17	2026-10-23	google-trends
-黃倩萍	strong30	2026-12-02	2026-12-06	google-trends
-黃偉哲	strong30	2026-07-17	2026-12-05	google-trends+google-trends-trending+ptt-gossiping
-黃偉晉	decay	2026-11-10	2026-11-12	google-trends
-黃光芹	cooling	2026-10-16	2026-10-26	google-trends
-黃冠智	cooling	2026-10-23	2026-10-27	google-trends
-黃勝斌	strong30	2026-11-22	2026-11-28	google-trends
-黃呂錦茹	strong30	2026-12-01	2026-12-07	google-trends
-黃士修	active	2026-11-17	2026-11-23	google-trends
-黃奇帆	cooling	2026-10-14	2026-10-20	google-trends
-黃奇斌	dormant	2026-08-01	2026-09-20	google-trends
-黃少谷	decay	2026-09-08	2026-11-13	google-trends
-黃捷	strong14	2026-10-12	2026-11-28	google-trends
-黃揚明	cooling	2026-07-18	2026-10-21	google-trends+google-trends-trending
-黃敏惠	strong14	2026-11-29	2026-12-04	google-trends
-黃敏珊	active	2026-11-19	2026-11-24	google-trends
-黃敬雅	active	2026-11-30	2026-12-05	google-trends
-黃文廷	dormant	2026-09-15	2026-09-18	google-trends
-黃文益	decay	2026-11-14	2026-11-20	google-trends
-黃旅毅	cooling	2026-10-27	2026-11-02	google-trends
-黃暐瀚	strong30	2026-07-03	2026-12-02	google-trends
-黃柏瑜	strong14	2026-11-29	2026-11-29	google-trends
-黃正利	decay	2026-11-14	2026-11-19	google-trends
-黃氏兄弟	cooling	2026-10-09	2026-10-15	google-trends
-黃清龍	dormant	2026-09-15	2026-09-15	google-trends
-黃瀞瑩	strong30	2026-11-24	2026-11-30	google-trends
-黃珊珊	active	2026-08-25	2026-11-23	google-trends
-黃立成	strong30	2026-08-19	2026-11-29	google-trends
-黃美倫	active	2026-10-31	2026-11-29	google-trends
-黃西田	cooling	2026-11-02	2026-11-05	google-trends
-黃貞瑜	cooling	2026-10-14	2026-10-20	google-trends
-黃逸豪	cooling	2026-10-22	2026-10-28	google-trends
-黃露瑤	decay	2026-08-16	2026-11-19	google-trends
-黃韋盛	cooling	2026-08-14	2026-10-17	google-trends
-黃韻涵	strong30	2026-11-29	2026-12-05	google-trends
-黃馨慧	cooling	2026-10-24	2026-10-30	google-trends
-黃鴻升	strong30	2026-09-17	2026-12-05	google-trends
-黃麟凱	dormant	2026-09-29	2026-10-04	google-trends
-黑田勇樹	dormant	2026-09-19	2026-09-25	google-trends
-黑白集	decay	2026-10-15	2026-11-16	google-trends
-龍谷大	active	2026-11-18	2026-11-23	google-trends
-龐祥麟	dormant	2026-09-08	2026-10-03	google-trends
-龔慈恩	cooling	2026-10-30	2026-10-31	google-trends
-龔明鑫	active	2026-11-28	2026-12-02	google-trends
+# word	qstring	status	first_seen	last_seen	source
+一中街	F09>v4	decay	2026-11-10	2026-11-15	google-trends
+一詮	F0aJ	dormant	2026-08-28	2026-09-09	google-trends
+一護	F0V_	decay	2026-08-25	2026-11-11	ptt-cchat
+一隻阿圓	F0?091TJ	strong30	2026-10-17	2026-12-06	google-trends
+丁守中	h=IX9>	active	2026-11-17	2026-11-23	google-trends
+丁小芹	h=SW>K	cooling	2026-10-20	2026-10-26	google-trends
+丁柔安	h=jH2:	decay	2026-07-27	2026-11-20	google-trends+google-trends-trending
+丁瑀	h=2P	cooling	2026-07-26	2026-10-20	google-trends+google-trends-trending
+三吉彩花	G:2@1Up1	cooling	2026-10-02	2026-10-08	google-trends
+三媽	G:<1	strong14	2026-11-25	2026-12-01	google-trends
+三鶯線	G:c=Ei	decay	2026-08-12	2026-11-10	google-trends
+上官秋燕	Dkg:L97i	decay	2026-11-04	2026-11-17	google-trends
+上昊	Dkif	cooling	2026-10-22	2026-10-28	google-trends
+上泓園	DkdMTJ	cooling	2026-10-14	2026-10-20	google-trends
+上詮	DkaJ	cooling	2026-09-04	2026-10-28	google-trends
+下酒祭	L`ZXA_	strong14	2026-12-06	2026-12-07	google-trends
+不二坊	=@EmH<	dormant	2026-08-11	2026-09-16	google-trends
+不翻杯	=@6:g6	strong30	2026-12-05	2026-12-07	google-trends
+世芯	0_Nj	cooling	2026-08-12	2026-10-13	google-trends
+丞磊	=M}U	strong14	2026-11-01	2026-12-07	google-trends
+中介層	9>ecAM	cooling	2026-10-12	2026-10-18	google-trends
+中川大志	9>n:|_}^	strong14	2026-12-06	2026-12-07	google-trends
+中彰大橋	9>S<|_rG	dormant	2026-09-09	2026-09-14	google-trends
+中本聰	9>KZ>>	strong14	2026-12-06	2026-12-07	google-trends
+中田乃愛	9>}IsTLd	active	2026-11-17	2026-11-23	google-trends
+中砂	9>J1	dormant	2026-09-05	2026-09-24	google-trends
+中鼎	9>w\	active	2026-11-17	2026-11-23	google-trends
+久留美	ZXvHxU	strong14	2026-11-10	2026-11-26	google-trends+ptt-cchat
+之血	?08T	dormant	2026-09-04	2026-09-10	google-trends
+亂彈阿翔	Uiuh91HL	strong30	2026-11-17	2026-11-28	google-trends
+事欣科	0__;U3	strong30	2026-12-01	2026-12-07	google-trends
+二刀流	Emt7vH	cooling	2026-11-03	2026-11-03	google-trends
+五互集團	kOV_2@DJ	dormant	2026-09-03	2026-09-09	google-trends
+井口資仁	~\BXC0|J	decay	2026-11-13	2026-11-20	google-trends
+井柏然	~\rAsI	cooling	2026-09-01	2026-10-15	google-trends
+井雲蓉	~\]KkM	cooling	2026-10-23	2026-11-05	google-trends
+亞翔	^PHL	decay	2026-11-10	2026-11-16	google-trends
+亞電	^P<i	cooling	2026-07-21	2026-10-23	google-trends+google-trends-trending
+京城喬姐	o==MrG6T	decay	2026-11-05	2026-11-10	google-trends
+仁寶	|J0W	active	2026-07-10	2026-12-07	google-trends
+仁新	|J_;	strong30	2026-09-01	2026-11-30	google-trends
+今國光	];WBy<	cooling	2026-09-02	2026-10-22	google-trends
+今森茉耶	];P;4aJD	cooling	2026-10-15	2026-10-20	google-trends
+今永昇太	];O]^=Rd	strong30	2026-08-02	2026-12-06	google-trends
+今週刊	];89<:	strong30	2026-07-18	2026-12-04	google-trends+google-trends-trending
+以太坊	UORdH<	decay	2026-11-17	2026-11-22	google-trends
+仲川瑠夏	wln:vHL`	cooling	2026-10-12	2026-10-18	google-trends
+伍婉華	kOmYPA	cooling	2026-08-10	2026-10-24	google-trends
+伍宗德	kO=>0C	cooling	2026-10-21	2026-10-27	google-trends
+伍程嶸	kO=MkM	dormant	2026-09-02	2026-09-08	google-trends
+佀廣洋	4_9\:L	strong30	2026-07-04	2026-11-30	google-trends
+低軌	K0[V	strong30	2026-11-27	2026-12-07	google-trends
+低鈉富	K0~_O_	decay	2026-11-11	2026-11-17	google-trends
+佐藤輝明	AR3MN7FM	strong30	2026-10-10	2026-12-01	google-trends
+何勇	6CO]	dormant	2026-09-05	2026-09-11	google-trends
+何如芸	6CN@]K	cooling	2026-10-13	2026-10-19	google-trends
+何妤玟	6CR@4K	strong30	2026-09-04	2026-12-07	google-trends
+何璦芸	6CLd]K	dormant	2026-09-14	2026-09-20	google-trends
+何篤霖	6CpO9K	dormant	2026-09-06	2026-10-02	google-trends
+何芝寧	6C?0JM	strong14	2026-11-30	2026-12-02	google-trends
+佛羅裡達	uAVB]Om@	cooling	2026-11-03	2026-11-05	google-trends
+佳世達	[10_m@	strong30	2026-08-15	2026-12-07	google-trends
+佳必琪	[16_3@	dormant	2026-09-03	2026-09-09	google-trends
+侯彥西	cH7iT0	cooling	2026-10-27	2026-11-02	google-trends
+侯湘婷	cHh<IM	dormant	2026-09-01	2026-10-06	google-trends
+侯漢廷	cH{hIM	strong30	2026-08-22	2026-12-04	google-trends+ptt-gossiping
+俐蓁	=_J;	decay	2026-11-05	2026-11-11	google-trends
+保利澄香	0W=_=Mh<	dormant	2026-09-14	2026-09-19	google-trends
+俞承豪	R@=MZG	cooling	2026-10-09	2026-10-09	google-trends
+信昌電	NjT<<i	cooling	2026-08-20	2026-10-14	google-trends
+信驊	NjPA	decay	2026-07-16	2026-11-20	google-trends+google-trends-trending
+倪詩蓓	|?A0Ve	decay	2026-11-12	2026-11-18	google-trends
+假面美顏	jP:ixUwI	dormant	2026-09-18	2026-09-24	google-trends
+健康幣	CiN<6_	strong30	2026-08-28	2026-12-06	google-trends
+健策	CiNb	strong14	2026-08-05	2026-11-29	google-trends
+傅兆玄	O_mfbJ	dormant	2026-09-28	2026-10-04	google-trends
+傅國淵	O_WBt:	cooling	2026-10-13	2026-10-19	google-trends
+傅天穎	O_N:r\	dormant	2026-09-24	2026-09-30	google-trends
+傅子純	O_ROWK	decay	2026-08-23	2026-11-14	google-trends
+優裡	?9]O	cooling	2026-07-14	2026-10-14	google-trends
+元晶	TJo=	strong30	2026-11-10	2026-12-07	google-trends
+元炫埈	TJqixj	dormant	2026-09-16	2026-09-22	google-trends
+光聖	y<Ml	cooling	2026-08-13	2026-10-14	google-trends
+光鼎	y<w\	dormant	2026-07-29	2026-09-25	google-trends
+內壢車站	\e=_[30i	strong14	2026-11-19	2026-11-25	google-trends
+全友	aJNX	cooling	2026-09-11	2026-10-20	google-trends
+八曜和茶	:1tf{hx@	cooling	2026-10-20	2026-11-02	google-trends
+八村壘	:1{;}U	strong30	2026-10-28	2026-11-30	google-trends
+八炯	:1[]	strong30	2026-11-18	2026-12-01	google-trends
+八重山丸	:1wlC:>J	dormant	2026-09-19	2026-09-25	google-trends
+公主麵	3>zO:i	cooling	2026-10-08	2026-10-14	google-trends
+公督盟	3>a00M	strong30	2026-11-10	2026-12-07	google-trends
+六旗	6h3@	cooling	2026-10-14	2026-10-20	google-trends
+共伴效應	qlqh3gc=	dormant	2026-09-06	2026-09-08	google-trends
+冬盟	~=0M	strong30	2026-11-04	2026-12-07	google-trends
+冰炫風	d=qiQ=	cooling	2026-07-31	2026-10-28	google-trends
+冼迪琦	eYz?3@	decay	2026-09-19	2026-11-14	google-trends
+凌濤	KMUG	decay	2026-10-07	2026-11-20	google-trends
+凱美	vTxU	cooling	2026-10-16	2026-10-22	google-trends
+前鼎	5Jw\	dormant	2026-09-02	2026-09-17	google-trends
+劉世芳	vH0_H<	strong30	2026-10-22	2026-12-01	google-trends+ptt-gossiping
+劉任右	vH<j}g	strong30	2026-09-08	2026-12-07	google-trends
+劉兆銘	vHmfFM	dormant	2026-09-03	2026-09-09	google-trends
+劉冠廷	vHViIM	strong30	2026-07-13	2026-11-29	google-trends
+劉品妡	vHbZNj	cooling	2026-10-12	2026-10-18	google-trends
+劉品言	vHbZwI	strong30	2026-11-21	2026-12-07	google-trends
+劉喬安	vHrG2:	strong14	2026-10-05	2026-12-07	google-trends
+劉基鴻	vHR0dM	cooling	2026-10-27	2026-11-02	google-trends
+劉婧文	vH^lGK	decay	2026-11-10	2026-11-15	google-trends
+劉學義	vH5E5_	cooling	2026-09-17	2026-10-21	google-trends
+劉宸希	vHzJT0	strong14	2026-12-07	2026-12-07	google-trends
+劉寅娜	vH1K~_	dormant	2026-09-12	2026-09-17	google-trends
+劉寶傑	vH0WVD	strong30	2026-08-05	2026-12-07	google-trends+ptt-gossiping
+劉尚謙	vHDkU:	cooling	2026-09-06	2026-10-26	google-trends
+劉揚偉	vH:LRV	strong30	2026-09-03	2026-11-30	google-trends
+劉暢	vHCk	dormant	2026-09-06	2026-09-11	google-trends
+劉曉憶	vHSW5_	dormant	2026-07-17	2026-09-16	google-trends+google-trends-trending
+劉樂妍	vHBbwI	cooling	2026-07-15	2026-10-13	google-trends+google-trends-trending
+劉沛穎	vHWer\	cooling	2026-10-22	2026-10-27	google-trends
+劉涵竹	vHlIK@	strong30	2026-07-22	2026-11-30	google-trends+google-trends-trending
+劉祝華	vHZ_PA	cooling	2026-10-25	2026-10-31	google-trends
+劉美芳	vHxUH<	strong30	2026-11-30	2026-12-05	google-trends
+劉育育	vHa_a_	strong30	2026-11-29	2026-12-05	google-trends
+劉致妤	vH}^R@	strong30	2026-09-06	2026-12-05	google-trends
+劉致榮	vH}^kM	dormant	2026-07-19	2026-10-07	google-trends+google-trends-trending
+劉芩妤	vH>KR@	strong30	2026-11-29	2026-12-05	google-trends
+劉芷伊	vHNOF0	cooling	2026-10-18	2026-10-24	google-trends
+劉鑾雄	vHFJ}M	decay	2026-11-10	2026-11-15	google-trends
+劉雨柔	vH2PjH	dormant	2026-09-07	2026-09-13	google-trends
+劉雯	vHGK	dormant	2026-08-29	2026-10-02	google-trends
+劉靜怡	vH^lu?	strong30	2026-12-02	2026-12-07	google-trends
+力旺	=__k	strong14	2026-12-05	2026-12-07	google-trends
+力積電	=_R0<i	strong30	2026-06-28	2026-11-28	google-trends+google-trends-trending
+勁蜂	LjQ=	strong14	2026-10-17	2026-12-07	google-trends
+包偉銘	p7RVFM	dormant	2026-09-27	2026-10-03	google-trends
+北士科	vU0_U3	strong30	2026-11-23	2026-11-29	google-trends
+北香湖	vUh<G@	dormant	2026-09-27	2026-10-03	google-trends
+匿蹤戰機	<_=>0iR0	cooling	2026-08-20	2026-10-17	google-trends
+區桂芝	01;f?0	dormant	2026-08-15	2026-09-23	google-trends
+十勝嶽	p?Ml6d	dormant	2026-07-23	2026-09-23	google-trends+google-trends-trending
+十銓科技	p?aJU3A_	decay	2026-10-29	2026-11-16	google-trends
+千葉徹彌	U:YcJbx?	cooling	2026-10-28	2026-11-03	google-trends
+千賀滉大	U:Eb;\|_	dormant	2026-08-02	2026-09-14	google-trends
+半季	qhA_	decay	2026-07-28	2026-11-11	google-trends
+卓冠廷	]BViIM	strong30	2026-11-29	2026-12-05	google-trends
+南京柱	hIo=Z_	strong30	2026-11-28	2026-12-04	google-trends
+南屏	hIEM	cooling	2026-10-09	2026-10-14	google-trends
+南柱赫	hIZ_Eb	cooling	2026-11-02	2026-11-05	google-trends
+南珉貞	hI4KJ;	cooling	2026-09-06	2026-10-14	google-trends
+南田南	hI}IhI	cooling	2026-10-22	2026-10-26	google-trends
+南茂	hIaf	dormant	2026-07-07	2026-09-29	google-trends+google-trends-trending
+南電	hI<i	strong30	2026-06-25	2026-12-04	google-trends+google-trends-trending
+卡巴迪	RP:1z?	dormant	2026-09-23	2026-10-03	google-trends
+卡蜜拉	RP8_A1	decay	2026-07-20	2026-11-11	google-trends+google-trends-trending
+友克鑫	NXDb_;	dormant	2026-09-02	2026-09-08	google-trends
+反町隆史	EYx\aMPO	dormant	2026-07-23	2026-09-21	google-trends+google-trends-trending+ptt-gossiping
+古振豐	tO9jQ=	active	2026-11-18	2026-11-24	google-trends
+古林睿煬	tO9KDf:L	strong30	2026-08-23	2026-11-30	google-trends
+古謝玄太	tOgcbJRd	dormant	2026-09-14	2026-09-20	google-trends
+合晶	6Co=	decay	2026-06-26	2026-11-13	google-trends+google-trends-trending
+吉二夫婦	2@Em`0O_	cooling	2026-10-24	2026-10-30	google-trends
+吉力吉撈	2@=_2@WG	cooling	2026-09-10	2026-11-01	google-trends
+吉田正尚	2@}IKlDk	strong14	2026-12-07	2026-12-07	google-trends
+同欣電	_M_;<i	dormant	2026-08-07	2026-09-11	google-trends
+名間鄉長	FMT:h<4L	strong30	2026-11-30	2026-12-05	google-trends
+君悅排骨	:<6d?EtO	decay	2026-11-13	2026-11-19	google-trends
+吳乃仁	<@sT|J	strong30	2026-08-06	2026-12-01	google-trends
+吳亦凡	<@5_eI	cooling	2026-10-12	2026-10-18	google-trends
+吳佩芸	<@We]K	strong30	2026-11-30	2026-12-04	google-trends
+吳俊立	<@xj=_	cooling	2026-10-21	2026-11-02	google-trends
+吳卓源	<@]BTJ	decay	2026-08-19	2026-11-11	google-trends
+吳品叡	<@bZDf	strong30	2026-10-28	2026-12-04	google-trends
+吳哲源	<@:CTJ	strong30	2026-11-24	2026-11-30	google-trends
+吳姍儒	<@C:N@	decay	2026-11-14	2026-11-19	google-trends
+吳子嘉	<@RO[1	cooling	2026-06-27	2026-10-29	google-trends+google-trends-trending
+吳安琪	<@2:3@	cooling	2026-08-04	2026-11-01	google-trends
+吳宗學	<@=>5E	strong30	2026-11-29	2026-12-05	google-trends
+吳崑玉	<@q;a_	cooling	2026-10-05	2026-10-11	google-trends
+吳崢	<@\=	strong30	2026-07-17	2026-11-28	google-trends
+吳德榮	<@0CkM	strong14	2026-07-14	2026-12-06	google-trends
+吳念真	<@>iJ;	strong14	2026-11-27	2026-11-27	google-trends
+吳怡農	<@u?`M	strong30	2026-10-05	2026-12-05	google-trends
+吳慷仁	<@N<|J	cooling	2026-08-22	2026-11-01	google-trends
+吳敏求	<@cZ{H	cooling	2026-11-03	2026-11-05	google-trends
+吳旭智	<@o_}^	decay	2026-09-01	2026-11-15	google-trends+ptt-gossiping
+吳昇峰	<@^=Q=	strong30	2026-12-01	2026-12-07	google-trends
+吳映潔	<@RlVD	decay	2026-07-31	2026-11-14	google-trends
+吳欣岱	<@_;Qd	strong14	2026-09-10	2026-11-29	google-trends
+吳欣岱有	<@_;QdNX	strong30	2026-11-30	2026-12-05	google-trends
+吳沛憶	<@We5_	active	2026-10-09	2026-12-06	google-trends
+吳泱潾	<@Z<9K	decay	2026-11-12	2026-11-18	google-trends
+吳淑敏	<@M@cZ	dormant	2026-09-22	2026-09-28	google-trends
+吳玫如	<@IFN@	cooling	2026-10-11	2026-10-17	google-trends
+吳申梅	<@L;IF	active	2026-07-15	2026-11-23	google-trends+google-trends-trending
+吳秀華	<@<hPA	strong30	2026-12-05	2026-12-07	google-trends
+吳蓓雅	<@Ve^P	decay	2026-11-12	2026-11-18	google-trends
+吳謹言	<@lZwI	cooling	2026-08-06	2026-10-25	google-trends
+吳進成	<@Lj=M	cooling	2026-10-27	2026-11-02	google-trends
+吳釗燮	<@~7gc	dormant	2026-08-31	2026-09-12	google-trends+ptt-gossiping
+吳雪芬	<@dT?;	cooling	2026-08-26	2026-10-31	google-trends
+吳靜怡	<@^lu?	strong30	2026-11-25	2026-12-01	google-trends
+吳音寧	<@Q;JM	decay	2026-08-27	2026-11-22	google-trends
+吾往矣	<@0\UO	strong14	2026-12-05	2026-12-07	google-trends
+吾恩	<@;;	cooling	2026-11-01	2026-11-05	google-trends
+呂嘉興	:P[1`l	active	2026-11-23	2026-11-24	google-trends
+呂坤修	:Pq;M9	decay	2026-07-03	2026-11-18	google-trends+google-trends-trending
+呂家愷	:P[1vT	strong30	2026-11-30	2026-12-05	google-trends
+呂建德	:PCi0C	decay	2026-11-05	2026-11-11	google-trends
+呂彥青	:P7ip=	cooling	2026-08-22	2026-10-19	google-trends
+呂雪鳳	:PdT@l	strong30	2026-09-24	2026-11-28	google-trends
+周丹薇	897:rF	dormant	2026-09-15	2026-09-21	google-trends
+周佳聖	89[1Ml	strong30	2026-11-23	2026-11-29	google-trends
+周彥農	897i`M	dormant	2026-09-25	2026-10-01	google-trends
+周思潔	89E0VD	strong30	2026-08-29	2026-12-05	google-trends
+周意	895_	cooling	2026-10-10	2026-10-18	google-trends
+周明增	89FM`=	dormant	2026-09-07	2026-09-13	google-trends
+周映君	89Rl:<	strong30	2026-11-29	2026-12-05	google-trends
+周曉芸	89SW]K	strong30	2026-11-11	2026-11-27	google-trends
+周玉蔻	89a_qg	cooling	2026-08-05	2026-11-05	google-trends
+周興哲	89`l:C	dormant	2026-09-11	2026-09-16	google-trends
+周軒	893;	strong30	2026-10-25	2026-12-07	google-trends
+周阿司	8991E0	dormant	2026-09-23	2026-09-23	google-trends
+呱吉	e02@	active	2026-08-16	2026-11-25	google-trends+ptt-gossiping
+和益	{h5_	dormant	2026-09-19	2026-09-25	google-trends
+咪嚕炎上	I0d0wIDk	dormant	2026-09-05	2026-09-11	google-trends
+品川徹	bZn:Jb	dormant	2026-09-08	2026-09-14	google-trends
+員林火災	TJ9K9Rp5	decay	2026-11-16	2026-11-22	google-trends
+唐嘉鴻	yK[1dM	cooling	2026-10-27	2026-11-02	google-trends
+唐婧	yK^l	cooling	2026-10-03	2026-10-09	google-trends
+唐從聖	yKmMMl	cooling	2026-07-13	2026-11-02	google-trends
+唐振剛	yK9jM<	cooling	2026-10-21	2026-10-27	google-trends
+唐湘龍	yKh<aM	cooling	2026-10-10	2026-10-16	google-trends
+唐藝婷	yK5_IM	dormant	2026-09-29	2026-10-04	google-trends
+喝光電水	V3y<<icV	active	2026-11-18	2026-11-30	ptt-gossiping
+單厚之	7:rg?0	cooling	2026-10-08	2026-10-09	google-trends
+嗨啾	WdK9	cooling	2026-10-12	2026-10-18	google-trends
+嘉晶	[1o=	cooling	2026-06-26	2026-11-04	google-trends
+囚生記	{H^=A_	cooling	2026-10-27	2026-11-02	google-trends
+四叉貓	4_I1r7	decay	2026-09-12	2026-11-22	google-trends
+四巫日	4_<@1_	dormant	2026-09-18	2026-09-24	google-trends
+四貸同堂	4_Qd_MyK	cooling	2026-10-31	2026-11-05	google-trends
+國喬	WBrG	cooling	2026-08-27	2026-10-20	google-trends
+土下座	qOL`pa	dormant	2026-09-13	2026-09-17	google-trends
+土方凜輝	qOH<hZN7	decay	2026-11-05	2026-11-11	google-trends
+圳光藝節	9jy<5_VD	strong14	2026-12-06	2026-12-07	google-trends
+坂口	BYBX	dormant	2026-09-07	2026-09-13	google-trends
+坂口杏裡	BYBX`l]O	dormant	2026-08-20	2026-09-21	google-trends
+坎沙諾	KYJ1da	dormant	2026-09-13	2026-09-19	google-trends
+坤侑科技	q;}gU3A_	cooling	2026-10-13	2026-10-20	google-trends
+坪林老街	EM9K7Wv4	cooling	2026-10-09	2026-10-15	google-trends
+基富通	R0O_0>	dormant	2026-08-14	2026-09-24	google-trends
+基泰大直	R0Rd|_n?	decay	2026-09-11	2026-11-20	google-trends
+堀大輔	3E|_oO	dormant	2026-09-16	2026-09-24	google-trends
+堂姑	yKe0	cooling	2026-10-21	2026-10-24	google-trends
+夏宇童	L`2P_M	strong30	2026-10-18	2026-12-02	google-trends
+夏帆	L`6:	dormant	2026-09-16	2026-09-22	google-trends
+夏莉絲	L`=_E0	strong30	2026-11-20	2026-11-27	google-trends
+夜衝武嶺	Yc:>kOz\	dormant	2026-09-13	2026-09-19	google-trends
+夢魘絕鎮	?lWY3E9j	strong30	2026-11-25	2026-12-01	google-trends
+大佳	|_[1	decay	2026-11-15	2026-11-21	google-trends
+大判燒	|_rh18	strong30	2026-11-21	2026-11-27	google-trends
+大坂直美	|_BYn?xU	dormant	2026-09-09	2026-09-14	google-trends
+大士爺	|_0_9s	dormant	2026-09-03	2026-09-10	google-trends
+大慶夜市	|__lYc0_	cooling	2026-11-02	2026-11-05	google-trends
+大成鋼	|_=MM<	decay	2026-07-23	2026-11-19	google-trends+google-trends-trending
+大苦薯	|_uO|O	decay	2026-11-04	2026-11-10	google-trends
+大茗	|_u\	dormant	2026-09-16	2026-09-21	google-trends
+大茗抹茶	|_u\TQx@	dormant	2026-09-17	2026-09-21	google-trends
+天気	N:B_	strong30	2026-08-10	2026-11-30	google-trends
+天瀚	N:{h	dormant	2026-09-09	2026-09-15	google-trends
+天赦日	N:Kb1_	dormant	2026-07-15	2026-10-02	google-trends+google-trends-trending
+奚夢瑤	T0?leG	cooling	2026-10-20	2026-10-26	google-trends
+妮基資安	|?R0C02:	decay	2026-11-05	2026-11-11	google-trends
+妮妃雅	|?j6^P	decay	2026-11-13	2026-11-19	google-trends
+始源	POTJ	active	2026-08-07	2026-11-28	google-trends
+姜保紅	f<0WdM	dormant	2026-09-11	2026-09-17	google-trends
+姜妍	f<wI	decay	2026-11-10	2026-11-13	google-trends
+威克	C7Db	dormant	2026-07-25	2026-09-18	google-trends+google-trends-trending
+娜然	~_sI	strong30	2026-11-12	2026-12-06	google-trends
+媽爹	<1o4	cooling	2026-10-15	2026-10-21	google-trends
+嫁金釵	J`];m5	cooling	2026-10-13	2026-11-02	google-trends
+子兔音	ROQ_Q;	cooling	2026-11-03	2026-11-05	google-trends
+孔晨羽	C]zJ2P	cooling	2026-10-30	2026-11-04	google-trends
+孔曉振	C]SW9j	strong30	2026-08-27	2026-12-02	google-trends
+孔鏘	C]g<	dormant	2026-07-27	2026-10-01	google-trends+google-trends-trending
+孫佩霞	|;We=A	dormant	2026-09-18	2026-09-23	google-trends
+孫可芳	|;dRH<	strong30	2026-11-25	2026-11-29	google-trends
+孫娜恩	|;~_;;	cooling	2026-10-19	2026-10-25	google-trends
+孫德榮	|;0CkM	strong30	2026-10-08	2026-11-28	google-trends
+孫心然	|;_;sI	cooling	2026-10-06	2026-10-12	google-trends
+孫易磊	|;5_}U	active	2026-07-15	2026-11-23	google-trends+google-trends-trending
+孫穎莎	|;r\J1	cooling	2026-10-08	2026-10-14	google-trends
+孫維君	|;rF:<	cooling	2026-10-28	2026-11-03	google-trends
+孫藝真	|;5_J;	strong30	2026-06-26	2026-12-07	google-trends
+孫麥傑	|;OdVD	active	2026-10-15	2026-12-01	google-trends
+安孝燮	2:3ggc	active	2026-12-07	2026-12-07	google-trends
+安成生技	2:=M^=A_	cooling	2026-10-20	2026-10-26	google-trends
+安洗瑩	2:cOCM	decay	2026-08-23	2026-11-15	google-trends
+安真慧	2:J;=f	strong30	2026-12-04	2026-12-07	google-trends
+安芝儇	2:?03;	cooling	2026-08-14	2026-10-20	google-trends
+宋仲基	}lwlR0	decay	2026-07-14	2026-11-11	google-trends
+宋品葳	}lbZC7	strong30	2026-10-14	2026-12-04	google-trends
+宋家豪	}l[1ZG	cooling	2026-11-04	2026-11-05	google-trends
+宋岡陵	}lM<KM	decay	2026-11-11	2026-11-17	google-trends
+宋晟睿	}l=MDf	dormant	2026-07-27	2026-09-23	google-trends+google-trends-trending
+宋智孝	}l}^3g	strong14	2026-07-22	2026-12-07	google-trends+google-trends-trending
+宏匯廣場	dM=f9\c[	cooling	2026-07-11	2026-10-14	google-trends
+宏捷科	dMVDU3	cooling	2026-08-08	2026-10-15	google-trends
+宏福苑	dM@@ci	strong30	2026-11-27	2026-12-02	google-trends
+宏致	dM}^	dormant	2026-08-13	2026-09-18	google-trends
+宗山塁	=>C:}U	decay	2026-11-14	2026-11-20	google-trends
+宗山壘	=>C:}U	decay	2026-11-14	2026-11-20	google-trends
+定穎投控	Wlr\^Hrl	strong30	2026-09-02	2026-12-07	google-trends
+宜鼎	u?w\	decay	2026-07-12	2026-11-16	google-trends
+宮崎勤	3>3@>K	strong30	2026-11-27	2026-12-02	google-trends
+家登	[1R=	dormant	2026-09-01	2026-09-15	google-trends
+寇世勳	qg0_<<	cooling	2026-10-13	2026-10-19	google-trends
+富世達	O_0_m@	cooling	2026-10-09	2026-10-10	google-trends
+富喬	O_rG	strong30	2026-08-07	2026-12-04	google-trends
+富岡漁港	O_M<R@\[	cooling	2026-10-24	2026-10-30	google-trends
+富採	O_1U	decay	2026-09-04	2026-11-16	google-trends
+富衛	O_2f	decay	2026-11-12	2026-11-18	google-trends
+富錦樹	O_lZ\_	cooling	2026-10-11	2026-10-13	google-trends
+寧夏夜市	JML`Yc0_	cooling	2026-11-04	2026-11-05	google-trends
+寬褲	h:U_	cooling	2026-07-15	2026-10-19	google-trends+google-trends-trending
+寶山街	0WC:v4	decay	2026-11-10	2026-11-13	google-trends
+寶珠陸劇	0Wk06hm_	active	2026-11-20	2026-11-26	google-trends
+封關民調	Q=g:4KkG	decay	2026-11-17	2026-11-22	google-trends
+小園海鬥	SWTJwTlg	cooling	2026-09-01	2026-10-08	google-trends
+小小彬	SWSWR;	cooling	2026-10-15	2026-10-21	google-trends
+小島秀夫	SW4W<h`0	cooling	2026-09-15	2026-10-26	google-trends
+小嶋陽菜	SW4W:L`d	decay	2026-11-10	2026-11-14	google-trends
+小柑	SW;:	decay	2026-11-14	2026-11-21	google-trends
+小池淳義	SWo?WK5_	dormant	2026-09-13	2026-09-18	google-trends
+小滿上鍋	SWDYDkw2	decay	2026-11-11	2026-11-17	google-trends
+小玥	SW6d	cooling	2026-10-13	2026-10-19	google-trends
+小禎	SWJ;	cooling	2026-10-26	2026-10-26	google-trends
+小茉	SW4a	dormant	2026-09-30	2026-10-06	google-trends
+小薰	SW<<	cooling	2026-10-28	2026-11-02	google-trends
+尚公主	Dk3>zO	decay	2026-10-23	2026-11-15	google-trends
+尤雅	nH^P	cooling	2026-07-16	2026-11-04	google-trends+google-trends-trending
+尹崇堯	`ZiMeG	dormant	2026-09-15	2026-09-21	google-trends
+尹崇恩	`ZiM;;	dormant	2026-09-29	2026-10-05	google-trends
+尹敬浩	`Z^lif	strong14	2026-07-30	2026-12-06	google-trends
+尹昭德	`Z~70C	cooling	2026-10-22	2026-10-28	google-trends
+尹立	`Z=_	strong30	2026-11-29	2026-12-05	google-trends
+屍速禁區	A0`_Lj01	strong30	2026-11-26	2026-12-01	google-trends
+山太士	C:Rd0_	cooling	2026-10-30	2026-11-05	google-trends
+山東小館	C:~=SWvY	dormant	2026-09-03	2026-09-09	google-trends
+岡田紗佳	M<}IJ1[1	dormant	2026-09-07	2026-09-13	google-trends
+峮峮男友	;<;<hINX	dormant	2026-09-12	2026-09-20	google-trends
+島語	4W2P	strong30	2026-11-22	2026-11-28	google-trends
+崔佛巖	W7uAwI	cooling	2026-10-31	2026-11-05	google-trends
+崔傘	W7VY	dormant	2026-09-27	2026-10-03	google-trends
+崔祐齊	W7}g3@	strong30	2026-11-26	2026-12-04	google-trends
+崔秀彬	W7<hR;	cooling	2026-10-20	2026-10-29	google-trends
+嶽啟儒	6dbON@	active	2026-11-19	2026-11-24	google-trends
+嶽東華	6d~=PA	dormant	2026-08-24	2026-09-14	google-trends
+川上憲伸	n:DkEiL;	cooling	2026-11-01	2026-11-05	google-trends
+川湖	n:G@	cooling	2026-08-05	2026-10-15	google-trends
+川湖跌停	n:G@ODIM	cooling	2026-10-10	2026-10-10	google-trends
+川習會	n:4@=f	dormant	2026-09-22	2026-09-30	google-trends
+巡視船	kK0_NJ	cooling	2026-10-23	2026-10-30	google-trends
+左左右右	ARAR}g}g	cooling	2026-10-02	2026-10-08	google-trends
+左楠區	ARhI01	strong30	2026-11-29	2026-12-05	google-trends
+巨人傑	m_|JVD	decay	2026-11-10	2026-11-13	google-trends
+巨城	m_=M	strong30	2026-12-04	2026-12-07	google-trends
+巨有科技	m_NXU3A_	dormant	2026-09-12	2026-09-18	google-trends
+巨虹	m_dM	strong14	2026-10-08	2026-11-26	google-trends
+巫啟賢	<@bO6J	dormant	2026-09-28	2026-09-28	google-trends
+巫苡萱	<@UO3;	dormant	2026-07-25	2026-09-14	google-trends+google-trends-trending
+巴毛律師	:1RGi_A0	dormant	2026-09-08	2026-09-14	google-trends
+巴逆逆	:1<_<_	strong30	2026-07-22	2026-11-30	google-trends+google-trends-trending
+巴鈺	:1a_	decay	2026-11-04	2026-11-10	google-trends
+帆乃香	6:sTh<	cooling	2026-10-24	2026-10-26	google-trends
+師鐸獎	A0SBu[	strong30	2026-07-21	2026-11-30	google-trends+google-trends-trending
+席惟倫	4@rFOK	dormant	2026-10-01	2026-10-07	google-trends
+席曼寧	4@shJM	cooling	2026-11-02	2026-11-05	google-trends
+常美	4LxU	cooling	2026-10-13	2026-10-19	google-trends
+幣安被盜	6_2:Vecf	cooling	2026-10-31	2026-11-01	google-trends
+平愛梨	EMLd}?	cooling	2026-11-02	2026-11-05	google-trends
+平次和葉	EM3_{hYc	cooling	2026-10-12	2026-10-19	google-trends
+平良海馬	EMBLwTKP	strong30	2026-09-12	2026-12-01	google-trends
+平良翔太	EMBLHLRd	dormant	2026-09-15	2026-09-20	google-trends
+平野惠一	EMyS=fF0	decay	2026-07-08	2026-11-17	google-trends+google-trends-trending
+幻世錄	Xi0_S_	dormant	2026-09-11	2026-09-17	google-trends
+庇護工場	6_V_3>c[	dormant	2026-08-21	2026-09-12	google-trends
+庭瑄	IM3;	decay	2026-11-04	2026-11-10	google-trends
+康世明	N<0_FM	dormant	2026-09-28	2026-10-04	google-trends
+康舒	N<m0	strong30	2026-08-14	2026-12-07	google-trends
+康那香	N<~_h<	cooling	2026-10-09	2026-10-15	google-trends
+康霈	N<We	strong30	2026-08-29	2026-12-07	google-trends
+廈金大橋	9`];|_rG	decay	2026-11-11	2026-11-17	google-trends
+廖任磊	|f<j}U	dormant	2026-08-14	2026-09-20	google-trends
+廖凱原	|fvTTJ	decay	2026-11-14	2026-11-20	google-trends
+廖國宏	|fWBdM	dormant	2026-09-07	2026-09-13	google-trends+ptt-gossiping
+廖國豪	|fWBZG	cooling	2026-10-13	2026-10-19	google-trends
+廖宜琨	|fu?q;	cooling	2026-10-29	2026-11-04	google-trends
+廖玉蕙	|fa_=f	strong14	2026-11-10	2026-11-27	google-trends+ptt-gossiping
+廖碧兒	|f6_6N	cooling	2026-10-26	2026-11-01	google-trends
+廖筱君	|fSW:<	strong30	2026-11-28	2026-12-01	google-trends
+廟東	wf~=	decay	2026-11-10	2026-11-13	google-trends
+廣宇	9\2P	cooling	2026-10-21	2026-10-29	google-trends
+廣洋	9\:L	active	2026-08-20	2026-11-30	google-trends+ptt-gossiping
+廣照宮	9\mf3>	cooling	2026-10-11	2026-10-11	google-trends
+延三夜市	wIG:Yc0_	decay	2026-09-23	2026-11-17	google-trends
+建滔積	Ciu7R0	dormant	2026-09-04	2026-09-10	google-trends
+建滔集團	Ciu72@DJ	cooling	2026-10-19	2026-10-25	google-trends
+弘記	dMA_	dormant	2026-09-13	2026-09-18	google-trends
+張一鳴	S<F0FM	dormant	2026-09-17	2026-09-23	google-trends
+張仁瑋	S<|JRV	strong30	2026-07-24	2026-12-06	google-trends+google-trends-trending
+張介宗	S<ec=>	decay	2026-11-10	2026-11-16	google-trends
+張以理	S<UO]O	strong30	2026-10-28	2026-12-07	google-trends
+張佳寧	S<[1JM	active	2026-09-23	2026-12-07	google-trends
+張倩	S<Di	dormant	2026-09-16	2026-09-22	google-trends
+張允曦	S<=[T0	decay	2026-11-10	2026-11-14	google-trends
+張凌赫	S<KMEb	strong30	2026-07-15	2026-12-07	google-trends+google-trends-trending
+張員瑛	S<TJc=	active	2026-11-19	2026-11-24	google-trends
+張啟楷	S<bOvT	active	2026-10-28	2026-11-24	google-trends
+張善政	S<2iKl	strong30	2026-07-12	2026-12-04	google-trends+ptt-gossiping
+張嘉郡	S<[1xj	strong30	2026-09-09	2026-12-01	google-trends+ptt-gossiping
+張土火	S<qO9R	dormant	2026-09-23	2026-09-29	google-trends
+張堯	S<eG	strong30	2026-10-13	2026-12-01	google-trends
+張堯是誰	S<eG0_WF	active	2026-11-26	2026-11-27	google-trends
+張士綸	S<0_OK	decay	2026-08-08	2026-11-13	google-trends
+張婉瑩	S<mYCM	cooling	2026-10-08	2026-10-14	google-trends
+張家瑋	S<[1RV	cooling	2026-10-30	2026-11-04	google-trends
+張小燕	S<SW7i	strong14	2026-11-20	2026-11-26	google-trends
+張峻	S<xj	strong30	2026-09-20	2026-12-01	google-trends
+張庭綺	S<IMbO	cooling	2026-10-14	2026-10-20	google-trends
+張惇涵	S<l;lI	strong30	2026-09-12	2026-12-07	google-trends
+張政禹	S<Kl2P	cooling	2026-10-18	2026-11-02	google-trends
+張文綺	S<GKbO	cooling	2026-10-31	2026-10-31	google-trends
+張斯綱	S<E0M<	dormant	2026-10-02	2026-10-07	google-trends
+張曦雯	S<T0GK	strong30	2026-11-30	2026-12-06	google-trends
+張書偉	S<m0RV	decay	2026-11-16	2026-11-21	google-trends
+張淑娟	S<M@1;	dormant	2026-10-01	2026-10-07	google-trends
+張漢忠	S<{h9>	strong30	2026-11-30	2026-12-05	google-trends
+張瀚元	S<{hTJ	dormant	2026-09-20	2026-09-26	google-trends
+張瓊姿	S<|MC0	strong14	2026-12-06	2026-12-07	google-trends
+張皓崴	S<ifC7	dormant	2026-08-24	2026-09-17	google-trends
+張秀卿	S<<hp=	strong30	2026-07-31	2026-12-07	google-trends
+張立東	S<=_~=	decay	2026-08-14	2026-11-14	google-trends
+張翔	S<HL	decay	2026-11-15	2026-11-21	google-trends
+張詩盈	S<A0CM	cooling	2026-10-27	2026-11-02	google-trends
+張誠恩	S<=M;;	decay	2026-11-14	2026-11-20	google-trends
+張銘祐	S<FM}g	cooling	2026-10-26	2026-11-05	google-trends
+張雅屏	S<^PEM	decay	2026-11-11	2026-11-17	google-trends
+張雅琴	S<^P>K	strong14	2026-10-24	2026-11-25	google-trends+ptt-gossiping
+張雨軒	S<2P3;	strong30	2026-12-04	2026-12-07	google-trends
+張騏晟	S<3@=M	strong30	2026-10-13	2026-12-05	google-trends
+張魁	S<|F	active	2026-11-17	2026-11-23	google-trends
+張麗善	S<=_2i	dormant	2026-07-10	2026-09-21	google-trends
+強茂	GLaf	dormant	2026-10-06	2026-10-06	google-trends
+彩晶	1Uo=	decay	2026-09-13	2026-11-13	google-trends
+彩朱	1Uk0	decay	2026-11-16	2026-11-22	google-trends
+彩領	1Uz\	strong30	2026-11-30	2026-12-06	google-trends
+彭佳慧	~L[1=f	cooling	2026-07-29	2026-10-10	google-trends
+彭婉如	~LmYN@	strong30	2026-12-01	2026-12-07	google-trends
+彭金隆	~L];aM	strong30	2026-11-13	2026-12-07	google-trends
+彭麗媛	~L=_TJ	dormant	2026-09-03	2026-09-09	google-trends
+彰濱	S<R;	decay	2026-11-05	2026-11-11	google-trends
+影之刃零	r\?0<jKM	active	2026-08-13	2026-11-24	google-trends+ptt-cchat
+後藤駿太	rg3MxjRd	active	2026-11-17	2026-11-23	google-trends
+徐乃麟	`@sT9K	strong30	2026-08-09	2026-11-28	google-trends
+徐亨	`@X=	strong30	2026-11-23	2026-11-29	google-trends
+徐佳青	`@[1p=	cooling	2026-07-29	2026-10-31	google-trends+ptt-gossiping
+徐千晴	`@U:PM	strong30	2026-11-28	2026-12-04	google-trends
+徐國勇	`@WBO]	decay	2026-07-26	2026-11-14	google-trends+google-trends-trending
+徐培菁	`@HFo=	cooling	2026-10-03	2026-10-09	google-trends
+徐基麟	`@R09K	strong14	2026-09-01	2026-11-25	google-trends
+徐嶔煌	`@^;[L	strong30	2026-12-02	2026-12-07	google-trends
+徐巧芯	`@RWNj	strong30	2026-07-31	2026-12-07	google-trends+ptt-gossiping
+徐新洋	`@_;:L	decay	2026-11-10	2026-11-13	google-trends
+徐東珠	`@~=k0	decay	2026-11-10	2026-11-16	google-trends
+徐潔兒	`@VD6N	dormant	2026-09-18	2026-09-24	google-trends
+徐熙娣	`@T0:_	decay	2026-11-12	2026-11-18	google-trends
+徐立信	`@=_Nj	decay	2026-07-23	2026-11-17	google-trends+google-trends-trending
+徐翔聖	`@HLMl	decay	2026-08-08	2026-11-14	google-trends
+徐若熙	`@oaT0	cooling	2026-07-28	2026-11-03	google-trends
+徐蔚民	`@2f4K	cooling	2026-10-14	2026-10-20	google-trends
+徐藝洋	`@5_:L	cooling	2026-10-17	2026-10-23	google-trends
+得正	nqKl	dormant	2026-09-19	2026-09-24	google-trends
+御嵿	a_w\	strong14	2026-07-22	2026-12-07	google-trends+google-trends-trending
+復華夜市	O_PAYc0_	dormant	2026-09-19	2026-09-25	google-trends
+德國盃	0CWBg6	strong30	2026-12-02	2026-12-07	google-trends
+忍道	\Zcf	cooling	2026-10-09	2026-10-14	google-trends
+志效	}^3g	cooling	2026-07-29	2026-10-28	google-trends
+忻厚成	_;rg=M	strong30	2026-12-02	2026-12-07	google-trends
+恐怖心展	C]L__;PY	dormant	2026-09-12	2026-09-17	google-trends
+恬妞	}IF9	strong30	2026-11-23	2026-11-28	google-trends
+惠中	=f9>	dormant	2026-09-08	2026-09-20	google-trends
+愛莉	Ld=_	decay	2026-11-10	2026-11-11	ptt-gossiping
+愛莉莎莎	Ld=_J1J1	decay	2026-08-01	2026-11-16	google-trends
+慄原陵矢	=_TJKMPO	cooling	2026-10-16	2026-10-16	google-trends
+慈航寺	s?~K4_	cooling	2026-10-17	2026-10-23	google-trends
+應佳妤	c=[1R@	strong30	2026-11-19	2026-12-05	google-trends
+應繼分	c=A_?;	strong30	2026-11-20	2026-12-05	google-trends
+戈偉如	T3RVN@	decay	2026-11-11	2026-11-18	google-trends
+成毅	=M5_	strong30	2026-11-22	2026-12-07	google-trends
+成蕾	=M}U	strong30	2026-11-26	2026-12-01	google-trends
+成韓彬	=MlIR;	active	2026-12-06	2026-12-06	google-trends
+戴培峰	QdHFQ=	dormant	2026-09-09	2026-09-09	google-trends
+戴於文	QdR@GK	strong30	2026-12-01	2026-12-07	google-trends
+戴正吳	QdKl<@	cooling	2026-10-11	2026-10-17	google-trends
+戴立安	Qd=_2:	strong30	2026-08-26	2026-12-05	google-trends+ptt-gossiping
+戴立綱	Qd=_M<	strong30	2026-12-01	2026-12-07	google-trends
+戴資穎	QdC0r\	cooling	2026-07-25	2026-10-14	google-trends+google-trends-trending
+戶鄉翔徵	V_h<HL\=	strong30	2026-11-25	2026-12-01	google-trends
+打狗祭	MPAXA_	cooling	2026-10-11	2026-10-16	google-trends
+投控	^Hrl	dormant	2026-09-05	2026-09-15	google-trends
+投錯票匭	^Hqavf[V	strong30	2026-11-29	2026-12-05	google-trends
+拉亞	A1^P	cooling	2026-10-24	2026-10-25	google-trends
+拾光祭	p?y<A_	strong30	2026-11-28	2026-12-02	google-trends
+持械入宋	o?ec]_}l	strong14	2026-11-10	2026-11-25	google-trends
+掀背車	V:g6[3	strong30	2026-07-20	2026-12-07	google-trends+google-trends-trending
+採子	1URO	strong14	2026-10-30	2026-11-25	google-trends
+揚博	:LrA	dormant	2026-08-15	2026-09-25	google-trends
+換乘戀愛	Xi=M?iLd	strong30	2026-11-29	2026-12-04	google-trends
+搖滾臺中	eG0[CE9>	cooling	2026-10-31	2026-11-05	google-trends
+撒錢哥	N15JT3	decay	2026-11-04	2026-11-10	google-trends
+擇捉島	>C}24W	cooling	2026-10-15	2026-10-21	google-trends
+擷發科技	VD=1U3A_	cooling	2026-10-21	2026-10-21	google-trends
+敬鵬	^l~L	strong30	2026-10-16	2026-12-07	google-trends
+文廷	GKIM	dormant	2026-09-15	2026-09-15	google-trends
+文懿	GKu?	cooling	2026-10-08	2026-10-14	google-trends
+文曄	GKYc	dormant	2026-08-07	2026-09-10	google-trends
+斯佐科斯	E0ARU3E0	decay	2026-11-03	2026-11-12	google-trends
+新喀裡多	_;Db]Os2	dormant	2026-09-28	2026-10-03	google-trends
+新日興	_;1_`l	cooling	2026-08-28	2026-11-02	google-trends
+新纖	_;V:	dormant	2026-09-02	2026-09-16	google-trends
+方媛	H<TJ	cooling	2026-10-21	2026-10-27	google-trends
+方芳	H<H<	decay	2026-11-10	2026-11-13	google-trends
+方芳芳	H<H<H<	cooling	2026-10-12	2026-10-18	google-trends
+方馨	H<_;	dormant	2026-09-12	2026-09-17	google-trends
+方鬱婷	H<a_IM	cooling	2026-10-27	2026-10-27	google-trends
+於冠華	R@ViPA	cooling	2026-08-04	2026-10-18	google-trends
+於子育	R@ROa_	cooling	2026-10-27	2026-11-02	google-trends
+施文彬	A0GKR;	cooling	2026-08-23	2026-10-30	google-trends
+施昇輝	A0^=N7	strong30	2026-11-05	2026-12-05	google-trends
+施晗	A0lI	cooling	2026-10-13	2026-10-19	google-trends
+日出茶太	1_l0x@Rd	strong30	2026-11-26	2026-12-01	google-trends
+日東紡	1_~=W[	cooling	2026-10-07	2026-10-13	google-trends
+日股休市	1_tOM90_	strong30	2026-08-12	2026-11-29	google-trends
+日電貿	1_<iaf	cooling	2026-07-22	2026-10-15	google-trends+google-trends-trending
+早田希娜	BW}IT0~_	cooling	2026-10-16	2026-10-22	google-trends
+旺宏	_kdM	strong30	2026-06-25	2026-12-07	google-trends+google-trends-trending
+旺宏法	_kdMLP	cooling	2026-10-28	2026-10-28	google-trends
+旺宏股票	_kdMtOvf	cooling	2026-07-21	2026-10-12	google-trends+google-trends-trending
+旺宏電子	_kdM<iRO	strong14	2026-07-30	2026-12-04	google-trends
+旺矽	_kC_	cooling	2026-08-18	2026-10-19	google-trends
+昇達科	^=m@U3	strong30	2026-07-15	2026-12-07	google-trends+google-trends-trending
+明居正	FM~0Kl	cooling	2026-09-14	2026-10-18	google-trends
+明晟	FM=M	strong30	2026-09-02	2026-12-07	google-trends
+星乃	q=sT	cooling	2026-10-22	2026-10-27	google-trends
+星原	q=TJ	strong30	2026-11-21	2026-12-07	google-trends+ptt-cchat
+星布	q=L_	active	2026-12-05	2026-12-06	ptt-cchat
+星月茶行	q=6dx@QM	cooling	2026-10-28	2026-11-03	google-trends
+星街彗星	q=v4=fq=	decay	2026-11-13	2026-11-20	google-trends
+星野源	q=ySTJ	cooling	2026-10-14	2026-10-20	google-trends
+春美	w;xU	strong30	2026-11-22	2026-11-28	google-trends
+昱承藥局	a_=Mtf^@	dormant	2026-09-05	2026-09-11	google-trends
+時之笛	p??0z?	decay	2026-09-09	2026-11-14	google-trends+ptt-cchat
+景燃	~\sI	dormant	2026-09-09	2026-09-11	ptt-cchat
+晶心科	o=_;U3	cooling	2026-10-17	2026-10-26	google-trends
+晶心科技	o=_;U3A_	cooling	2026-10-21	2026-10-27	google-trends
+晶法	o=LP	cooling	2026-11-04	2026-11-04	google-trends
+晶豪科	o=ZGU3	strong30	2026-07-31	2026-12-01	google-trends
+智原	}^TJ	cooling	2026-08-01	2026-11-04	google-trends
+智媛	}^TJ	cooling	2026-10-14	2026-10-14	google-trends
+曹佑寧	cG}gJM	cooling	2026-10-22	2026-10-28	google-trends
+曹興誠	cG`l=M	active	2026-10-15	2026-12-01	google-trends+ptt-gossiping
+曹雅雯	cG^PGK	strong30	2026-07-12	2026-11-28	google-trends
+曾之喬	AM?0rG	active	2026-11-17	2026-11-23	google-trends
+曾之婕	AM?0VD	strong30	2026-11-29	2026-12-05	google-trends
+曾俊欣	AMxj_;	decay	2026-11-05	2026-11-11	google-trends
+曾國城	AMWB=M	dormant	2026-09-01	2026-09-21	google-trends
+曾寶儀	AM0Wu?	cooling	2026-10-26	2026-11-01	google-trends
+曾峻嶽	AMxj6d	strong30	2026-08-02	2026-12-07	google-trends
+曾心慧	AM_;=f	cooling	2026-10-26	2026-11-01	google-trends
+曾智希	AM}^T0	strong14	2026-07-15	2026-12-07	google-trends+google-trends-trending
+曾浩哲	AMif:C	strong30	2026-12-01	2026-12-07	google-trends
+曾獻瑩	AMEiCM	cooling	2026-10-12	2026-10-18	google-trends
+曾玟學	AM4K5E	strong30	2026-11-29	2026-12-05	google-trends
+曾盈富	AMCMO_	decay	2026-11-10	2026-11-16	google-trends
+曾盈進	AMCMLj	dormant	2026-09-30	2026-10-06	google-trends
+曾祥鈞	AMHL:<	dormant	2026-09-14	2026-09-14	google-trends
+曾聖凱	AMMlvT	strong30	2026-11-10	2026-12-02	google-trends
+曾莞婷	AM^:IM	decay	2026-11-03	2026-11-20	google-trends
+曾鈴媛	AMKMTJ	strong30	2026-11-24	2026-11-30	google-trends
+曾雅妮	AM^P|?	strong30	2026-10-12	2026-12-07	google-trends
+曾頌恩	AM}l;;	cooling	2026-07-26	2026-10-25	google-trends+google-trends-trending
+曾馨瑩	AM_;CM	strong30	2026-07-25	2026-11-30	google-trends+google-trends-trending
+曾麗燕	AM=_7i	cooling	2026-10-29	2026-11-04	google-trends
+朗希	[[T0	decay	2026-07-19	2026-11-12	google-trends+google-trends-trending
+末路兼職	4aS_T:n?	cooling	2026-11-02	2026-11-05	google-trends
+本獸	KZxg	cooling	2026-10-18	2026-10-24	google-trends
+本田仁海	KZ}I|JwT	cooling	2026-11-01	2026-11-05	google-trends
+朱安雄	k02:}M	dormant	2026-09-11	2026-09-17	google-trends
+朱德庸	k00C@>	cooling	2026-11-03	2026-11-05	google-trends
+朱志生	k0}^^=	cooling	2026-10-18	2026-10-24	google-trends
+朱暖英	k0tYc=	active	2026-11-30	2026-12-05	google-trends
+朱海君	k0wT:<	decay	2026-08-27	2026-11-12	google-trends
+朱珍瑤	k0J;eG	cooling	2026-10-17	2026-10-24	google-trends
+朱鳳蓮	k0@l0J	dormant	2026-07-16	2026-09-19	google-trends
+朱麗蒨	k0=_Di	cooling	2026-10-20	2026-10-26	google-trends
+李㼈	]OVB	cooling	2026-10-14	2026-10-20	google-trends
+李世乭	]O0_;X	cooling	2026-10-25	2026-10-31	google-trends
+李世榮	]O0_kM	strong14	2026-11-30	2026-12-06	google-trends
+李伯利	]OrA=_	strong30	2026-11-30	2026-12-05	google-trends
+李佳薇	]O[1rF	dormant	2026-09-04	2026-09-10	google-trends
+李來希	]OEET0	decay	2026-07-03	2026-11-11	google-trends+google-trends-trending
+李侑菲	]O}gj6	dormant	2026-09-06	2026-09-12	google-trends
+李先彬	]OV:R;	decay	2026-10-16	2026-11-18	google-trends
+李光洙	]Oy<k0	strong14	2026-08-02	2026-11-26	google-trends
+李其燊	]O3@L;	strong14	2026-12-05	2026-12-07	google-trends
+李到晛	]OcfEi	strong30	2026-07-21	2026-11-30	google-trends+google-trends-trending
+李博偉	]OrARV	cooling	2026-11-01	2026-11-05	google-trends
+李又汝	]O}g}O	dormant	2026-07-30	2026-09-12	google-trends
+李吳永勤	]O<@O]>K	dormant	2026-09-03	2026-09-09	google-trends
+李善貞	]O2iJ;	cooling	2026-10-23	2026-10-28	google-trends
+李在明	]O_dFM	dormant	2026-08-11	2026-10-07	google-trends
+李多海	]Os2wT	strong14	2026-12-05	2026-12-07	google-trends
+李妍慧	]OwI=f	cooling	2026-10-08	2026-10-22	google-trends
+李姃垠	]O\=1K	dormant	2026-09-11	2026-09-16	google-trends
+李孝悌	]O3g;_	dormant	2026-08-27	2026-09-15	google-trends
+李安妮	]O2:|?	active	2026-10-13	2026-11-27	google-trends
+李宓	]O8_	cooling	2026-07-31	2026-10-30	google-trends
+李宗賢	]O=>6J	strong14	2026-12-06	2026-12-07	google-trends
+李官熙	]Og:T0	dormant	2026-08-30	2026-09-20	google-trends
+李富城	]OO_=M	cooling	2026-10-30	2026-11-04	google-trends
+李嶽蒼	]O6dX<	cooling	2026-10-28	2026-11-03	google-trends
+李建復	]OCiO_	cooling	2026-10-20	2026-10-26	google-trends
+李彥秀	]O7i<h	cooling	2026-07-27	2026-10-19	google-trends+google-trends-trending
+李怡貞	]Ou?J;	decay	2026-09-18	2026-11-22	google-trends
+李恕權	]O\_aJ	dormant	2026-09-07	2026-09-13	google-trends
+李惠暄	]O=f3;	active	2026-11-18	2026-11-24	google-trends
+李慧芝	]O=f?0	strong14	2026-07-26	2026-12-04	google-trends+google-trends-trending
+李承泰	]O=MRd	cooling	2026-10-18	2026-10-26	google-trends
+李文儀	]OGKu?	cooling	2026-11-03	2026-11-05	google-trends
+李新	]O_;	dormant	2026-09-09	2026-09-15	google-trends
+李旼赫	]O4KEb	dormant	2026-09-15	2026-09-20	google-trends
+李昀銳	]O]KDf	strong30	2026-08-15	2026-11-30	google-trends
+李昆穎	]Oq;r\	active	2026-11-18	2026-11-23	google-trends
+李昌鈺	]OT<a_	cooling	2026-10-22	2026-10-28	google-trends
+李明璇	]OFMbJ	strong30	2026-11-29	2026-12-05	google-trends
+李智凱	]O}^vT	dormant	2026-09-25	2026-10-01	google-trends
+李李仁	]O]O|J	decay	2026-11-12	2026-11-18	google-trends
+李東軒	]O~=3;	cooling	2026-10-11	2026-10-17	google-trends
+李柏毅	]OrA5_	dormant	2026-09-06	2026-09-14	google-trends+ptt-gossiping
+李榮華	]OkMPA	decay	2026-11-19	2026-11-19	google-trends
+李正皓	]OKlif	decay	2026-08-07	2026-11-10	google-trends
+李永萍	]OO]EM	strong30	2026-11-25	2026-12-01	google-trends
+李沐	]ON_	cooling	2026-10-28	2026-11-02	google-trends
+李沛綾	]OWeKM	dormant	2026-09-22	2026-09-28	google-trends
+李泳知	]OO]?0	dormant	2026-09-23	2026-09-26	google-trends
+李洪基	]OdMR0	dormant	2026-09-12	2026-09-18	google-trends
+李浚赫	]OxjEb	strong30	2026-12-05	2026-12-07	google-trends
+李清娥	]Op=zB	dormant	2026-09-20	2026-09-26	google-trends
+李源德	]OTJ0C	cooling	2026-11-02	2026-11-02	google-trends
+李灝宇	]Oif2P	strong30	2026-06-26	2026-12-04	google-trends+google-trends-trending
+李烈	]Oac	decay	2026-08-19	2026-11-14	google-trends
+李珉炯	]O4K[]	cooling	2026-10-20	2026-10-26	google-trends
+李珠珢	]Ok01K	strong30	2026-07-04	2026-12-01	google-trends+google-trends-trending
+李珮瑄	]OWe3;	cooling	2026-10-09	2026-10-09	google-trends
+李瑞鎮	]ODf9j	strong30	2026-11-26	2026-12-04	google-trends
+李盛新	]O=M_;	strong30	2026-11-23	2026-11-29	google-trends
+李相赫	]Oh<Eb	decay	2026-10-11	2026-11-15	google-trends
+李眉蓁	]OIFJ;	strong30	2026-11-29	2026-12-05	google-trends
+李碩彬	]OnaR;	cooling	2026-10-29	2026-11-03	google-trends
+李秀姬	]O<hR0	strong14	2026-11-20	2026-11-25	google-trends
+李翔宙	]OHLvg	cooling	2026-10-08	2026-10-14	google-trends
+李蒨蓉	]ODikM	cooling	2026-08-28	2026-10-22	google-trends
+李豪宰	]OZG0U	active	2026-12-07	2026-12-07	google-trends
+李貴發	]O;f=1	decay	2026-11-13	2026-11-19	google-trends
+李赫宰	]OEb0U	dormant	2026-09-11	2026-09-17	google-trends
+李道翔	]OcfHL	cooling	2026-10-28	2026-11-03	google-trends
+李銘順	]OFMgj	cooling	2026-10-19	2026-10-27	google-trends
+李長庚	]O4LV=	strong30	2026-11-28	2026-12-04	google-trends
+李雅英	]O^Pc=	strong30	2026-06-26	2026-11-28	google-trends
+李雪琴	]OdT>K	strong30	2026-11-25	2026-11-30	google-trends
+李靚蕾	]O^l}U	strong30	2026-12-01	2026-12-07	google-trends
+李飛飛	]Oj6j6	active	2026-09-30	2026-11-23	google-trends
+李驥	]OA_	cooling	2026-10-24	2026-10-30	google-trends
+杜德偉	P_0CRV	dormant	2026-09-14	2026-09-20	google-trends
+杜忠誥	P_9>gf	cooling	2026-10-30	2026-11-05	google-trends
+杜文卿	P_GKp=	strong30	2026-11-24	2026-12-07	google-trends
+杜篤之	P_pO?0	strong30	2026-11-24	2026-11-29	google-trends
+杜金龍	P_];aM	strong14	2026-08-06	2026-11-26	google-trends
+杭特薛佛	~K@bU5uA	cooling	2026-10-22	2026-10-27	google-trends
+東捷	~=VD	dormant	2026-09-08	2026-09-16	google-trends
+東泉	~=aJ	active	2026-11-17	2026-11-23	google-trends
+松島輝空	?>4WN74>	cooling	2026-10-10	2026-11-05	google-trends
+松濤苑	?>UGci	cooling	2026-10-23	2026-10-29	google-trends
+林世柱	9K0_Z_	cooling	2026-10-10	2026-10-15	google-trends
+林世珠	9K0_k0	cooling	2026-10-09	2026-10-15	google-trends
+林乃立	9KsT=_	strong14	2026-11-22	2026-11-25	google-trends
+林之昀	9K?0]K	dormant	2026-09-05	2026-09-10	google-trends
+林予晞	9K2PT0	dormant	2026-09-13	2026-09-19	google-trends
+林亭莉	9KIM=_	dormant	2026-09-17	2026-09-23	google-trends
+林亮君	9KQk:<	strong14	2026-07-29	2026-12-02	google-trends+ptt-gossiping
+林伯翰	9KrA{h	dormant	2026-09-15	2026-09-21	google-trends
+林佾葳	9K5_C7	decay	2026-09-22	2026-11-20	google-trends
+林依婷	9KF0IM	dormant	2026-09-15	2026-09-21	google-trends
+林俊憲	9KxjEi	active	2026-10-12	2026-11-28	google-trends
+林俊易	9Kxj5_	dormant	2026-07-23	2026-09-22	google-trends+google-trends-trending
+林冠臣	9KVizJ	cooling	2026-10-27	2026-11-02	google-trends
+林凱威	9KvTC7	cooling	2026-10-30	2026-11-05	google-trends
+林君陽	9K:<:L	cooling	2026-10-29	2026-11-02	google-trends
+林國漳	9KWBS<	decay	2026-09-04	2026-11-13	google-trends
+林姿妙	9KC0wf	decay	2026-11-05	2026-11-11	google-trends
+林宇澤	9K2P>C	strong30	2026-11-30	2026-12-05	google-trends
+林宏銘	9KdMFM	cooling	2026-08-20	2026-11-05	google-trends
+林岱安	9KQd2:	dormant	2026-08-04	2026-09-23	google-trends
+林岱樺	9KQd_`	dormant	2026-08-04	2026-09-16	google-trends
+林嶽平	9K6dEM	active	2026-07-22	2026-11-23	google-trends+google-trends-trending
+林嶽谷	9K6dtO	strong30	2026-12-04	2026-12-07	google-trends
+林庭謙	9KIMU:	decay	2026-08-06	2026-11-15	google-trends
+林廷奕	9KIM5_	strong30	2026-12-02	2026-12-07	google-trends
+林廷憶	9KIM5_	cooling	2026-10-28	2026-11-02	google-trends
+林廷翰	9KIM{h	strong30	2026-12-05	2026-12-07	google-trends+ptt-gossiping
+林得恩	9Knq;;	decay	2026-10-10	2026-11-22	google-trends
+林志成	9K}^=M	strong30	2026-11-17	2026-11-28	google-trends
+林憲銘	9KEiFM	dormant	2026-07-25	2026-09-23	google-trends+google-trends-trending
+林採緹	9K1U{?	cooling	2026-11-03	2026-11-05	google-trends
+林揚庭	9K:LIM	strong30	2026-11-29	2026-12-05	google-trends
+林旺仁	9K_k|J	dormant	2026-09-15	2026-09-21	google-trends
+林易霆	9K5_IM	dormant	2026-08-24	2026-09-08	google-trends
+林昱珉	9Ka_4K	strong30	2026-07-24	2026-12-05	google-trends+google-trends-trending
+林智妍	9K}^wI	strong14	2026-11-25	2026-11-25	google-trends
+林暉盛	9KN7=M	strong14	2026-11-22	2026-11-26	google-trends
+林曉培	9KSWHF	dormant	2026-09-13	2026-09-13	google-trends
+林書煒	9Km0RV	dormant	2026-09-03	2026-09-11	google-trends
+林書逸	9Km05_	cooling	2026-10-09	2026-10-15	google-trends
+林本堅	9KKZT:	dormant	2026-09-13	2026-09-18	google-trends
+林杏兒	9K`l6N	cooling	2026-07-27	2026-10-26	google-trends+google-trends-trending
+林柏佑	9KrA}g	strong30	2026-11-24	2026-11-30	google-trends
+林楚茵	9K{OQ;	cooling	2026-07-27	2026-11-05	google-trends+google-trends-trending
+林欽榮	9K^;kM	strong14	2026-12-05	2026-12-07	google-trends
+林汝洲	9K}O89	dormant	2026-09-05	2026-09-11	google-trends
+林泓育	9KdMa_	cooling	2026-10-30	2026-11-04	google-trends
+林洲民	9K894K	cooling	2026-10-23	2026-10-29	google-trends
+林淑容	9KM@kM	strong14	2026-09-09	2026-12-07	google-trends
+林淑茵	9KM@Q;	decay	2026-11-11	2026-11-17	google-trends
+林澤彬	9K>CR;	dormant	2026-08-09	2026-09-21	google-trends
+林煒	9KRV	cooling	2026-08-09	2026-11-04	google-trends
+林玟誼	9K4Ku?	dormant	2026-08-23	2026-09-13	google-trends
+林琇琪	9K<h3@	strong30	2026-11-28	2026-12-04	google-trends
+林登義	9KR=5_	cooling	2026-10-26	2026-11-01	google-trends
+林祈烽	9K3@Q=	strong30	2026-12-01	2026-12-07	google-trends+ptt-gossiping
+林秉宥	9Ks\}g	strong30	2026-11-22	2026-11-28	google-trends
+林穎孟	9Kr\?l	active	2026-11-18	2026-11-24	google-trends
+林美秀	9KxU<h	strong14	2026-12-05	2026-12-07	google-trends
+林莎	9KJ1	cooling	2026-08-10	2026-10-13	google-trends
+林襄	9Kh<	strong30	2026-07-18	2026-12-06	google-trends
+林詔恩	9Kmf;;	cooling	2026-07-27	2026-10-12	google-trends
+林詩棟	9KA0ml	dormant	2026-09-23	2026-09-29	google-trends
+林豐喜	9KQ=cO	dormant	2026-09-15	2026-09-19	google-trends
+林辰勳	9KzJ<<	cooling	2026-10-22	2026-10-28	google-trends
+林隆璇	9KaMbJ	cooling	2026-10-26	2026-11-03	google-trends
+林雨宣	9K2P3;	cooling	2026-10-06	2026-10-31	google-trends
+林青蓉	9Kp=kM	dormant	2026-09-08	2026-09-13	google-trends
+林韋君	9KrF:<	cooling	2026-10-23	2026-10-29	google-trends
+林飛帆	9Kj66:	strong30	2026-07-14	2026-12-07	google-trends
+林鬱婷	9Ka_IM	cooling	2026-09-29	2026-10-09	google-trends
+查帕卡	x@y_RP	decay	2026-11-05	2026-11-12	google-trends
+柯佳嬿	U3[17i	cooling	2026-08-05	2026-11-02	google-trends
+柯宇綸	U32POK	cooling	2026-10-12	2026-10-12	google-trends
+柯峰茗	U3Q=u\	decay	2026-11-13	2026-11-16	google-trends
+柯煒林	U3RV9K	strong14	2026-08-19	2026-11-29	google-trends
+柯莉絲汀	U3=_E0i=	strong30	2026-09-05	2026-12-05	google-trends
+柯龍	U3aM	dormant	2026-09-18	2026-09-24	google-trends
+柳智媛	VX}^TJ	cooling	2026-10-15	2026-10-20	google-trends
+柳淑芳	VXM@H<	cooling	2026-10-28	2026-11-03	google-trends
+柴智屏	ME}^EM	strong30	2026-12-02	2026-12-07	google-trends
+格什姆島	4C<CnO4W	strong14	2026-11-04	2026-11-25	google-trends
+桃機	UGR0	dormant	2026-09-13	2026-09-13	google-trends
+梁洪元	BLdMTJ	strong30	2026-11-25	2026-12-01	google-trends
+梁社漢	BLKb{h	cooling	2026-10-24	2026-10-30	google-trends
+梁雲菲	BL]Kj6	decay	2026-08-14	2026-11-18	google-trends
+條通	kG0>	cooling	2026-10-17	2026-10-25	google-trends
+梨泰院	}?Rdci	cooling	2026-11-01	2026-11-05	google-trends
+棄臺論	B_CE^j	cooling	2026-10-10	2026-10-16	google-trends
+棒棒堂	4k4kyK	strong14	2026-12-05	2026-12-07	google-trends
+森之市	P;?00_	strong30	2026-11-22	2026-11-28	google-trends
+楊伊湄	:LF0IF	strong14	2026-11-10	2026-12-07	google-trends
+楊俊瀚	:Lxj{h	dormant	2026-09-29	2026-10-05	google-trends
+楊勇緯	:LO]RV	dormant	2026-10-01	2026-10-07	google-trends
+楊哲	:L:C	active	2026-07-20	2026-11-23	google-trends+google-trends-trending
+楊宗達	:L=>m@	dormant	2026-09-17	2026-09-23	google-trends
+楊寶楨	:L0WJ;	strong30	2026-08-29	2026-12-05	google-trends
+楊承勳	:L=M<<	dormant	2026-08-07	2026-09-19	google-trends
+楊植鬥	:Ln?lg	active	2026-08-21	2026-12-05	google-trends+ptt-gossiping
+楊渡	:LP_	decay	2026-11-10	2026-11-13	google-trends
+楊渡是誰	:LP_0_WF	decay	2026-11-10	2026-11-14	google-trends
+楊瓊瓔	:L|Mc=	strong30	2026-11-29	2026-12-05	google-trends
+楊立昆	:L=_q;	strong30	2026-12-02	2026-12-07	google-trends
+楊繡惠	:L<h=f	strong30	2026-08-27	2026-12-07	google-trends
+楊芷瑜	:LNOR@	dormant	2026-09-11	2026-09-16	google-trends
+楊薏霖	:L5_9K	cooling	2026-10-14	2026-10-19	google-trends
+楊鉯婷	:LUOIM	strong14	2026-11-20	2026-11-26	google-trends
+楊銘威	:LFMC7	cooling	2026-10-26	2026-11-01	google-trends
+楊鎮浯	:L9j<@	cooling	2026-09-04	2026-10-08	google-trends
+楊閔涵	:LcZlI	cooling	2026-10-20	2026-10-21	google-trends
+楊雁雁	:L7i7i	strong30	2026-11-23	2026-11-29	google-trends
+榕榕子	kMkMRO	decay	2026-11-13	2026-11-19	google-trends
+樸寶劍	>@0WCi	cooling	2026-10-17	2026-10-23	google-trends
+樸恩斌	>@;;R;	dormant	2026-09-15	2026-09-21	google-trends
+樸星垠	>@q=1K	dormant	2026-07-17	2026-09-11	google-trends+google-trends-trending
+樸智煥	>@}^Xi	strong14	2026-12-06	2026-12-07	google-trends
+橋本環奈	rGKZIJSd	strong14	2026-12-06	2026-12-07	google-trends
+橫田久則	8M}IZX>C	cooling	2026-11-01	2026-11-05	google-trends
+櫻井翔	c=~\HL	cooling	2026-07-18	2026-11-01	google-trends+google-trends-trending
+權恩妃	aJ;;j6	dormant	2026-09-15	2026-09-21	google-trends
+欣欣百貨	_;_;mTha	active	2026-11-19	2026-11-24	google-trends
+欣銓	_;aJ	cooling	2026-09-19	2026-10-30	google-trends
+欸你	lT\O	strong30	2026-08-27	2026-12-04	google-trends
+歐協聯	x8XD0J	strong30	2026-10-16	2026-12-02	google-trends
+歐聯	x80J	strong30	2026-09-19	2026-12-02	google-trends
+正崴	KlC7	decay	2026-08-15	2026-11-16	google-trends
+正木智也	KlN_}^yS	decay	2026-11-13	2026-11-22	google-trends
+正達	Klm@	dormant	2026-06-30	2026-09-10	google-trends+google-trends-trending
+武和宮	kO{h3>	cooling	2026-10-21	2026-10-27	google-trends
+武嶺	kOz\	strong14	2026-09-12	2026-11-26	google-trends
+武嶺賓士	kOz\R;0_	cooling	2026-10-13	2026-10-18	google-trends
+武界落石	kOeceap?	decay	2026-11-04	2026-11-10	google-trends
+歲男	GfhI	decay	2026-11-20	2026-11-21	ptt-gossiping
+段宜恩	Riu?;;	strong30	2026-11-30	2026-12-06	google-trends
+段慧琳	Ri=f9K	decay	2026-11-12	2026-11-18	google-trends
+段體佩	Ri[OWe	strong30	2026-11-29	2026-12-05	google-trends
+殷悅	Q;6d	dormant	2026-09-10	2026-09-16	google-trends
+殷瑋	Q;RV	strong30	2026-09-07	2026-11-28	google-trends
+比奇堡	VO3@0W	dormant	2026-09-13	2026-09-19	google-trends
+毛林林	RG9K9K	cooling	2026-10-25	2026-10-31	google-trends
+水官大帝	cVg:|_:_	strong30	2026-11-24	2026-11-29	google-trends
+水母哥	cVnOT3	strong30	2026-11-26	2026-12-02	google-trends
+水滴寶劍	cVK00WCi	decay	2026-11-17	2026-11-21	google-trends
+水砲	cV`f	cooling	2026-10-15	2026-10-21	google-trends
+永和氣爆	O]{hB__f	strong30	2026-12-02	2026-12-07	google-trends
+永虹先進	O]dMV:Lj	dormant	2026-09-16	2026-09-22	google-trends
+永野芽鬱	O]yS~@a_	strong14	2026-09-07	2026-12-07	google-trends
+永靖夜市	O]^lYc0_	cooling	2026-11-03	2026-11-04	google-trends
+江和樹	f<{h\_	strong30	2026-08-01	2026-12-05	google-trends
+江坤宇	f<q;2P	cooling	2026-08-03	2026-10-19	google-trends
+江夏豐	f<L`Q=	active	2026-11-18	2026-11-24	google-trends
+江宏恩	f<dM;;	strong30	2026-07-19	2026-12-06	google-trends+google-trends-trending
+江少慶	f<@W_l	strong14	2026-08-12	2026-11-26	google-trends
+江熊一楓	f<}MF0Q=	cooling	2026-10-16	2026-10-22	google-trends
+江羿潔	f<5_VD	dormant	2026-09-24	2026-09-29	google-trends
+池昌旭	o?T<o_	strong30	2026-09-13	2026-12-07	google-trends
+池睿恩	o?Df;;	cooling	2026-09-03	2026-11-03	google-trends
+汪小菲	p<SWj6	cooling	2026-10-23	2026-10-29	google-trends
+汪希苓	p<T0KM	strong14	2026-12-07	2026-12-07	google-trends
+汪志冰	p<}^d=	cooling	2026-10-22	2026-11-05	google-trends
+汪潔民	p<VD4K	active	2026-11-17	2026-11-23	google-trends
+汶汶	VjVj	dormant	2026-09-06	2026-10-05	google-trends
+汽車拖吊	B_[3t2yf	strong14	2026-12-07	2026-12-07	google-trends
+沈大師	zJ|_A0	cooling	2026-10-26	2026-11-01	google-trends
+沈政男	zJKlhI	cooling	2026-09-07	2026-10-09	google-trends
+沈曉明	zJSWFM	strong30	2026-12-02	2026-12-07	google-trends
+沐康	N_N<	strong30	2026-11-30	2026-12-06	google-trends
+沙央	J1Z<	strong30	2026-10-16	2026-11-29	google-trends
+沛爾生醫	Wee]^=F0	dormant	2026-08-28	2026-09-15	google-trends
+河弦丞	6C6J=M	dormant	2026-09-14	2026-09-20	google-trends
+河智媛	6C}^TJ	cooling	2026-07-28	2026-11-03	google-trends
+河正宇	6CKl2P	cooling	2026-10-15	2026-10-21	google-trends
+泓德能源	dM0C4MTJ	decay	2026-10-23	2026-11-18	google-trends
+法遵長	LPz;4L	strong14	2026-12-01	2026-12-01	google-trends
+泥麵人	|?:i|J	cooling	2026-10-18	2026-10-28	google-trends
+泰合	Rd6C	cooling	2026-10-08	2026-10-27	google-trends
+泳渡	O]P_	dormant	2026-09-20	2026-09-26	google-trends
+洪一峰	dMF0Q=	cooling	2026-10-24	2026-10-29	google-trends
+洪佩瑜	dMWeR@	decay	2026-11-17	2026-11-22	google-trends
+洪佳君	dM[1:<	cooling	2026-10-20	2026-10-26	google-trends
+洪健益	dMCi5_	cooling	2026-09-12	2026-10-25	google-trends
+洪婉臻	dMmYJ;	strong14	2026-09-16	2026-12-05	google-trends
+洪慈庸	dMs?@>	cooling	2026-10-10	2026-11-05	google-trends
+洪榮宏	dMkMdM	dormant	2026-07-22	2026-10-04	google-trends+google-trends-trending
+洪麗華	dM=_PA	decay	2026-11-18	2026-11-21	google-trends
+派偉俊	NdRVxj	cooling	2026-08-01	2026-10-17	google-trends
+浩子	ifRO	strong30	2026-11-28	2026-12-04	google-trends
+浩鼎	ifw\	decay	2026-11-14	2026-11-20	google-trends
+浪人祭	;k|JA_	decay	2026-11-10	2026-11-12	google-trends
+海鯤級	wTq;2@	strong30	2026-10-16	2026-11-30	google-trends
+海鯤號	wTq;if	strong30	2026-06-26	2026-12-07	google-trends+google-trends-trending+ptt-gossiping
+涉華	KbPA	cooling	2026-10-28	2026-11-03	google-trends
+涵涵	lIlI	cooling	2026-10-14	2026-10-20	google-trends
+淑行	M@QM	dormant	2026-09-18	2026-09-24	google-trends
+淞鶴	?>Eb	dormant	2026-09-03	2026-09-09	google-trends+ptt-gossiping
+清六食堂	p=6hp?yK	cooling	2026-10-30	2026-11-05	google-trends
+渋谷謙人	ObtOU:|J	decay	2026-11-10	2026-11-15	google-trends
+湯家豪	J<[1ZG	dormant	2026-09-13	2026-09-19	google-trends
+湯舒雯	J<m0GK	cooling	2026-10-25	2026-10-30	google-trends
+溫世政	g;0_Kl	dormant	2026-09-04	2026-09-08	google-trends
+溫俊勇	g;xjO]	strong30	2026-11-24	2026-11-30	google-trends
+溫兆宇	g;mf2P	strong14	2026-11-20	2026-11-25	google-trends
+溫翠蘋	g;Ff3K	cooling	2026-10-15	2026-10-21	google-trends
+滴能兒	K04M6N	strong14	2026-11-10	2026-12-07	ptt-gossiping
+漁光島	R@y<4W	cooling	2026-10-25	2026-10-31	google-trends
+漢光演習	{hy<WY4@	cooling	2026-07-27	2026-10-28	google-trends
+漢測	{hNb	dormant	2026-09-04	2026-09-29	google-trends
+漢測抽籤	{hNb99U:	dormant	2026-09-09	2026-09-14	google-trends
+漢磊	{h}U	cooling	2026-07-14	2026-10-21	google-trends
+漢翔	{hHL	dormant	2026-07-25	2026-09-15	google-trends+google-trends-trending
+潔晞	VDT0	dormant	2026-09-15	2026-09-20	google-trends
+潘健成	4:Ci=M	strong14	2026-08-08	2026-11-26	google-trends
+潘天鴻	4:N:dM	dormant	2026-09-11	2026-09-17	google-trends
+潘孟安	4:?l2:	strong30	2026-07-20	2026-12-07	google-trends+google-trends-trending
+潘採宸	4:1UzJ	dormant	2026-09-10	2026-09-11	google-trends
+潮派鹿港	_GNdS_\[	cooling	2026-10-17	2026-10-23	google-trends
+澎恰恰	O=K`K`	cooling	2026-09-14	2026-10-17	google-trends
+澤尻英	>Cy7c=	dormant	2026-09-12	2026-09-16	google-trends
+濱川	R;n:	cooling	2026-10-14	2026-10-20	google-trends
+火人祭	9R|JA_	dormant	2026-09-04	2026-09-10	google-trends
+火球祭	9R{HA_	decay	2026-11-11	2026-11-20	google-trends
+無極汰那	<@2@Rd~_	strong30	2026-11-21	2026-11-27	google-trends
+無職	<@n?	dormant	2026-08-18	2026-09-16	ptt-cchat
+焦佑鈞	B8}g:<	strong30	2026-11-11	2026-11-29	google-trends
+焦凡凡	B8eIeI	cooling	2026-10-17	2026-10-24	google-trends
+然竣	sIxj	strong14	2026-12-06	2026-12-07	google-trends
+熊海靈	}MwTKM	decay	2026-11-11	2026-11-21	google-trends
+營邦	CME<	cooling	2026-10-09	2026-10-15	google-trends
+爾羅	e]VB	cooling	2026-08-18	2026-11-01	google-trends
+牛奶針	uH3tJ;	cooling	2026-07-14	2026-11-05	google-trends
+物調券	K_kGpi	cooling	2026-10-31	2026-11-05	google-trends
+特戰英豪	@b0ic=ZG	cooling	2026-10-29	2026-11-03	google-trends
+特留分	@bvH?;	strong30	2026-07-26	2026-12-05	google-trends+google-trends-trending+ptt-gossiping
+狄鶯	z?c=	strong14	2026-07-02	2026-11-25	google-trends+google-trends-trending
+狩野舞子	xgySkORO	dormant	2026-09-05	2026-09-11	google-trends
+狼師	{KA0	dormant	2026-09-16	2026-09-22	google-trends
+猛健樂	_\CiBb	decay	2026-11-11	2026-11-11	google-trends+ptt-gossiping
+玉城丹尼	a_=M7:|?	dormant	2026-09-14	2026-09-20	google-trends
+玉城蒂娜	a_=M:_~_	cooling	2026-10-10	2026-10-16	google-trends
+玉璽酒	a_cOZX	cooling	2026-10-29	2026-11-04	google-trends
+玉簟秋	a_<iL9	cooling	2026-10-13	2026-11-05	google-trends
+王丁築	PLh=K@	cooling	2026-10-29	2026-11-04	google-trends
+王乃伃	PLsTR@	cooling	2026-10-03	2026-10-08	google-trends
+王俐人	PL=_|J	dormant	2026-07-14	2026-09-17	google-trends
+王健陞	PLCi^=	dormant	2026-09-08	2026-09-14	google-trends
+王兆傑	PLmfVD	cooling	2026-11-02	2026-11-03	google-trends
+王冠閎	PLVidM	decay	2026-09-26	2026-11-13	google-trends
+王勝偉	PLMlRV	active	2026-11-26	2026-11-26	google-trends
+王國贊	PLWB4i	strong30	2026-10-17	2026-12-07	google-trends
+王夏紅	PLL`dM	dormant	2026-09-05	2026-09-11	google-trends
+王妤嫻	PLR@6J	cooling	2026-10-09	2026-10-15	google-trends
+王威晨	PLC7zJ	decay	2026-09-10	2026-11-12	google-trends
+王婉諭	PLmYa_	cooling	2026-07-20	2026-11-02	google-trends+google-trends-trending+ptt-gossiping
+王子璇	PLRObJ	decay	2026-11-10	2026-11-12	google-trends
+王彥程	PL7i=M	cooling	2026-07-24	2026-10-20	google-trends+google-trends-trending
+王心恬	PL_;}I	cooling	2026-10-22	2026-10-28	google-trends
+王志豐	PL}^Q=	dormant	2026-09-12	2026-09-18	google-trends
+王忠銘	PL9>FM	strong30	2026-11-29	2026-12-05	google-trends
+王思佳	PLE0[1	active	2026-12-07	2026-12-07	google-trends
+王政彥	PLKl7i	dormant	2026-09-15	2026-09-21	google-trends
+王文洋	PLGK:L	cooling	2026-07-25	2026-11-02	google-trends+google-trends-trending
+王星越	PLq=6d	active	2026-10-11	2026-11-23	google-trends
+王曦雨	PLT02P	cooling	2026-10-14	2026-10-20	google-trends
+王柏傑	PLrAVD	strong30	2026-12-05	2026-12-07	google-trends
+王柏融	PLrAkM	decay	2026-11-10	2026-11-16	google-trends
+王楚欽	PL{O^;	strong14	2026-07-27	2026-12-07	google-trends
+王楚然	PL{OsI	decay	2026-11-10	2026-11-14	google-trends
+王欣瑜	PL_;R@	cooling	2026-10-13	2026-10-19	google-trends
+王沛清	PLWep=	dormant	2026-09-09	2026-09-13	google-trends
+王泉仁	PLaJ|J	cooling	2026-07-19	2026-11-05	google-trends+google-trends-trending
+王淑麗	PLM@=_	cooling	2026-10-23	2026-10-29	google-trends
+王滿嬌	PLDYB8	strong30	2026-11-20	2026-11-28	google-trends
+王秋冠	PLL9Vi	dormant	2026-09-18	2026-09-23	google-trends
+王美惠	PLxU=f	strong30	2026-10-12	2026-12-04	google-trends
+王義川	PL5_n:	strong14	2026-10-15	2026-11-26	google-trends
+王耀慶	PLtf_l	strong30	2026-12-01	2026-12-07	google-trends
+王育敏	PLa_cZ	decay	2026-08-12	2026-11-18	google-trends+ptt-gossiping
+王銘嶼	PLFM2P	dormant	2026-08-12	2026-09-08	google-trends
+王韻築	PLljK@	cooling	2026-11-03	2026-11-05	google-trends
+王顯瑜	PLeYR@	active	2026-09-14	2026-12-01	google-trends+ptt-gossiping
+王馨平	PL_;EM	cooling	2026-10-07	2026-10-12	google-trends
+王鴻嬪	PLdM3K	active	2026-11-18	2026-11-24	google-trends
+王鴻薇	PLdMrF	active	2026-10-13	2026-11-23	google-trends
+王鶴棣	PLEb:_	dormant	2026-07-23	2026-09-23	google-trends+google-trends-trending
+玩股網	>JtO0\	strong14	2026-08-24	2026-11-25	google-trends
+珍琳	J;9K	dormant	2026-09-19	2026-09-25	google-trends
+班鐵翔	3:0THL	dormant	2026-09-19	2026-09-25	google-trends
+瑞昱	Dfa_	dormant	2026-08-01	2026-09-15	google-trends
+瑞瑪席丹	DfKP4@7:	cooling	2026-10-19	2026-11-02	google-trends
+瑞軒	Df3;	cooling	2026-08-22	2026-10-27	google-trends
+瑟七	ObS0	cooling	2026-10-22	2026-10-28	google-trends
+瑪法達	KPLPm@	strong30	2026-07-30	2026-12-07	google-trends
+瓦基	tPR0	decay	2026-11-05	2026-11-11	google-trends
+甘澍宮	;:\_3>	strong30	2026-11-22	2026-11-27	google-trends
+甜聿家米	}Ia_[1XO	strong30	2026-12-02	2026-12-07	google-trends
+田啟文	}IbOGK	active	2026-07-13	2026-11-23	google-trends
+田山盛國	}IC:=MWB	active	2026-08-27	2026-12-07	google-trends
+田曉雯	}ISWGK	strong30	2026-12-01	2026-12-07	google-trends
+田曦薇	}IT0rF	decay	2026-10-07	2026-11-21	google-trends
+甲亢哥	jP=kT3	dormant	2026-09-11	2026-09-17	google-trends
+甲鬼甲怪	jP[VjP2e	active	2026-11-27	2026-11-28	ptt-gossiping
+申惠善	L;=f2i	strong30	2026-11-24	2026-11-30	google-trends
+申智恩	L;}^;;	dormant	2026-09-25	2026-10-01	google-trends
+申皓瑋	L;ifRV	dormant	2026-09-14	2026-09-20	google-trends
+申知原	L;?0TJ	dormant	2026-09-06	2026-09-12	google-trends
+男大生	hI|_^=	active	2026-12-06	2026-12-07	ptt-gossiping
+畢凱艦長	6_vTCi4L	cooling	2026-10-31	2026-11-01	google-trends
+畢書盡	6_m0Lj	dormant	2026-09-06	2026-09-21	google-trends
+異環	5_IJ	active	2026-08-14	2026-12-07	ptt-cchat
+異病偵探	5_SlJ;vh	decay	2026-11-11	2026-11-20	google-trends
+疲老闆	w?7WBY	decay	2026-11-05	2026-11-11	google-trends
+白合	>E6C	active	2026-08-31	2026-11-23	ptt-gossiping
+白喬茵	>ErGQ;	strong30	2026-10-15	2026-12-05	google-trends
+白嘉莉	>E[1=_	strong30	2026-11-27	2026-12-05	google-trends
+白埔	>EmO	dormant	2026-09-02	2026-09-09	google-trends
+白宇帆	>E2P6:	cooling	2026-11-01	2026-11-05	google-trends
+白家綺	>E[1bO	strong30	2026-07-17	2026-12-07	google-trends+google-trends-trending
+白珍熙	>EJ;T0	dormant	2026-09-08	2026-09-14	google-trends
+白蝦	>E]1	decay	2026-08-31	2026-11-14	google-trends
+白馨儒	>E_;N@	active	2026-11-13	2026-11-23	google-trends
+皮可西	w?dRT0	strong30	2026-11-29	2026-12-02	google-trends
+盛園	=MTJ	cooling	2026-10-26	2026-11-01	google-trends
+盛夏晴朗	=ML`PM[[	dormant	2026-09-17	2026-09-23	google-trends
+盛艾敬	=MLd^l	cooling	2026-10-16	2026-10-29	google-trends
+盟立	0M=_	strong14	2026-08-12	2026-12-02	google-trends
+監所	T:CR	cooling	2026-10-27	2026-11-02	google-trends
+盧冠軒	D@Vi3;	cooling	2026-10-26	2026-11-01	google-trends
+盧可沛	D@dRWe	dormant	2026-09-25	2026-09-30	google-trends
+盧東暉	D@~=N7	cooling	2026-10-24	2026-10-30	google-trends
+真緒	J;o_	cooling	2026-11-02	2026-11-02	google-trends
+短今	rY];	decay	2026-09-09	2026-11-13	google-trends
+石崇良	p?iMBL	strong30	2026-07-22	2026-11-29	google-trends+google-trends-trending+ptt-gossiping
+石川佳純	p?n:[1WK	strong30	2026-11-26	2026-12-01	google-trends
+石舫亙	p?W[3j	cooling	2026-10-29	2026-11-04	google-trends
+矽光子學	C_y<RO5E	dormant	2026-07-14	2026-09-12	google-trends
+矽格	C_4C	cooling	2026-09-19	2026-10-14	google-trends
+矽盾	C_[j	strong30	2026-09-10	2026-11-29	google-trends
+研傑汽車	wIVDB_[3	decay	2026-11-10	2026-11-12	google-trends
+砷化鎵	L;_`[1	active	2026-07-28	2026-11-24	google-trends
+硃色假面	k0ObjP:i	cooling	2026-10-13	2026-10-17	google-trends
+磷化銦	9K_`Q;	decay	2026-08-02	2026-11-11	google-trends
+磺港	[L\[	strong30	2026-12-01	2026-12-07	google-trends
+神基	{JR0	decay	2026-11-11	2026-11-17	google-trends
+神達	{Jm@	strong30	2026-07-02	2026-11-30	google-trends+google-trends-trending
+福士蒼汰	@@0_X<Rd	strong30	2026-11-22	2026-11-28	google-trends
+福智	@@}^	strong30	2026-12-02	2026-12-07	google-trends
+福源	@@TJ	dormant	2026-09-23	2026-09-29	google-trends
+福谷浩司	@@tOifE0	cooling	2026-10-22	2026-10-28	google-trends
+禮作	]Opa	decay	2026-11-15	2026-11-21	google-trends
+禾伸堂	6CL;yK	strong30	2026-06-26	2026-12-07	google-trends+google-trends-trending
+禾光	6Cy<	decay	2026-11-14	2026-11-20	google-trends
+禾羽	6C2P	decay	2026-07-31	2026-11-15	google-trends
+秦偉	>KRV	cooling	2026-10-07	2026-10-13	google-trends
+秦慧珠	>K=fk0	decay	2026-08-29	2026-11-21	google-trends+ptt-gossiping
+秦楊	>K:L	cooling	2026-10-14	2026-10-20	google-trends
+程予希	=M2PT0	strong30	2026-11-26	2026-12-01	google-trends
+程萬軍	=MMi:<	decay	2026-11-04	2026-11-10	google-trends
+穆熙妍	N_T0wI	cooling	2026-10-26	2026-10-31	google-trends
+穎崴	r\C7	dormant	2026-08-04	2026-09-08	google-trends
+穩懋	vZaf	decay	2026-07-23	2026-11-19	google-trends+google-trends-trending
+空亡	4>PL	cooling	2026-10-12	2026-10-17	google-trends
+章澤天	S<>CN:	strong30	2026-11-22	2026-11-30	google-trends
+章立衡	S<=_8M	strong30	2026-11-27	2026-12-02	google-trends
+竹聯幫	K@0JE<	active	2026-07-05	2026-12-07	google-trends+google-trends-trending
+第二杯	:_Emg6	dormant	2026-09-10	2026-09-16	google-trends
+等積	a\R0	dormant	2026-09-06	2026-09-12	google-trends
+管中閔	vY9>cZ	strong30	2026-08-04	2026-12-07	google-trends
+範國宸	thWBzJ	dormant	2026-09-14	2026-09-20	google-trends
+範少勳	th@W<<	cooling	2026-10-27	2026-11-02	google-trends
+範怡文	thu?GK	cooling	2026-06-26	2026-10-26	google-trends
+範振宗	th9j=>	dormant	2026-09-04	2026-09-10	google-trends
+範文偉	thGKRV	cooling	2026-10-30	2026-11-04	google-trends
+範柏絜	thrAVD	strong30	2026-12-02	2026-12-07	google-trends
+範植偉	thn?RV	decay	2026-11-15	2026-11-21	google-trends
+範瑋琪	thRV3@	cooling	2026-09-17	2026-10-27	google-trends
+範立達	th=_m@	decay	2026-11-03	2026-11-11	google-trends
+範雲	th]K	strong30	2026-08-06	2026-12-06	google-trends+ptt-gossiping
+築間	K@T:	strong30	2026-12-01	2026-12-07	google-trends
+簡婕	cYVD	strong30	2026-12-02	2026-12-07	google-trends
+簡幸甫	cY`loO	dormant	2026-07-29	2026-09-16	google-trends
+簡舒培	cYm0HF	cooling	2026-07-17	2026-11-05	google-trends+google-trends-trending
+籤文	U:GK	cooling	2026-11-03	2026-11-05	google-trends
+米津玄	XO];bJ	cooling	2026-10-26	2026-10-27	google-trends
+米津玄師	XO];bJA0	cooling	2026-10-14	2026-11-05	google-trends
+米玉傑	XOa_VD	dormant	2026-09-16	2026-09-22	google-trends
+米高肯恩	XOx7TZ;;	strong30	2026-12-02	2026-12-07	google-trends
+精材	o=QE	active	2026-07-16	2026-11-24	google-trends+google-trends-trending
+精測	o=Nb	cooling	2026-10-30	2026-11-05	google-trends
+紀慶然	A__lsI	dormant	2026-09-14	2026-09-20	google-trends
+紅魔鄉	dMtAh<	dormant	2026-09-11	2026-09-14	ptt-cchat
+索羅亞	CRVB^P	cooling	2026-10-11	2026-10-17	google-trends
+細野豪志	C_ySZG}^	cooling	2026-11-03	2026-11-05	google-trends
+終末地	9>4anq	active	2026-08-02	2026-11-26	ptt-cchat
+絕命毒師	3EUlA@A0	cooling	2026-10-13	2026-10-20	google-trends
+綠鬣蜥	i_acT0	strong30	2026-08-01	2026-12-04	google-trends
+維格餅家	rF4Cs\[1	dormant	2026-10-01	2026-10-07	google-trends
+緒方理貢	o_H<]Oql	cooling	2026-10-30	2026-11-05	google-trends
+緯穎	RVr\	strong30	2026-07-23	2026-12-02	google-trends+google-trends-trending
+緯穎科技	RVr\U3A_	strong30	2026-07-21	2026-12-02	google-trends+google-trends-trending
+緯穎跌停	RVr\ODIM	cooling	2026-10-17	2026-10-22	google-trends
+織田翔希	?0}IHLT0	decay	2026-09-13	2026-11-16	google-trends
+罪藍之路	EfiI?0S_	strong30	2026-11-21	2026-11-27	google-trends
+羅友志	VBNX}^	strong30	2026-12-05	2026-12-07	google-trends
+羅文嘉	VBGK[1	strong14	2026-11-20	2026-11-26	google-trends
+羅明才	VBFMQE	strong14	2026-07-25	2026-12-07	google-trends+google-trends-trending
+羅智強	VB}^GL	strong14	2026-10-08	2026-11-30	google-trends+ptt-gossiping
+羅暎錫	VBRl4@	cooling	2026-09-16	2026-10-24	google-trends
+羅淑蕾	VBM@}U	strong30	2026-11-22	2026-11-28	google-trends+ptt-gossiping
+美人餘	xU|JR@	cooling	2026-10-10	2026-10-20	google-trends
+美時	xUp?	decay	2026-11-14	2026-11-20	google-trends
+美福倉儲	xU@@X<{O	cooling	2026-10-17	2026-10-23	google-trends
+美秀集團	xU<h2@DJ	decay	2026-08-10	2026-11-17	google-trends
+美輪明宏	xUOKFMdM	cooling	2026-10-30	2026-11-05	google-trends
+義有	5_NX	active	2026-11-30	2026-12-06	google-trends
+翁曉玲	y=SWKM	strong30	2026-07-03	2026-11-30	google-trends
+翁語含	y=2PlI	strong30	2026-10-30	2026-12-05	google-trends
+翁鈺鈞	y=a_:<	dormant	2026-07-20	2026-09-20	google-trends+google-trends-trending
+翟本喬	z?KZrG	strong30	2026-11-28	2026-12-02	google-trends
+翠池	Ffo?	active	2026-11-22	2026-11-23	google-trends
+耀華	tfPA	dormant	2026-09-09	2026-09-15	google-trends
+老藍男	7WiIhI	active	2026-11-30	2026-12-02	ptt-gossiping
+耿葳	e\C7	cooling	2026-11-02	2026-11-05	google-trends
+聖暉	MlN7	cooling	2026-08-12	2026-10-19	google-trends
+聖槍哥	Mlg<T3	decay	2026-11-16	2026-11-22	google-trends
+聯一光	0JF0y<	cooling	2026-08-28	2026-10-28	google-trends
+聯上澐朗	0JDk]K[[	cooling	2026-10-03	2026-10-09	google-trends
+聯亞	0J^P	strong30	2026-08-07	2026-12-04	google-trends
+聯友金屬	0JNX];|O	dormant	2026-07-22	2026-09-14	google-trends+google-trends-trending
+聯茂	0Jaf	strong30	2026-06-26	2026-12-07	google-trends+google-trends-trending
+聯茂電子	0Jaf<iRO	active	2026-08-12	2026-12-07	google-trends
+聯鈞	0J:<	dormant	2026-09-09	2026-09-15	google-trends
+聶雲	`c]K	cooling	2026-10-26	2026-11-01	google-trends
+肌少症	R0@WKl	cooling	2026-07-14	2026-10-28	google-trends
+肖妍倪	3gwI|?	dormant	2026-09-19	2026-09-25	google-trends
+股魚	tOR@	strong30	2026-11-23	2026-11-29	google-trends
+胡宇威	G@2PC7	cooling	2026-11-01	2026-11-05	google-trends
+胡小禎	G@SWJ;	decay	2026-10-15	2026-11-13	google-trends
+胡川安	G@n:2:	cooling	2026-11-02	2026-11-05	google-trends
+胡春華	G@w;PA	cooling	2026-10-27	2026-11-02	google-trends
+胡漢龑	G@{hWY	decay	2026-09-10	2026-11-20	google-trends
+胡玉荷	G@a_6C	dormant	2026-09-11	2026-09-17	google-trends
+胡釋安	G@0_2:	cooling	2026-10-24	2026-11-05	google-trends
+胡鎮康	G@9jN<	cooling	2026-10-18	2026-10-24	google-trends
+臧幼俠	W<}g=A	decay	2026-08-18	2026-11-12	google-trends
+致和園	}^{hTJ	cooling	2026-10-22	2026-10-29	google-trends
+致茂	}^af	decay	2026-07-08	2026-11-12	google-trends
+臺亞	CE^P	cooling	2026-10-09	2026-10-15	google-trends
+臺企銀	CEB_1K	decay	2026-09-01	2026-11-11	google-trends
+臺光電	CEy<<i	decay	2026-08-16	2026-11-13	google-trends
+臺勝科	CEMlU3	cooling	2026-08-11	2026-10-14	google-trends
+臺化	CE_`	cooling	2026-06-26	2026-10-16	google-trends
+臺所	CECR	cooling	2026-10-13	2026-10-19	google-trends
+臺指	CENO	cooling	2026-07-22	2026-11-05	google-trends+google-trends-trending
+臺指夜盤	CENOYccI	strong30	2026-07-18	2026-12-07	google-trends+google-trends-trending
+臺指期	CENO3@	strong30	2026-08-01	2026-11-30	google-trends
+臺指期貨	CENO3@ha	strong30	2026-11-25	2026-11-30	google-trends
+臺揚	CE:L	decay	2026-11-11	2026-11-17	google-trends
+臺新	CE_;	strong30	2026-07-27	2026-12-07	google-trends
+臺新銀行	CE_;1KQM	decay	2026-10-11	2026-11-13	google-trends
+臺星科	CEq=U3	cooling	2026-10-08	2026-10-19	google-trends
+臺期指	CE3@NO	decay	2026-11-20	2026-11-20	google-trends
+臺泥	CE|?	decay	2026-07-02	2026-11-13	google-trends+google-trends-trending
+臺燿	CEtf	strong30	2026-07-17	2026-11-30	google-trends+google-trends-trending
+臺玻	CEC2	strong30	2026-08-05	2026-12-07	google-trends
+臺積	CER0	decay	2026-10-21	2026-11-21	google-trends
+臺積法說	CER0LP03	cooling	2026-10-17	2026-10-21	google-trends
+臺積電	CER0<i	strong14	2026-08-13	2026-12-04	google-trends
+臺股	CEtO	strong14	2026-08-06	2026-12-01	google-trends
+臺股夜盤	CEtOYccI	strong30	2026-08-02	2026-12-07	google-trends
+臺股大盤	CEtO|_cI	strong14	2026-09-15	2026-11-25	google-trends
+臺股大跌	CEtO|_OD	strong30	2026-07-30	2026-12-07	google-trends
+臺股斷頭	CEtORi^H	decay	2026-11-22	2026-11-22	google-trends
+臺股走勢	CEtOKX0_	strong30	2026-11-10	2026-11-30	google-trends
+臺胞證	CEp7Kl	dormant	2026-09-15	2026-09-15	google-trends
+臺茂	CEaf	cooling	2026-10-24	2026-10-28	google-trends
+臺茂煙火	CEafH:9R	cooling	2026-10-10	2026-10-16	google-trends
+臺虹	CEdM	cooling	2026-07-14	2026-10-28	google-trends+google-trends-trending
+臺表科	CEFWU3	cooling	2026-10-15	2026-10-23	google-trends
+臺達電	CEm@<i	strong30	2026-07-29	2026-12-07	google-trends
+臺達電子	CEm@<iRO	strong30	2026-10-14	2026-12-01	google-trends
+臺達電法	CEm@<iLP	cooling	2026-07-31	2026-10-30	google-trends
+臺郡	CExj	cooling	2026-08-28	2026-10-27	google-trends
+臺鋼雄鷹	CEM<}Mc=	dormant	2026-08-16	2026-09-17	google-trends
+臺鐵停駛	CE0TIMPO	strong14	2026-11-10	2026-12-07	google-trends
+臺電停電	CE<iIM<i	cooling	2026-10-25	2026-10-30	google-trends
+臻鼎	J;w\	cooling	2026-07-21	2026-10-20	google-trends+google-trends-trending
+興南夜市	`lhIYc0_	cooling	2026-10-29	2026-11-04	google-trends
+興記	`lA_	cooling	2026-10-09	2026-10-15	google-trends
+興達電廠	`lm@<ic[	cooling	2026-11-01	2026-11-05	google-trends
+舒力基	m0=_R0	dormant	2026-09-23	2026-09-23	google-trends
+舒華	m0PA	strong30	2026-10-23	2026-11-29	google-trends
+舒跑杯	m01Wg6	decay	2026-11-10	2026-11-14	google-trends
+艾傑旭	LdVDo_	cooling	2026-10-06	2026-10-14	google-trends
+艾司摩爾	LdE0tAe]	strong30	2026-07-17	2026-12-04	google-trends+google-trends-trending
+艾敬	Ld^l	cooling	2026-10-23	2026-10-29	google-trends
+艾琳達	Ld9Km@	cooling	2026-10-19	2026-10-25	google-trends
+艾融	LdkM	dormant	2026-09-24	2026-09-29	google-trends
+芝芝	?0?0	dormant	2026-09-20	2026-09-26	google-trends
+英冠	c=Vi	dormant	2026-08-16	2026-09-08	google-trends
+英聯盃	c=0Jg6	cooling	2026-08-27	2026-11-04	google-trends
+茄子蛋	WDROuh	cooling	2026-10-14	2026-10-20	google-trends
+茲維	C0rF	decay	2026-11-20	2026-11-20	google-trends
+荒木茜羽	{<N_Di2P	dormant	2026-09-13	2026-09-19	google-trends
+莊人祥	0=|JHL	dormant	2026-09-14	2026-09-20	google-trends
+莊凱勛	0=vT<<	strong30	2026-11-28	2026-12-04	google-trends
+莊昕諺	0=_;7i	decay	2026-09-15	2026-11-14	google-trends
+莊涵雲	0=lI]K	dormant	2026-09-12	2026-09-18	google-trends
+莊淑芬	0=M@?;	cooling	2026-10-30	2026-11-04	google-trends
+莊瑞雄	0=Df}M	decay	2026-08-01	2026-11-19	google-trends
+莊競程	0=^l=M	strong30	2026-10-25	2026-11-29	google-trends
+莊維元	0=rFTJ	decay	2026-11-12	2026-11-18	google-trends
+莊翠雲	0=Ff]K	cooling	2026-10-15	2026-10-15	google-trends
+莓好	IF:W	cooling	2026-10-09	2026-10-15	google-trends
+莫彩曦	4a1UT0	cooling	2026-10-18	2026-10-24	google-trends
+莫德納	4a0C~_	cooling	2026-08-20	2026-10-27	google-trends
+菅野智之	T:yS}^?0	strong30	2026-08-19	2026-12-02	google-trends
+菊展	^@PY	strong30	2026-11-27	2026-12-04	google-trends
+華城	PA=M	decay	2026-08-07	2026-11-12	google-trends
+華妃	PAj6	strong30	2026-11-26	2026-12-01	google-trends
+華莎	PAJ1	strong30	2026-07-20	2026-12-07	google-trends+google-trends-trending
+華錄	PAS_	strong30	2026-11-30	2026-12-06	google-trends
+萌智子	0M}^RO	active	2026-11-21	2026-12-05	ptt-cchat
+落軌	ea[V	strong14	2026-12-02	2026-12-04	google-trends+ptt-gossiping
+葉人文	Yc|JGK	decay	2026-11-18	2026-11-19	google-trends
+葉元之	YcTJ?0	cooling	2026-08-10	2026-11-05	google-trends
+葉建宏	YcCidM	dormant	2026-09-18	2026-09-25	google-trends
+葉林傳	Yc9KNJ	strong30	2026-11-25	2026-11-30	google-trends
+葉芷妤	YcNOR@	active	2026-11-23	2026-11-23	google-trends
+葛來儀	cREEu?	strong30	2026-11-25	2026-12-01	google-trends+ptt-gossiping
+葛萊美	cREExU	active	2026-07-30	2026-11-23	google-trends
+董培倫	>]HFOK	cooling	2026-10-30	2026-11-05	google-trends
+董念臺	>]>iCE	cooling	2026-10-11	2026-10-17	google-trends
+董璇	>]bJ	dormant	2026-09-07	2026-09-13	google-trends
+蒂蒂	:_:_	cooling	2026-10-16	2026-10-21	google-trends
+蓋樂世	UdBb0_	cooling	2026-09-17	2026-10-18	google-trends
+蔚華科	2fPAU3	cooling	2026-09-09	2026-10-22	google-trends
+蔡亦竹	`d5_K@	cooling	2026-10-03	2026-10-09	google-trends
+蔡依珊	`dF0C:	cooling	2026-08-06	2026-10-31	google-trends
+蔡其昌	`d3@T<	strong30	2026-11-02	2026-12-04	google-trends
+蔡凡熙	`deIT0	decay	2026-11-14	2026-11-21	google-trends
+蔡喬菲	`drGj6	cooling	2026-10-27	2026-11-02	google-trends
+蔡坤奇	`dq;3@	dormant	2026-09-02	2026-09-08	google-trends
+蔡天鳳	`dN:@l	strong30	2026-10-04	2026-12-07	google-trends
+蔡家蓁	`d[1J;	decay	2026-10-21	2026-11-14	google-trends
+蔡尚樺	`dDk_`	cooling	2026-08-05	2026-11-01	google-trends
+蔡承融	`d=MkM	decay	2026-11-10	2026-11-16	google-trends
+蔡政呈	`dKl=M	strong30	2026-11-29	2026-12-05	google-trends
+蔡政宜	`dKlu?	active	2026-11-30	2026-11-30	google-trends
+蔡文誠	`dGK=M	decay	2026-11-16	2026-11-22	google-trends
+蔡文靜	`dGK^l	cooling	2026-10-18	2026-10-23	google-trends
+蔡易餘	`d5_R@	active	2026-11-18	2026-11-24	google-trends
+蔡正元	`dKlTJ	dormant	2026-09-08	2026-09-14	google-trends
+蔡沁瑜	`dMjR@	active	2026-11-18	2026-11-24	google-trends
+蔡澤俊	`d>Cxj	cooling	2026-11-01	2026-11-05	google-trends
+蔡玉真	`da_J;	dormant	2026-08-06	2026-09-30	google-trends
+蔡瑞雪	`dDfdT	strong30	2026-10-24	2026-11-30	google-trends
+蔡祥	`dHL	dormant	2026-09-03	2026-09-23	google-trends
+蔡秀彬	`d<hR;	cooling	2026-10-11	2026-10-25	google-trends
+蔡詩萍	`dA0EM	strong14	2026-10-23	2026-11-26	google-trends+ptt-gossiping
+蔡述彬	`d\_R;	dormant	2026-09-03	2026-09-09	google-trends
+蔡黃汝	`d[L}O	active	2026-11-01	2026-12-02	google-trends
+蔣孝嚴	u[3gwI	strong30	2026-08-05	2026-12-04	google-trends
+蔣少宏	u[@WdM	strong30	2026-11-25	2026-12-01	google-trends
+蔣得曦	u[nqT0	cooling	2026-09-04	2026-10-22	google-trends
+蔣得聆	u[nqKM	dormant	2026-09-04	2026-09-09	google-trends
+蔣惠宇	u[=f2P	decay	2026-11-10	2026-11-15	google-trends
+蔣方智怡	u[H<}^u?	cooling	2026-09-14	2026-10-17	google-trends
+蔣智賢	u[}^6J	cooling	2026-10-09	2026-10-15	google-trends
+蔣銲	u[{h	cooling	2026-10-18	2026-11-03	google-trends
+蕭伊	D8F0	dormant	2026-07-28	2026-09-10	google-trends+ptt-gossiping
+蕭宗煌	D8=>[L	active	2026-11-21	2026-11-27	google-trends
+蕭家	D8[1	strong30	2026-11-24	2026-11-30	google-trends
+蕭敬嚴	D8^lwI	cooling	2026-08-17	2026-10-08	google-trends
+蕭文乾	D8GK;:	decay	2026-11-18	2026-11-20	google-trends
+蕭燐洪	D89KdM	active	2026-09-03	2026-11-24	google-trends
+蕭玉芬	D8a_?;	cooling	2026-10-15	2026-10-21	google-trends
+薑罰新聞	f<l@_;GK	decay	2026-11-10	2026-11-12	google-trends
+薔琵	GLw?	cooling	2026-10-15	2026-11-01	google-trends
+薔薔	GLGL	dormant	2026-09-12	2026-09-18	google-trends
+薛仕凌	U50_KM	strong30	2026-11-26	2026-12-01	google-trends
+薛雅俶	U5^P;_	cooling	2026-10-26	2026-11-01	google-trends
+藍妮妮	iI|?|?	strong30	2026-12-04	2026-12-07	google-trends
+藍心湄	iI_;IF	decay	2026-09-20	2026-11-11	google-trends
+藍愷青	iIvTp=	strong30	2026-12-02	2026-12-07	google-trends
+藍琪	iI3@	dormant	2026-10-01	2026-10-02	google-trends
+藝聲	5_^=	strong30	2026-11-30	2026-12-06	google-trends
+藤浪晉	3M;kLj	strong30	2026-11-24	2026-11-30	google-trends
+藥華藥	tfPAtf	decay	2026-06-29	2026-11-13	google-trends
+蘇一峰	q0F0Q=	strong14	2026-07-28	2026-12-07	google-trends
+蘇傳臣	q0NJzJ	cooling	2026-10-19	2026-10-24	google-trends
+蘇姿豐	q0C0Q=	strong30	2026-07-20	2026-12-07	google-trends+google-trends-trending
+蘇春槐	q0w;tE	cooling	2026-07-20	2026-10-25	google-trends+google-trends-trending
+蘇晏霈	q07iWe	strong30	2026-07-30	2026-12-07	google-trends
+蘇輝湟	q0N7[L	decay	2026-10-30	2026-11-20	google-trends
+蘇震清	q09jp=	decay	2026-08-22	2026-11-18	google-trends
+蘭萱	iI3;	cooling	2026-11-03	2026-11-05	google-trends
+虎行	vOQM	dormant	2026-09-19	2026-09-22	google-trends
+虞戡平	R@<:EM	strong30	2026-11-24	2026-11-29	google-trends
+虞書欣	R@m0_;	active	2026-07-12	2026-11-23	google-trends
+蚵仔寮	U30UmG	cooling	2026-10-26	2026-11-01	google-trends
+螺絲粉	VBE0NZ	active	2026-11-26	2026-11-27	ptt-gossiping
+袁昶平	TJc[EM	cooling	2026-09-19	2026-11-03	google-trends
+袁澧林	TJ]O9K	active	2026-10-14	2026-11-23	google-trends
+袁秀慧	TJ<h=f	cooling	2026-10-21	2026-10-26	google-trends
+袁騰飛	TJ3Mj6	dormant	2026-09-04	2026-09-09	google-trends
+袒裎相見	GY=Mh<Ci	strong30	2026-11-27	2026-12-06	google-trends
+被盜轉	Vecf|Y	strong14	2026-11-21	2026-11-26	google-trends
+裝光電板	0=y<<iBY	decay	2026-11-17	2026-11-20	ptt-gossiping
+裡長	]O4L	strong30	2026-11-29	2026-12-05	google-trends
+裡長薪水	]O4L_;cV	strong30	2026-12-01	2026-12-07	google-trends
+裡長開票	]O4Lg5vf	strong30	2026-11-29	2026-12-05	google-trends
+裴勇浚	HFO]xj	strong30	2026-09-13	2026-12-01	google-trends
+裴宗玉	HF=>a_	strong14	2026-12-06	2026-12-07	google-trends
+裴洛西	HFeaT0	cooling	2026-10-08	2026-10-08	google-trends
+裴琳	HF9K	dormant	2026-09-16	2026-09-22	google-trends
+西乙	T0UO	cooling	2026-11-04	2026-11-05	google-trends
+西濱	T0R;	dormant	2026-09-05	2026-09-11	google-trends
+西田陸浮	T0}I6h@@	strong30	2026-12-02	2026-12-07	google-trends
+見臻科技	CiJ;U3A_	strong14	2026-12-06	2026-12-07	google-trends
+許傑程	@PVD=M	cooling	2026-10-27	2026-11-02	google-trends
+許光漢	@Py<{h	cooling	2026-07-20	2026-11-01	google-trends+google-trends-trending
+許南俊	@PhIxj	strong14	2026-12-06	2026-12-07	google-trends
+許原榮	@PTJkM	decay	2026-11-21	2026-11-21	google-trends
+許家印	@P[1@j	dormant	2026-08-21	2026-09-13	google-trends+ptt-gossiping
+許庭綸	@PIMOK	dormant	2026-09-18	2026-09-23	google-trends
+許志豪	@P}^ZG	strong30	2026-07-19	2026-12-01	google-trends+google-trends-trending
+許採蓁	@P1UJ;	cooling	2026-11-02	2026-11-03	google-trends
+許智超	@P}^08	cooling	2026-10-29	2026-11-04	google-trends
+許榮哲	@PkM:C	cooling	2026-10-22	2026-10-28	google-trends
+許淑華	@PM@PA	strong30	2026-10-19	2026-11-27	google-trends+ptt-gossiping
+許琡婷	@P[_IM	cooling	2026-10-26	2026-11-01	google-trends
+許美華	@PxUPA	cooling	2026-10-31	2026-11-05	google-trends
+許聖梅	@PMlIF	cooling	2026-10-08	2026-10-14	google-trends
+許芊芊	@PU:U:	dormant	2026-08-15	2026-09-19	google-trends+ptt-gossiping
+許藍方	@PiIH<	dormant	2026-09-19	2026-09-25	google-trends
+許雅鈞	@P^P:<	cooling	2026-10-09	2026-10-15	google-trends
+許韶恩	@P`G;;	strong30	2026-09-12	2026-11-27	google-trends
+詹子萱	A:RO3;	decay	2026-09-10	2026-11-14	google-trends
+詹惟中	A:rF9>	active	2026-11-22	2026-11-24	google-trends
+詹江村	A:f<{;	cooling	2026-07-24	2026-10-26	google-trends+google-trends-trending
+詹為元	A:2fTJ	cooling	2026-10-24	2026-10-30	google-trends
+誠美材	=MxUQE	cooling	2026-10-21	2026-10-30	google-trends
+諸羅搖滾	k0VBeG0[	cooling	2026-10-11	2026-10-17	google-trends
+謝京穎	gco=r\	strong30	2026-08-16	2026-12-07	google-trends
+謝典林	gc\Y9K	dormant	2026-09-18	2026-09-24	google-trends
+謝典霖	gc\Y9K	strong30	2026-07-31	2026-12-05	google-trends
+謝和絃	gc{h6J	cooling	2026-10-21	2026-10-27	google-trends
+謝啟大	gcbO|_	decay	2026-11-10	2026-11-12	google-trends
+謝宜容	gcu?kM	strong30	2026-11-26	2026-12-01	google-trends
+謝沛恩	gcWe;;	cooling	2026-10-02	2026-10-08	google-trends
+謝淑薇	gcM@rF	decay	2026-08-03	2026-11-20	google-trends
+謝玲玲	gcKMKM	active	2026-07-21	2026-12-06	google-trends+google-trends-trending
+謝瓊煖	gc|M3;	cooling	2026-10-27	2026-11-02	google-trends
+謝盈萱	gcCM3;	strong30	2026-10-28	2026-11-29	google-trends
+謝祖武	gc~OkO	decay	2026-10-09	2026-11-15	google-trends
+謝章穎	gcS<r\	cooling	2026-10-27	2026-11-02	google-trends
+謝衣鳯	gcF0@l	dormant	2026-09-08	2026-09-14	google-trends
+謝金晶	gc];o=	dormant	2026-09-07	2026-09-13	google-trends
+謝金河	gc];6C	strong30	2026-06-28	2026-12-07	google-trends
+謝震武	gc9jkO	cooling	2026-09-04	2026-10-27	google-trends
+譚伊倫	gIF0OK	strong30	2026-11-27	2026-12-04	google-trends
+譚松韻	gI?>lj	cooling	2026-09-09	2026-10-27	google-trends
+豬俁周杜	k02P89P_	dormant	2026-09-20	2026-09-26	google-trends
+貳路	EmS_	decay	2026-11-10	2026-11-14	google-trends
+費仔	Ye0U	decay	2026-11-10	2026-11-12	google-trends
+費半	Yeqh	cooling	2026-07-28	2026-11-05	google-trends
+費半大跌	Yeqh|_OD	active	2026-10-24	2026-11-23	google-trends
+賀營	EbCM	dormant	2026-08-12	2026-09-08	google-trends
+資本利得	C0KZ=_nq	dormant	2026-09-17	2026-09-17	google-trends
+賈曉晨	jPSWzJ	strong30	2026-11-21	2026-11-28	google-trends
+賈永婕	jPO]VD	strong30	2026-08-05	2026-12-01	google-trends+ptt-gossiping
+賓士男	R;0_hI	dormant	2026-09-18	2026-09-24	google-trends
+賓賓哥	R;R;T3	dormant	2026-09-08	2026-09-14	google-trends
+賴下沈上	TdL`zJDk	active	2026-11-28	2026-11-30	ptt-gossiping
+賴佩霞	TdWe=A	cooling	2026-10-18	2026-10-24	google-trends
+賴冠翟	TdViz?	dormant	2026-09-08	2026-09-14	google-trends
+賴冠霖	TdVi9K	dormant	2026-09-10	2026-09-22	google-trends
+賴品妤	TdbZR@	strong30	2026-08-01	2026-12-04	google-trends
+賴嶽謙	Td6dU:	dormant	2026-09-11	2026-09-11	google-trends
+賴廷與	TdIM2P	dormant	2026-10-06	2026-10-06	google-trends
+賴惠員	Td=fTJ	cooling	2026-10-15	2026-10-21	google-trends
+賴瑞隆	TdDfaM	strong30	2026-07-15	2026-12-07	google-trends+google-trends-trending+ptt-gossiping
+賴祥德	TdHL0C	strong30	2026-11-23	2026-11-27	google-trends
+賴苡任	TdUO<j	strong30	2026-07-30	2026-12-05	google-trends
+賴虹	TddM	dormant	2026-09-30	2026-10-06	google-trends
+賴鴻誠	TddM=M	dormant	2026-09-12	2026-09-18	google-trends
+賽揚獎	ad:Lu[	decay	2026-08-07	2026-11-19	google-trends
+赤峰街	~^Q=v4	dormant	2026-09-16	2026-09-22	google-trends
+越捷航空	6dVD~K4>	cooling	2026-09-08	2026-10-29	google-trends
+趙今麥	mf];Od	cooling	2026-10-11	2026-10-17	google-trends
+趙寅成	mf1K=M	decay	2026-11-10	2026-11-13	google-trends
+趙正平	mfKlEM	decay	2026-08-28	2026-11-11	google-trends
+趙震雄	mf9j}M	decay	2026-11-10	2026-11-13	google-trends
+趙露思	mfS_E0	strong30	2026-08-13	2026-12-02	google-trends
+趙麗穎	mf=_r\	cooling	2026-08-26	2026-10-31	google-trends
+路永佳	S_O][1	dormant	2026-09-05	2026-09-11	google-trends
+蹦闆	=lBY	strong30	2026-07-10	2026-12-07	google-trends+ptt-gossiping
+車侑城	[3}g=M	decay	2026-08-23	2026-11-21	google-trends
+車藝蓮	[35_0J	cooling	2026-11-01	2026-11-05	google-trends
+辜仲諒	e0wlQk	strong30	2026-08-12	2026-12-01	google-trends
+辜保源	e00WTJ	strong30	2026-11-29	2026-12-05	google-trends
+返稅	EYCf	active	2026-07-29	2026-12-07	google-trends
+迪麗熱巴	z?=_Lb:1	decay	2026-07-14	2026-11-16	google-trends+ptt-gossiping
+迷客	x?Db	cooling	2026-10-29	2026-11-04	google-trends
+迷客夏	x?DbL`	decay	2026-10-31	2026-11-18	google-trends
+連定捷	0JWlVD	cooling	2026-10-26	2026-11-01	google-trends
+連斐璠	0JyUeI	cooling	2026-10-15	2026-10-21	google-trends
+連炳發	0Js\=1	cooling	2026-10-28	2026-10-28	google-trends
+逸匯	5_=f	cooling	2026-10-16	2026-10-22	google-trends
+遇棠	a_yK	cooling	2026-11-01	2026-11-05	google-trends
+遊佐浩二	nHARifEm	cooling	2026-10-16	2026-10-22	google-trends
+遊寶琴	nH0W>K	strong30	2026-11-23	2026-11-29	google-trends
+遊庭皓	nHIMif	cooling	2026-10-17	2026-10-23	google-trends
+遊智彬	nH}^R;	strong30	2026-09-20	2026-12-04	google-trends
+遊本昌	nHKZT<	dormant	2026-09-25	2026-10-01	google-trends
+遊柏芬	nHrA?;	active	2026-11-18	2026-11-23	google-trends
+遊淑慧	nHM@=f	strong30	2026-09-11	2026-12-07	google-trends
+遊淑貞	nHM@J;	cooling	2026-10-28	2026-11-05	google-trends
+遊詩璟	nHA0~\	cooling	2026-11-01	2026-11-04	google-trends
+遊錫堃	nH4@q;	cooling	2026-10-12	2026-10-25	google-trends
+運動幣	ljml6_	strong14	2026-11-20	2026-11-25	google-trends
+達科塔	m@U3NP	cooling	2026-10-20	2026-10-26	google-trends
+邊佑錫	I:}g4@	dormant	2026-08-03	2026-10-01	google-trends
+邊荷律	I:6Ci_	decay	2026-11-10	2026-11-14	google-trends
+邰智源	CE}^TJ	cooling	2026-10-26	2026-11-01	google-trends
+邱垂正	L93GKl	active	2026-07-30	2026-12-07	google-trends
+邱太三	L9RdG:	strong14	2026-12-04	2026-12-07	google-trends
+邱建富	L9CiO_	strong30	2026-08-18	2026-12-05	google-trends
+邱慧洳	L9=f]_	cooling	2026-10-13	2026-10-16	google-trends
+邱文祥	L9GKHL	strong14	2026-11-26	2026-11-27	google-trends
+邱梓銓	L9ROaJ	active	2026-11-17	2026-11-23	google-trends
+邱毅	L95_	strong30	2026-11-30	2026-12-05	google-trends
+邱沁宜	L9Mju?	dormant	2026-07-07	2026-10-06	google-trends
+邱澤	L9>C	decay	2026-11-05	2026-11-19	google-trends
+邱相榤	L9h<VD	strong14	2026-11-20	2026-11-26	google-trends
+邱臣遠	L9zJ4Z	strong30	2026-10-14	2026-12-04	google-trends
+邱議瑩	L95_CM	cooling	2026-10-31	2026-11-05	google-trends
+邱軍	L9:<	strong30	2026-07-09	2026-12-01	google-trends
+邱進益	L9Lj5_	decay	2026-11-15	2026-11-16	google-trends
+郭世倫	w20_OK	cooling	2026-10-09	2026-11-05	google-trends
+郭信良	w2NjBL	strong30	2026-08-06	2026-12-05	google-trends
+郭哲榮	w2:CkM	strong30	2026-07-30	2026-11-27	google-trends
+郭婞淳	w2`lWK	dormant	2026-09-26	2026-10-02	google-trends
+郭婷筠	w2IM]K	cooling	2026-08-22	2026-10-24	google-trends
+郭彬	w2R;	dormant	2026-09-28	2026-10-04	google-trends
+郭忠祐	w29>}g	strong30	2026-08-09	2026-12-07	google-trends
+郭昭巖	w2~7wI	strong30	2026-11-27	2026-12-02	google-trends
+郭昱晴	w2a_PM	decay	2026-11-10	2026-11-14	google-trends
+郭時暘	w2p?:L	dormant	2026-09-04	2026-09-10	google-trends
+郭晏青	w27ip=	strong30	2026-12-02	2026-12-07	google-trends
+郭永鴻	w2O]dM	dormant	2026-09-05	2026-09-10	google-trends
+郭涵煜	w2lIa_	cooling	2026-07-13	2026-10-21	google-trends
+郭璽	w2cO	cooling	2026-10-31	2026-11-03	google-trends
+郭禮伯	w2]OrA	dormant	2026-09-09	2026-09-10	google-trends+ptt-gossiping
+郭臺銘	w2CEFM	cooling	2026-07-29	2026-11-05	google-trends
+郭貽熹	w2u?T0	dormant	2026-09-08	2026-09-13	google-trends
+鄒錫凱	<94@vT	strong30	2026-11-22	2026-11-28	google-trends
+鄧巧佩	AlRWWe	strong30	2026-11-29	2026-12-05	google-trends
+鄧愷威	AlvTC7	strong30	2026-07-16	2026-11-30	google-trends+google-trends-trending
+鄭人碩	Kl|Jna	active	2026-11-23	2026-11-23	google-trends
+鄭奇松	Kl3@?>	cooling	2026-10-09	2026-10-15	google-trends
+鄭宗哲	Kl=>:C	strong30	2026-06-28	2026-12-07	google-trends+google-trends-trending
+鄭家純	Kl[1WK	cooling	2026-08-01	2026-10-17	google-trends
+鄭平	KlEM	cooling	2026-10-16	2026-10-22	google-trends
+鄭平君	KlEM:<	cooling	2026-10-06	2026-10-12	google-trends
+鄭怡靜	Klu?^l	strong30	2026-08-03	2026-11-27	google-trends
+鄭恩地	Kl;;nq	dormant	2026-09-06	2026-09-12	google-trends
+鄭方形	KlH<QM	dormant	2026-09-12	2026-09-18	google-trends
+鄭明典	KlFM\Y	decay	2026-07-14	2026-11-12	google-trends+google-trends-trending
+鄭智善	Kl}^2i	decay	2026-11-10	2026-11-14	google-trends
+鄭朝方	Kl_GH<	strong30	2026-06-29	2026-12-02	google-trends
+鄭欽文	Kl^;GK	cooling	2026-09-06	2026-10-17	google-trends
+鄭浩均	Klif:<	cooling	2026-07-19	2026-10-28	google-trends+google-trends-trending
+鄭瑞	KlDf	dormant	2026-09-05	2026-09-13	google-trends
+鄭英耀	Klc=tf	decay	2026-07-14	2026-11-16	google-trends
+鄭進一	KlLjF0	cooling	2026-08-28	2026-11-03	google-trends
+鄭運鵬	Kllj~L	decay	2026-11-13	2026-11-20	google-trends
+鄭銘謙	KlFMU:	cooling	2026-07-22	2026-10-21	google-trends+google-trends-trending
+鄭麗君	Kl=_:<	cooling	2026-11-01	2026-11-01	google-trends
+重訊	wlzj	dormant	2026-09-13	2026-09-18	google-trends
+野獸之心	ySxg?0_;	dormant	2026-09-20	2026-09-25	google-trends
+野趣森林	ySn_P;9K	dormant	2026-08-11	2026-09-27	google-trends
+金丸夢鬥	];>J?llg	decay	2026-11-13	2026-11-19	google-trends
+金倒永	];cfO]	decay	2026-11-15	2026-11-21	google-trends
+金像電	];Wk<i	strong30	2026-10-22	2026-12-04	google-trends
+金劫任務	];VD<jK_	cooling	2026-10-10	2026-10-15	google-trends
+金十	];p?	strong30	2026-11-24	2026-11-30	google-trends
+金娜妍	];~_wI	cooling	2026-08-10	2026-11-05	google-trends
+金子涵	];ROlI	decay	2026-11-10	2026-11-16	google-trends
+金宇彬	];2PR;	cooling	2026-10-09	2026-10-15	google-trends
+金容智	];kM}^	cooling	2026-10-13	2026-10-20	google-trends
+金山電	];C:<i	decay	2026-11-05	2026-11-13	google-trends
+金得春捲	];nqw;@Z	strong30	2026-10-27	2026-12-07	google-trends
+金慧成	];=f=M	cooling	2026-08-31	2026-10-24	google-trends
+金智媛	];}^TJ	strong14	2026-09-28	2026-12-04	google-trends
+金武烈	];kOac	cooling	2026-09-07	2026-10-12	google-trends
+金河成	];6C=M	strong30	2026-08-28	2026-11-27	google-trends
+金泰希	];RdT0	dormant	2026-09-17	2026-09-23	google-trends
+金素梅	];`_IF	cooling	2026-08-21	2026-11-05	google-trends
+金裕貞	];a_J;	decay	2026-10-14	2026-11-10	google-trends
+金賢伊	];6JF0	strong30	2026-10-14	2026-12-07	google-trends
+金賽綸	];adOK	cooling	2026-07-30	2026-11-02	google-trends
+金鋼狼	];M<{K	dormant	2026-09-11	2026-09-16	ptt-cchat
+針線緣	J;EiTJ	strong30	2026-07-16	2026-11-28	google-trends+google-trends-trending
+鈴鹿央士	KMS_Z<0_	cooling	2026-10-11	2026-10-17	google-trends
+銀赫	1KEb	dormant	2026-09-12	2026-09-18	google-trends
+鋒燦傳媒	Q=5iNJIF	decay	2026-11-14	2026-11-14	google-trends
+錢奕璋	5J5_S<	active	2026-11-19	2026-11-24	google-trends
+錢怡君	5Ju?:<	strong14	2026-10-09	2026-12-07	google-trends
+錢騾	5JVB	cooling	2026-10-25	2026-10-31	google-trends
+錦明	lZFM	cooling	2026-10-10	2026-10-19	google-trends
+錦榮	lZkM	dormant	2026-09-11	2026-09-17	google-trends
+錦雯	lZGK	cooling	2026-10-20	2026-10-26	google-trends
+鍾佳濱	9>[1R;	dormant	2026-09-10	2026-09-16	google-trends+ptt-gossiping
+鍾允華	9>=[PA	cooling	2026-11-03	2026-11-05	google-trends
+鍾小平	9>SWEM	strong30	2026-09-15	2026-12-05	google-trends+ptt-gossiping
+鍾明軒	9>FM3;	strong30	2026-09-04	2026-12-05	google-trends+ptt-gossiping
+鍾東錦	9>~=lZ	strong30	2026-10-16	2026-12-05	google-trends
+鍾欣凌	9>_;KM	strong14	2026-10-27	2026-12-06	google-trends
+鍾沛君	9>We:<	cooling	2026-10-25	2026-10-29	google-trends
+鍾陽	9>:L	dormant	2026-09-10	2026-09-16	google-trends
+鍾麗淇	9>=_3@	dormant	2026-09-12	2026-09-18	google-trends
+鎖螺絲	CRVBE0	active	2026-11-25	2026-11-30	ptt-gossiping
+鎧俠	vT=A	strong30	2026-08-01	2026-12-02	google-trends
+鎬山	8WC:	decay	2026-11-10	2026-11-15	google-trends
+鏡電視	^l<i0_	strong30	2026-12-04	2026-12-07	google-trends
+鑫創	_;ok	dormant	2026-09-25	2026-10-01	google-trends
+鑫創科技	_;okU3A_	dormant	2026-09-24	2026-09-30	google-trends
+長科	4LU3	cooling	2026-10-13	2026-10-19	google-trends
+長鑫	4L_;	cooling	2026-07-28	2026-10-22	google-trends
+長鑫儲存	4L_;{O[K	cooling	2026-10-19	2026-11-05	google-trends
+長鑫存儲	4L_;[K{O	decay	2026-07-20	2026-11-21	google-trends+google-trends-trending
+閃電狼	RY<i{K	dormant	2026-09-01	2026-09-08	google-trends
+開基祖	g5R0~O	cooling	2026-10-29	2026-11-02	google-trends
+開市客	g50_Db	decay	2026-11-10	2026-11-13	google-trends
+開幕戦	g5N_0i	decay	2026-11-10	2026-11-14	google-trends
+開火開夥	g59Rg59R	cooling	2026-08-30	2026-10-17	google-trends
+關淑怡	g:M@u?	cooling	2026-10-10	2026-10-16	google-trends
+阮慕驊	0ZN_PA	strong30	2026-06-29	2026-12-06	google-trends+google-trends-trending
+阮經天	0Zo=N:	dormant	2026-09-09	2026-09-16	google-trends
+阿吉仔	912@0U	dormant	2026-09-13	2026-09-18	google-trends
+阿圓	91TJ	cooling	2026-10-23	2026-10-31	google-trends
+阿宏師	91dMA0	dormant	2026-09-02	2026-09-19	google-trends
+阿格麗希	914C=_T0	decay	2026-07-25	2026-11-17	google-trends+google-trends-trending
+阿瓦族	91tPO@	strong14	2026-11-20	2026-11-25	google-trends
+阿翰	91{h	cooling	2026-08-11	2026-11-02	google-trends
+阿贊初	914il0	dormant	2026-09-13	2026-09-17	google-trends
+阿部翔太	91L_HLRd	strong30	2026-11-22	2026-11-28	google-trends
+限空令	Ei4>Zl	decay	2026-11-10	2026-11-20	google-trends
+陳世凱	zJ0_vT	strong14	2026-07-21	2026-11-24	google-trends+google-trends-trending
+陳世瑀	zJ0_2P	dormant	2026-09-10	2026-09-16	google-trends+ptt-gossiping
+陳世軒	zJ0_3;	strong30	2026-11-10	2026-12-04	google-trends+ptt-gossiping
+陳乃瑜	zJsTR@	strong30	2026-11-29	2026-12-05	google-trends
+陳之漢	zJ?0{h	strong30	2026-07-21	2026-12-02	google-trends+google-trends-trending
+陳亭妃	zJIMj6	strong30	2026-07-30	2026-12-07	google-trends+ptt-gossiping
+陳亮妤	zJQkR@	strong14	2026-11-19	2026-11-25	google-trends
+陳佩琪	zJWe3@	decay	2026-06-26	2026-11-15	google-trends+ptt-gossiping
+陳俞融	zJR@kM	strong30	2026-12-01	2026-12-07	google-trends
+陳傑憲	zJVDEi	cooling	2026-07-20	2026-10-20	google-trends+google-trends-trending
+陳其邁	zJ3@Od	strong14	2026-06-26	2026-11-29	google-trends+ptt-gossiping
+陳匡怡	zJz<u?	cooling	2026-07-15	2026-10-14	google-trends+google-trends-trending
+陳吉寧	zJ2@JM	strong30	2026-11-25	2026-12-01	google-trends
+陳善慧	zJ2i=f	cooling	2026-10-30	2026-11-05	google-trends
+陳嘉偉	zJ[1RV	dormant	2026-09-20	2026-09-24	google-trends
+陳國在	zJWB_d	strong30	2026-11-25	2026-11-30	google-trends
+陳培瑜	zJHFR@	cooling	2026-08-02	2026-10-15	google-trends
+陳天仁	zJN:|J	strong30	2026-07-12	2026-11-27	google-trends
+陳妍希	zJwIT0	cooling	2026-08-08	2026-11-05	google-trends
+陳威達	zJC7m@	dormant	2026-09-18	2026-09-24	google-trends
+陳子鴻	zJROdM	dormant	2026-07-11	2026-09-12	google-trends
+陳孝榕	zJ3gkM	strong30	2026-12-04	2026-12-07	google-trends
+陳孝萱	zJ3g3;	dormant	2026-07-23	2026-09-21	google-trends+google-trends-trending
+陳孟賢	zJ?l6J	strong14	2026-08-20	2026-11-26	google-trends
+陳學聖	zJ5EMl	active	2026-12-04	2026-12-05	google-trends
+陳宥丞	zJ}g=M	decay	2026-11-15	2026-11-21	google-trends
+陳小菁	zJSWo=	dormant	2026-09-04	2026-09-10	google-trends
+陳尚潔	zJDkVD	dormant	2026-09-17	2026-09-23	google-trends
+陳峙穎	zJ}^r\	cooling	2026-10-23	2026-10-29	google-trends
+陳希	zJT0	strong14	2026-11-25	2026-11-25	google-trends
+陳彥夆	zJ7i1M	dormant	2026-09-06	2026-09-12	google-trends
+陳彥廷	zJ7iIM	strong30	2026-11-21	2026-11-29	google-trends
+陳德修	zJ0CM9	dormant	2026-10-02	2026-10-07	google-trends
+陳忞昕	zJ4K_;	decay	2026-11-10	2026-11-12	google-trends
+陳念琴	zJ>i>K	cooling	2026-10-03	2026-10-09	google-trends
+陳思伃	zJE0R@	strong30	2026-12-04	2026-12-07	google-trends
+陳怡君	zJu?:<	strong30	2026-09-04	2026-12-05	google-trends
+陳怡潔	zJu?VD	cooling	2026-10-18	2026-10-24	google-trends
+陳惠珠	zJ=fk0	strong30	2026-11-29	2026-12-05	google-trends
+陳慕義	zJN_5_	cooling	2026-08-16	2026-10-16	google-trends
+陳敏賜	zJcZ3_	dormant	2026-09-11	2026-10-02	google-trends
+陳昭瑋	zJ~7RV	strong30	2026-07-30	2026-12-06	google-trends
+陳昭賢	zJ~76J	dormant	2026-09-26	2026-10-02	google-trends
+陳晉興	zJLj`l	cooling	2026-10-03	2026-10-09	google-trends
+陳晨威	zJzJC7	dormant	2026-09-08	2026-09-14	google-trends
+陳智菡	zJ}^{h	strong14	2026-10-12	2026-11-25	google-trends
+陳曼青	zJshp=	dormant	2026-07-29	2026-09-21	google-trends
+陳柏惟	zJrArF	strong30	2026-10-09	2026-12-07	google-trends
+陳柏渝	zJrAR@	dormant	2026-09-17	2026-09-23	google-trends
+陳柏豪	zJrAZG	strong30	2026-08-08	2026-12-07	google-trends
+陳沂	zJu?	strong14	2026-08-11	2026-12-07	google-trends
+陳泰銘	zJRdFM	cooling	2026-07-16	2026-10-08	google-trends
+陳淑芳	zJM@H<	cooling	2026-07-18	2026-10-19	google-trends+google-trends-trending
+陳澤耀	zJ>Ctf	strong30	2026-10-28	2026-11-29	google-trends
+陳為廷	zJ2fIM	dormant	2026-09-04	2026-09-10	google-trends+ptt-gossiping
+陳熠	zJ5_	dormant	2026-09-15	2026-09-20	google-trends
+陳玉珍	zJa_J;	strong30	2026-10-17	2026-12-05	google-trends+ptt-gossiping
+陳玟卉	zJ4K=f	dormant	2026-09-28	2026-10-04	google-trends
+陳珮騏	zJWe3@	decay	2026-07-29	2026-11-14	google-trends
+陳瑩	zJCM	strong14	2026-08-02	2026-11-29	google-trends
+陳盈潔	zJCMVD	cooling	2026-08-13	2026-10-16	google-trends+ptt-gossiping
+陳盈連	zJCM0J	cooling	2026-10-10	2026-10-16	google-trends
+陳盈駿	zJCMxj	dormant	2026-07-26	2026-09-17	google-trends+google-trends-trending
+陳睦衡	zJN_8M	dormant	2026-08-10	2026-10-02	google-trends
+陳福陽	zJ@@:L	active	2026-12-06	2026-12-07	google-trends
+陳立武	zJ=_kO	decay	2026-11-10	2026-11-22	google-trends
+陳竹音	zJK@Q;	strong14	2026-09-07	2026-11-25	google-trends
+陳紫渝	zJROR@	active	2026-09-09	2026-11-23	google-trends
+陳縕儂	zJlj`M	decay	2026-11-11	2026-11-15	google-trends
+陳翠蓮	zJFf0J	dormant	2026-08-11	2026-09-21	google-trends
+陳耀訓	zJtfzj	dormant	2026-07-29	2026-09-12	google-trends
+陳聖文	zJMlGK	strong30	2026-12-01	2026-12-07	google-trends
+陳見賢	zJCi6J	dormant	2026-08-01	2026-09-10	google-trends
+陳觀泰	zJg:Rd	dormant	2026-09-03	2026-09-09	google-trends
+陳語謙	zJ2PU:	cooling	2026-09-04	2026-10-14	google-trends
+陳謙文	zJU:GK	dormant	2026-08-18	2026-09-19	google-trends
+陳超明	zJ08FM	active	2026-10-19	2026-11-24	google-trends
+陳重羽	zJwl2P	cooling	2026-10-31	2026-11-01	google-trends
+陳重銘	zJwlFM	dormant	2026-07-24	2026-09-14	google-trends+google-trends-trending
+陳銳	zJDf	dormant	2026-09-02	2026-09-08	google-trends
+陳錦錠	zJlZWl	strong14	2026-11-29	2026-11-29	google-trends
+陳雅琳	zJ^P9K	dormant	2026-09-03	2026-09-30	google-trends
+陳雪甄	zJdTJ;	dormant	2026-07-13	2026-09-13	google-trends
+陳順勝	zJgjMl	strong30	2026-12-01	2026-12-07	google-trends
+陳飛宇	zJj62P	dormant	2026-09-11	2026-09-17	google-trends
+陳駿季	zJxjA_	cooling	2026-10-30	2026-11-05	google-trends
+陳鳳馨	zJ@l_;	dormant	2026-08-07	2026-09-23	google-trends
+陳鴻	zJdM	cooling	2026-07-08	2026-11-01	google-trends
+陸股	6htO	decay	2026-11-10	2026-11-13	google-trends
+陽岱鋼	:LQdM<	strong30	2026-07-27	2026-11-29	google-trends
+陽柏翔	:LrAHL	dormant	2026-09-03	2026-09-09	google-trends
+陽靚	:L^l	cooling	2026-10-07	2026-10-13	google-trends
+隆豪營造	aMZGCMqf	active	2026-12-02	2026-12-04	google-trends
+集邦科技	2@E<U3A_	active	2026-11-23	2026-11-29	google-trends
+雙帝	2=:_	strong30	2026-11-24	2026-11-29	google-trends
+雙鴻	2=dM	decay	2026-07-25	2026-11-18	google-trends+google-trends-trending
+雷嘉汭	NF[1Df	dormant	2026-09-19	2026-09-25	google-trends
+雷宇揚	NF2P:L	dormant	2026-09-12	2026-09-18	google-trends
+雷皓博	NFifrA	decay	2026-11-15	2026-11-21	google-trends
+電法說	<iLP03	decay	2026-11-04	2026-11-10	google-trends
+電馭叛客	<ia_rhDb	cooling	2026-10-23	2026-10-26	google-trends
+霍啟山	habOC:	decay	2026-11-13	2026-11-19	google-trends
+霍華	haPA	dormant	2026-09-14	2026-09-19	google-trends
+霧鎖王國	K_CRPLWB	cooling	2026-10-18	2026-10-22	google-trends
+霸牛堡	x_uH0W	strong30	2026-11-25	2026-12-01	google-trends
+靈糧堂	KMBLyK	strong30	2026-11-23	2026-11-29	google-trends
+青山宮	p=C:3>	strong30	2026-11-19	2026-12-06	google-trends
+韓瑩	lICM	strong14	2026-11-29	2026-11-29	google-trends
+韓秀雅	lI<h^P	decay	2026-11-13	2026-11-17	google-trends
+韓華	lIPA	cooling	2026-11-02	2026-11-05	google-trends
+韓菲	lIj6	strong30	2026-11-30	2026-12-06	google-trends
+韭留美	ZXvHxU	decay	2026-11-10	2026-11-20	ptt-cchat
+音文碩	Q;GKna	strong14	2026-12-07	2026-12-07	google-trends
+頎邦	3@E<	cooling	2026-07-24	2026-11-05	google-trends+google-trends-trending
+頎邦科技	3@E<U3A_	dormant	2026-09-18	2026-09-24	google-trends
+預見娛樂	a_CiR@Bb	decay	2026-11-12	2026-11-17	google-trends
+頭份市	^H}i0_	active	2026-11-30	2026-11-30	google-trends
+顏寬恆	wIh:8M	dormant	2026-09-02	2026-09-08	google-trends
+顏正國	wIKlWB	cooling	2026-10-09	2026-10-15	google-trends
+顏翎熹	wIKMT0	strong30	2026-09-04	2026-11-29	google-trends
+顏若芳	wIoaH<	cooling	2026-07-18	2026-10-13	google-trends+google-trends-trending
+顧安生	T_2:^=	strong30	2026-11-04	2026-11-29	google-trends
+顧立雄	T_=_}M	active	2026-07-10	2026-12-04	google-trends
+飯舖	thM_	dormant	2026-09-13	2026-09-18	google-trends
+餘命	R@Ul	decay	2026-11-10	2026-11-12	google-trends
+餘國基	R@WBR0	cooling	2026-10-26	2026-10-26	google-trends
+餘祥銓	R@HLaJ	active	2026-08-14	2026-11-23	google-trends
+餘苑綺	R@cibO	dormant	2026-09-05	2026-09-11	google-trends
+餘謙	R@U:	dormant	2026-07-25	2026-09-25	google-trends+google-trends-trending
+館嫂	vYDW	cooling	2026-11-03	2026-11-03	google-trends
+香鬆	h<?>	decay	2026-11-05	2026-11-11	google-trends
+馬國弼	KPWB6_	cooling	2026-09-18	2026-11-04	google-trends
+馬幼興	KP}g`l	decay	2026-08-28	2026-11-20	google-trends
+馬文君	KPGK:<	strong30	2026-12-02	2026-12-07	google-trends
+馬筱梅	KPSWIF	cooling	2026-06-26	2026-10-10	google-trends+google-trends-trending
+馬荔	KP=_	dormant	2026-09-12	2026-09-18	google-trends
+馬鬱雯	KPa_GK	strong30	2026-11-01	2026-12-05	google-trends
+馮翊新	1M5__;	cooling	2026-09-04	2026-10-15	google-trends
+駒刀小兵	~0t7SWd=	strong30	2026-11-22	2026-11-28	google-trends
+駱武昌	eakOT<	dormant	2026-09-11	2026-09-17	google-trends
+高乘載	x7=M_d	cooling	2026-09-25	2026-10-15	google-trends
+高偉強	x7RVGL	decay	2026-11-13	2026-11-22	google-trends
+高啟全	x7bOaJ	decay	2026-11-11	2026-11-17	google-trends
+高嘉瑜	x7[1R@	strong30	2026-08-01	2026-12-05	google-trends
+高嘉瑜有	x7[1R@NX	strong30	2026-11-30	2026-12-05	google-trends
+高屏大橋	x7EM|_rG	dormant	2026-09-22	2026-09-25	google-trends
+高希均	x7T0:<	dormant	2026-08-07	2026-09-12	google-trends
+高庚杓	x7V=78	decay	2026-11-15	2026-11-21	google-trends
+高欣欣	x7_;_;	dormant	2026-07-25	2026-09-17	google-trends+google-trends-trending
+高為元	x72fTJ	decay	2026-08-01	2026-11-18	google-trends
+高秀玲	x7<hKM	cooling	2026-10-13	2026-10-18	google-trends
+高英工商	x7c=3>U<	decay	2026-11-10	2026-11-12	google-trends
+高英旭	x7c=o_	cooling	2026-10-30	2026-11-05	google-trends
+鬱方	a_H<	decay	2026-11-10	2026-11-13	google-trends
+魂環	RKIJ	decay	2026-11-10	2026-11-12	google-trends
+魏嘉賢	2f[16J	strong30	2026-11-21	2026-11-27	google-trends
+魏大勛	2f|_<<	cooling	2026-10-11	2026-10-16	google-trends
+魏應交	2fc=B8	cooling	2026-10-27	2026-11-02	google-trends
+魏東河	2f~=6C	strong30	2026-11-24	2026-11-30	google-trends
+魏碩成	2fna=M	cooling	2026-09-16	2026-10-13	google-trends
+魏辰洋	2fzJ:L	strong30	2026-11-25	2026-12-01	google-trends
+魏造文	2fqfGK	cooling	2026-10-28	2026-11-03	google-trends
+魔鷹	tAc=	cooling	2026-10-14	2026-10-19	google-trends
+魯辛	sO_;	cooling	2026-10-23	2026-10-23	google-trends
+鱷魔盃	:btAg6	dormant	2026-09-04	2026-09-14	google-trends+ptt-cchat
+鴻準	dM6[	decay	2026-08-07	2026-11-16	google-trends
+鶴茶樓	Ebx@`H	strong14	2026-12-06	2026-12-07	google-trends
+鸚哥魚	c=T3R@	cooling	2026-10-04	2026-10-10	google-trends
+鹿溪宴	S_T07i	cooling	2026-10-30	2026-11-05	google-trends
+麗寶樂園	=_0WBbTJ	strong14	2026-07-21	2026-11-26	google-trends+google-trends-trending
+麗晨	=_zJ	active	2026-12-07	2026-12-07	google-trends
+麗臺	=_CE	decay	2026-11-13	2026-11-18	google-trends
+麗茲波頓	=_C0C2[j	dormant	2026-09-19	2026-09-25	google-trends
+麵包祭	:ip7A_	cooling	2026-11-02	2026-11-05	google-trends
+麵膜	:itA	cooling	2026-10-09	2026-10-15	google-trends
+麻善大橋	k@2i|_rG	decay	2026-11-14	2026-11-20	google-trends
+麻枝準	k@?06[	cooling	2026-10-20	2026-10-26	google-trends
+麻竹莖桿	k@K@o=JY	dormant	2026-09-20	2026-09-25	google-trends
+黃世聰	[L0_>>	strong30	2026-12-02	2026-12-07	google-trends
+黃之鋒	[L?0Q=	decay	2026-09-03	2026-11-12	google-trends
+黃仁動	[L|Jml	strong14	2026-11-24	2026-11-24	google-trends
+黃仁勛	[L|J<<	strong14	2026-11-24	2026-11-24	google-trends
+黃侰程	[Lxj=M	cooling	2026-10-17	2026-10-23	google-trends
+黃倩萍	[LDiEM	strong30	2026-12-02	2026-12-06	google-trends
+黃偉哲	[LRV:C	strong30	2026-07-17	2026-12-05	google-trends+google-trends-trending+ptt-gossiping
+黃偉晉	[LRVLj	decay	2026-11-10	2026-11-12	google-trends
+黃光芹	[Ly<>K	cooling	2026-10-16	2026-10-26	google-trends
+黃冠智	[LVi}^	cooling	2026-10-23	2026-10-27	google-trends
+黃勝斌	[LMlR;	strong30	2026-11-22	2026-11-28	google-trends
+黃呂錦茹	[L:PlZN@	strong30	2026-12-01	2026-12-07	google-trends
+黃士修	[L0_M9	active	2026-11-17	2026-11-23	google-trends
+黃奇帆	[L3@6:	cooling	2026-10-14	2026-10-20	google-trends
+黃奇斌	[L3@R;	dormant	2026-08-01	2026-09-20	google-trends
+黃少谷	[L@WtO	decay	2026-09-08	2026-11-13	google-trends
+黃捷	[LVD	strong14	2026-10-12	2026-11-28	google-trends
+黃揚明	[L:LFM	cooling	2026-07-18	2026-10-21	google-trends+google-trends-trending
+黃敏惠	[LcZ=f	strong14	2026-11-29	2026-12-04	google-trends
+黃敏珊	[LcZC:	active	2026-11-19	2026-11-24	google-trends
+黃敬雅	[L^l^P	active	2026-11-30	2026-12-05	google-trends
+黃文廷	[LGKIM	dormant	2026-09-15	2026-09-18	google-trends
+黃文益	[LGK5_	decay	2026-11-14	2026-11-20	google-trends
+黃旅毅	[L:P5_	cooling	2026-10-27	2026-11-02	google-trends
+黃暐瀚	[LRV{h	strong30	2026-07-03	2026-12-02	google-trends
+黃柏瑜	[LrAR@	strong14	2026-11-29	2026-11-29	google-trends
+黃正利	[LKl=_	decay	2026-11-14	2026-11-19	google-trends
+黃氏兄弟	[L0_N>:_	cooling	2026-10-09	2026-10-15	google-trends
+黃清龍	[Lp=aM	dormant	2026-09-15	2026-09-15	google-trends
+黃瀞瑩	[L^lCM	strong30	2026-11-24	2026-11-30	google-trends
+黃珊珊	[LC:C:	active	2026-08-25	2026-11-23	google-trends
+黃立成	[L=_=M	strong30	2026-08-19	2026-11-29	google-trends
+黃美倫	[LxUOK	active	2026-10-31	2026-11-29	google-trends
+黃西田	[LT0}I	cooling	2026-11-02	2026-11-05	google-trends
+黃貞瑜	[LJ;R@	cooling	2026-10-14	2026-10-20	google-trends
+黃逸豪	[L5_ZG	cooling	2026-10-22	2026-10-28	google-trends
+黃露瑤	[LS_eG	decay	2026-08-16	2026-11-19	google-trends
+黃韋盛	[LrF=M	cooling	2026-08-14	2026-10-17	google-trends
+黃韻涵	[LljlI	strong30	2026-11-29	2026-12-05	google-trends
+黃馨慧	[L_;=f	cooling	2026-10-24	2026-10-30	google-trends
+黃鴻升	[LdM^=	strong30	2026-09-17	2026-12-05	google-trends
+黃麟凱	[L9KvT	dormant	2026-09-29	2026-10-04	google-trends
+黑田勇樹	q6}IO]\_	dormant	2026-09-19	2026-09-25	google-trends
+黑白集	q6>E2@	decay	2026-10-15	2026-11-16	google-trends
+龍谷大	aMtO|_	active	2026-11-18	2026-11-23	google-trends
+龐祥麟	uKHL9K	dormant	2026-09-08	2026-10-03	google-trends
+龔慈恩	3>s?;;	cooling	2026-10-30	2026-10-31	google-trends
+龔明鑫	3>FM_;	active	2026-11-28	2026-12-02	google-trends

@@ -1,0 +1,21 @@
+# variant-preference-policy, exported from V1 53ffead; weight is the V1 score.
+# qstring	word	weight	tags
+5_89	一周	-0.914484	variant-preference-counterpart,一週
+F089	一周	-0.914484	variant-preference-counterpart,一週
+K089C2	低周波	-2.31	variant-preference-counterpart,低週波
+K089D2	低周波	-2.31	variant-preference-counterpart,低週波
+896h	周六	-0.938488	variant-preference-counterpart,週六
+89<:	周刊	-0.933946	variant-preference-counterpart,週刊
+893@lI\_	周期函數	-2.32	variant-preference-counterpart,週期函數
+893@i_	周期律	-2.306695	variant-preference-counterpart,週期律
+4_89	四週	-0.964442	variant-preference-counterpart,四周
+|O89	數周	-2.107334	variant-preference-counterpart,數週
+=1PM893@	發情周期	-2.126364	variant-preference-counterpart,發情週期
+FWcI	表盤	-2.115067	variant-preference-counterpart,錶盤
+FWJ;	表針	-2.250742	variant-preference-counterpart,錶針
+89cf	週到	-1.382463	variant-preference-counterpart,周到
+89wI	週延	-2.31	variant-preference-counterpart,周延
+896NO_PO	週而復始	-1.575172	variant-preference-counterpart,周而復始
+89L;	週身	-1.493416	variant-preference-counterpart,周身
+89nH0_ec	週遊世界	-1.984073	variant-preference-counterpart,周遊世界
+x789C2	高周波	-2.302602	variant-preference-counterpart,高週波

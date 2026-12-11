@@ -17,7 +17,7 @@ jobs:
     runs-on: macos-latest
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check out the engine at engine.lock
         run: |
           git clone -q https://github.com/chiakich/ChiaKey.git "$RUNNER_TEMP/ChiaKey"
@@ -32,6 +32,10 @@ jobs:
           tools/fetch_libchewing_lm.sh
       - name: Build
         run: ./build.sh release
+      - name: Compare with the reference build
+        run: |
+          python3 tools/db_digest.py out/release.db > digest.txt
+          diff <(grep -v '^#' eval/reference.digest) digest.txt >> "$GITHUB_STEP_SUMMARY" && echo "tables identical to eval/reference.digest" >> "$GITHUB_STEP_SUMMARY" || true
       - name: Package
         env:
           ENGINE_REPO: ${{ runner.temp }}/ChiaKey

@@ -1,0 +1,46 @@
+name: build-linux
+# Trial: builds and packages on Linux without publishing, and compares the tables with
+# eval/reference.digest, to see whether the release can move off the macOS runner.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check out the engine at engine.lock
+        run: |
+          git clone -q https://github.com/chiakich/ChiaKey.git "$RUNNER_TEMP/ChiaKey"
+          git -C "$RUNNER_TEMP/ChiaKey" checkout -q "$(awk '$1=="commit"{print $2}' engine.lock)"
+      - name: Install tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q zstd sqlite3 libsqlite3-dev clang cmake
+          # the same opencc as the reference build; apt's 1.1.x is older
+          git clone -q --depth 1 --branch ver.1.3.1 https://github.com/BYVoid/OpenCC.git "$RUNNER_TEMP/OpenCC"
+          cmake -S "$RUNNER_TEMP/OpenCC" -B "$RUNNER_TEMP/OpenCC/build" -DCMAKE_BUILD_TYPE=Release -DBUILD_DOCUMENTATION=OFF >/dev/null
+          cmake --build "$RUNNER_TEMP/OpenCC/build" -j4 >/dev/null
+          sudo cmake --install "$RUNNER_TEMP/OpenCC/build" >/dev/null
+          sudo ldconfig
+          opencc --version
+      - name: Fetch statistics and the libchewing model
+        run: |
+          tools/fetch_stats.sh
+          tools/fetch_libchewing_lm.sh
+      - name: Build
+        run: ./build.sh release
+      - name: Compare with the reference build
+        run: |
+          python3 tools/db_digest.py out/release.db > digest.txt
+          if diff <(grep -v '^#' eval/reference.digest) digest.txt; then
+            echo "tables identical to eval/reference.digest" >> "$GITHUB_STEP_SUMMARY"
+          else
+            { echo '```'; diff <(grep -v '^#' eval/reference.digest) digest.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Package
+        env:
+          ENGINE_REPO: ${{ runner.temp }}/ChiaKey
+          CXX: clang++
+        run: tools/package.sh release 2026.12.1 pkg

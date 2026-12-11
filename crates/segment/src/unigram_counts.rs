@@ -21,6 +21,9 @@ use crate::lexicon::{is_han, load_lexicon, segment, Lexicon};
 struct FileCounts {
     label: String,
     counts: HashMap<String, u64>,
+    // first word of each Han run of two or more words, for the sentence-start prior
+    starts: HashMap<String, u64>,
+    runs: u64,
     tokens: u64,
     oov_tokens: u64,
 }
@@ -30,7 +33,7 @@ fn count_range(
     start: u64,
     end: u64,
     lexicon: &Lexicon,
-) -> io::Result<(HashMap<String, u64>, u64, u64)> {
+) -> io::Result<(HashMap<String, u64>, HashMap<String, u64>, u64, u64, u64)> {
     let mut file = File::open(path)?;
     file.seek(SeekFrom::Start(start))?;
     let mut reader = BufReader::with_capacity(1 << 20, file);
@@ -42,6 +45,8 @@ fn count_range(
         pos += reader.read_until(b'\n', &mut skip)? as u64;
     }
     let mut counts = HashMap::<String, u64>::new();
+    let mut starts = HashMap::<String, u64>::new();
+    let mut runs = 0u64;
     let mut tokens = 0u64;
     let mut oov = 0u64;
     let mut line = Vec::new();
@@ -63,8 +68,17 @@ fn count_range(
             if run.is_empty() {
                 continue;
             }
-            for word in segment(&run, lexicon) {
+            let words = segment(&run, lexicon);
+            // a one-word run (a heading, a name between commas) says nothing about how a sentence starts
+            let counted = words.len() >= 2;
+            if counted {
+                runs += 1;
+            }
+            for (i, word) in words.into_iter().enumerate() {
                 tokens += 1;
+                if i == 0 && counted && lexicon.words.contains_key(&word) {
+                    *starts.entry(word.clone()).or_insert(0) += 1;
+                }
                 if lexicon.words.contains_key(&word) {
                     *counts.entry(word).or_insert(0) += 1;
                 } else {
@@ -74,7 +88,7 @@ fn count_range(
             run.clear();
         }
     }
-    Ok((counts, tokens, oov))
+    Ok((counts, starts, runs, tokens, oov))
 }
 
 fn count_file(path: &str, lexicon: &Arc<Lexicon>, threads: usize) -> io::Result<FileCounts> {
@@ -93,12 +107,18 @@ fn count_file(path: &str, lexicon: &Arc<Lexicon>, threads: usize) -> io::Result<
         handles.push(thread::spawn(move || count_range(&path, start, end, &lexicon)));
     }
     let mut counts = HashMap::<String, u64>::new();
+    let mut starts = HashMap::<String, u64>::new();
+    let mut runs = 0u64;
     let mut tokens = 0u64;
     let mut oov = 0u64;
     for handle in handles {
-        let (part, part_tokens, part_oov) = handle.join().expect("count thread panicked")?;
+        let (part, part_starts, part_runs, part_tokens, part_oov) = handle.join().expect("count thread panicked")?;
         tokens += part_tokens;
         oov += part_oov;
+        runs += part_runs;
+        for (word, n) in part_starts {
+            *starts.entry(word).or_insert(0) += n;
+        }
         if counts.is_empty() {
             counts = part;
         } else {
@@ -111,7 +131,7 @@ fn count_file(path: &str, lexicon: &Arc<Lexicon>, threads: usize) -> io::Result<
         .file_stem()
         .map(|s| s.to_string_lossy().into_owned())
         .unwrap_or_else(|| path.to_string());
-    Ok(FileCounts { label, counts, tokens, oov_tokens: oov })
+    Ok(FileCounts { label, counts, starts, runs, tokens, oov_tokens: oov })
 }
 
 pub fn unigrams(args: &[String]) -> Result<(), Box<dyn std::error::Error>> {
@@ -119,6 +139,7 @@ pub fn unigrams(args: &[String]) -> Result<(), Box<dyn std::error::Error>> {
     let mut out_path = None;
     let mut threads = thread::available_parallelism().map(|n| n.get()).unwrap_or(4);
     let mut length_bonus: Option<f64> = None;
+    let mut starts_path: Option<String> = None;
     let mut corpora = Vec::new();
     let mut i = 0;
     while i < args.len() {
@@ -129,6 +150,10 @@ pub fn unigrams(args: &[String]) -> Result<(), Box<dyn std::error::Error>> {
             }
             "--out" => {
                 out_path = args.get(i + 1).cloned();
+                i += 2;
+            }
+            "--starts" => {
+                starts_path = args.get(i + 1).cloned();
                 i += 2;
             }
             "--length-bonus" => {
@@ -201,6 +226,25 @@ pub fn unigrams(args: &[String]) -> Result<(), Box<dyn std::error::Error>> {
         writeln!(writer)?;
     }
     writer.flush()?;
+
+    if let Some(path) = &starts_path {
+        let mut all = HashMap::<&String, u64>::new();
+        let mut runs = 0u64;
+        for file in &per_file {
+            runs += file.runs;
+            for (word, n) in &file.starts {
+                *all.entry(word).or_insert(0) += n;
+            }
+        }
+        let mut rows: Vec<_> = all.into_iter().collect();
+        rows.sort_by(|a, b| b.1.cmp(&a.1).then_with(|| a.0.cmp(b.0)));
+        let mut w = BufWriter::new(File::create(path)?);
+        writeln!(w, "#runs\t{runs}")?;
+        for (word, n) in rows {
+            writeln!(w, "{word}\t{n}")?;
+        }
+        w.flush()?;
+    }
 
     let attested = rows.len();
     eprintln!(

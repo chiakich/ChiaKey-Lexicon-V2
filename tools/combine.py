@@ -39,3 +39,21 @@ def prior(weights, out):
 print('words', prior(W, dst + '/uni.tsv'))
 # The first word of a sentence has no context to correct a chat-heavy mix (及/極, 採/彩).
 prior(SW, dst + '/uni-start.tsv')
+
+# With per-source counts of the first word of each Han run, starts use how runs really begin,
+# mixed with the reweighted unigram so a word never seen first can still start a sentence.
+SC = os.environ.get('START_COUNTS', '')
+if SC:
+    mix = float(os.environ.get('START_MIX', '0.9'))
+    st = {}; runs = 0.0
+    for i, name in enumerate(SOURCES):
+        for n, l in enumerate(open(SC + '/start-%s.tsv' % name, encoding='utf8')):
+            w, c = l.rstrip('\n').split('\t')[:2]
+            if n == 0: runs += SW[i] * int(c); continue
+            st[w] = st.get(w, 0.0) + SW[i] * int(c)
+    base = {}
+    for l in open(dst + '/uni-start.tsv', encoding='utf8'):
+        w, p = l.rstrip('\n').split('\t'); base[w] = float(p)
+    with open(dst + '/uni-start.tsv', 'w', encoding='utf8') as f:
+        for w, p in base.items(): f.write('%s\t%.6g\n' % (w, mix * st.get(w, 0.0) / runs + (1 - mix) * p))
+    print('start counts', len(st), 'runs', int(runs))

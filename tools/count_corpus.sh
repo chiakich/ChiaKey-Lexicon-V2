@@ -42,12 +42,12 @@ while IFS=$'\t' read -r src prep paths; do
     plurk-crawl) CRAWL="$src"
       python3 -I "$ROOT/tools/plurk_prep.py" "${files[0]}" "$T/cap1000.txt" 1000 >&2
       "$B" extract --lexicon "$SEG_LEXICON" --out "$OUT/plurk-crawl-full.pairs.tsv" "$T/cap1000.txt" >&2
-      "$B" unigrams --lexicon "$SEG_LEXICON" --out "$OUT/uni-$src.tsv" "$T/cap1000.txt" >&2
+      "$B" unigrams --lexicon "$SEG_LEXICON" --out "$OUT/uni-$src.tsv" --starts "$OUT/start-$src.tsv" "$T/cap1000.txt" >&2
       continue ;;
     *) echo "unknown prep $prep for $src" >&2; exit 1 ;;
   esac
   "$B" extract --lexicon "$SEG_LEXICON" --out "$OUT/$src.tsv" "${text[@]}" >&2
-  "$B" unigrams --lexicon "$SEG_LEXICON" --out "$OUT/uni-$src.tsv" "${text[@]}" >&2
+  "$B" unigrams --lexicon "$SEG_LEXICON" --out "$OUT/uni-$src.tsv" --starts "$OUT/start-$src.tsv" "${text[@]}" >&2
   SOURCES+=("$src")
 done < "$INPUTS"
 

@@ -15,6 +15,9 @@ export SOURCES="${SOURCES:-news,ly,ptt-body,wiki,plurk,ptt-push,goss24,p4cap1000
 WEIGHTS="${WEIGHTS:-1,1,1,0.2,30,1,5,10}"
 START_WEIGHTS="${START_WEIGHTS:-1,1,1,0.2,30,1,5,3}"
 MU="${MU:-0.7}"
+# real sentence-start counts mixed into the start prior, when the stats pack has them
+START_COUNTS="${START_COUNTS-$( [ -f "$COUNTS/start-news.tsv" ] && echo "$COUNTS" )}"; START_MIX="${START_MIX:-0.9}"
+export START_COUNTS START_MIX
 export MAPCAP="${MAPCAP:--8}" SECCAP="${SECCAP:-0.01}" RC_MIN="${RC_MIN:-20}" START_GAP="${START_GAP:-3}"
 export NUM_FOLLOWERS="${NUM_FOLLOWERS:-$COUNTS/num-followers.tsv}"
 export READING_COUNTS="${READING_COUNTS:-$COUNTS/reading-counts.tsv}"

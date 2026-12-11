@@ -1,4 +1,4 @@
-# Display order for the single characters of each reading: by how often the character is used
+# Display order for the single characters of each reading: the 倚天 DOS order first (below), then by how often the character is used
 # with that reading anywhere, words included, not by how often it stands alone (意 is rarely a
 # word by itself, so by probability it sits below 一, 億 and 亦 under ㄧˋ).
 # Written as its own table; the probabilities are left alone. Using usage as the probability
@@ -23,9 +23,19 @@ for q, w, p in rows:
 single = collections.defaultdict(dict)
 for q, w, p in rows:
     if len(w) == 1 and len(q) == 2: single[q][w] = max(p, single[q].get(w, -99))
+# 傳統注音 picks one syllable at a time, so it shows the 倚天 DOS (ㄅ半) order users know;
+# characters that order lacks follow, by usage
+eten = {}
+for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sources', 'order', 'eten-dos-order.tsv'), encoding='utf8'):
+    if l.startswith('#'): continue
+    r, cs = l.rstrip('\n').split('\t')
+    try: q = bpmf.qstring(r)
+    except Exception: continue
+    eten[q] = {c: i for i, c in enumerate(dict.fromkeys(cs))}
 out = []
 for q, v in single.items():
-    for i, w in enumerate(sorted(v, key=lambda w: (-use[(w, q)], -v[w], w))):
+    e = eten.get(q, {})
+    for i, w in enumerate(sorted(v, key=lambda w: (e.get(w, len(e)), -use[(w, q)], -v[w], w))):
         out.append((q, w, i))
 db.execute("drop table if exists single_char_order")
 db.execute("create table single_char_order (qstring text not null, current text not null, rank integer not null, primary key (qstring, current))")

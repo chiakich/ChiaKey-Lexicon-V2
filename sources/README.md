@@ -27,5 +27,6 @@ CIN 字表、標點、聯想詞、預載訊息，照 V1 資料庫原樣保存（
 | `readings/` | 讀音補充；`char-readings.tsv` 是常見打法的字讀音；`concise-readings.tsv` 取自教育部《國語辭典簡編本》 | CC BY 4.0；簡編本讀音 CC BY-ND 3.0 TW |
 | `variants/` | 簡體與日文字形對照（OpenCC 產生） | CC BY 4.0 |
 | `overlays/` | 人工 bigram | CC BY 4.0 |
+| `order/eten-dos-order.tsv` | 倚天中文 DOS 注音（ㄅ半）的單字候選順序，取自 vChewing `lmPlainBopomofo`；只決定傳統注音模式的單字排列（`single_char_order`），不影響機率 | MIT-NTL（[全文](licenses/vchewing.MIT-NTL.txt)） |
 
 libchewing-data 的語言模型（`static_lm.arpa`，CC BY 4.0，[全文](licenses/libchewing-model.CC-BY-4.0.txt)）不放在 repo，建置時由 `tools/fetch_libchewing_lm.sh` 取得，以 30% 混入機率。

@@ -76,5 +76,5 @@ jobs:
           gh release create "$v" --draft --verify-tag --title "$v" \
             --notes "Lexicon package $v (format 2), signed with $(python3 -c 'import json;print(json.load(open("pkg/manifest.json"))["key_id"])'). Built from $GITHUB_SHA with engine $(awk '$1=="commit"{print $2}' engine.lock).
 
-          Each source keeps its own licence: words and readings from libchewing-data (LGPL-2.1-or-later) and rime-essay (LGPL-3.0), the libchewing language model (CC BY 4.0), KeyKey and Mozc (BSD-3-Clause), MOE readings (CC BY-ND 3.0 TW, unmodified), and this project's own data (CC BY 4.0). Details and licence texts: https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/sources/README.md" \
+          Each source keeps its own licence: words and readings from libchewing-data (LGPL-2.1-or-later) and rime-essay (LGPL-3.0), the libchewing language model (CC BY 4.0), KeyKey and Mozc (BSD-3-Clause), the 倚天 DOS single-character order via vChewing (MIT), MOE readings (CC BY-ND 3.0 TW, unmodified), and this project's own data (CC BY 4.0). Details and licence texts: https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/sources/README.md" \
             pkg/manifest.json pkg/manifest.json.sig pkg/manifest-f2.json pkg/manifest-f2.json.sig pkg/lexicon.db pkg/bigrams.ckb

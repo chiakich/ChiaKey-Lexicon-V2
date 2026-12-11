@@ -37,7 +37,8 @@ cp "$DB" "$OUT/lexicon.db"
 # the probes must pass on the packaged files themselves before they go into the manifest
 LP="$(awk -F'\t' '$1=="phrase_length_bonus"{print $2}' "$ROOT/sources/parameters.tsv")"
 "$ENGINE_REPO/Scripts/eval-walker-goldset.sh" --gold "$ROOT/eval/package-probes.tsv" --lexicon "$OUT/lexicon.db" \
-  --bigram-store "$OUT/bigrams.ckb" --length-prior "$LP" --mismatches "$T/probe-miss.tsv" > "$T/probe.log" 2>&1
+  --bigram-store "$OUT/bigrams.ckb" --length-prior "$LP" --mismatches "$T/probe-miss.tsv" > "$T/probe.log" 2>&1 \
+  || { echo "probe run failed:" >&2; cat "$T/probe.log" >&2; exit 1; }
 if grep -qv '^#' "$T/probe-miss.tsv"; then echo "probes fail:" >&2; cat "$T/probe-miss.tsv" >&2; exit 1; fi
 
 python3 - "$OUT" "$VERSION" "$ROOT" <<'P'

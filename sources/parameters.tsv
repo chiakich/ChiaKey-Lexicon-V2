@@ -1,0 +1,3 @@
+# Values for lexicon.db's parameters table (key<TAB>value); the engine reads them from the package.
+# phrase_length_bonus: per extra syllable of a word. 1.0 was V1's; 0.5 measured 2026-12-11 on dev: 99 fixed / 64 broken (0.4-0.7 all better than 1.0, 0.2 no gain).
+phrase_length_bonus	0.5

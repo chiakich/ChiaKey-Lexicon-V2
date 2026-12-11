@@ -117,8 +117,14 @@ if env("CHAR_READINGS"):
                 for a1, a2 in alt.get(c, ()):
                     if new[i] == a1: new[i] = a2
             got = ''.join(new)
-            if got == q or got in have: continue
+            if got == q: continue
             lo = lrow[rid] if rid is not None else math.log10(prob[(w, q)])
+            if got in have:
+                # an existing row for the typed reading is raised to the same score (得 under ㄉㄜ˙)
+                for j, (rj, qj, pj) in enumerate(v):
+                    if qj == got and rj is not None and lrow[rj] < lo:
+                        lrow[rj] = lo; prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
+                continue
             added.append((got, w, lo)); v.append((None, got, p)); have.add(got)
             prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
     print("character readings spread to", spread, "word readings", flush=True)

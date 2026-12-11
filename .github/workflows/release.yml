@@ -25,6 +25,9 @@ jobs:
       - name: Fetch statistics and the libchewing model
         run: |
           brew list zstd >/dev/null 2>&1 || brew install zstd
+          # variant_fill.py runs opencc t2s; d2 was built with 1.3.1
+          brew list opencc >/dev/null 2>&1 || brew install opencc
+          opencc --version
           tools/fetch_stats.sh
           tools/fetch_libchewing_lm.sh
       - name: Build

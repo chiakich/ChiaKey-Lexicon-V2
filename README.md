@@ -24,7 +24,8 @@ V1 會繼續發佈，直到 V2 取代它。設計見 [docs/Design.zh-TW.md](docs
 
 ```bash
 tools/build_base.sh                                          # V1 底，固定在 base.ref
-CORPUS_ROOT=../ChiaKey-Lexicon/tmp tools/count_corpus.sh data/counts   # 計數，只在有語料的機器上
+tools/fetch_stats.sh                                         # 下載統計包（stats.lock）
+# 或在有語料的機器上重新計數：CORPUS_ROOT=../ChiaKey-Lexicon/tmp tools/count_corpus.sh data/counts
 ./build.sh k10s3                                             # -> out/k10s3.db
 eval/score.sh k10s3                                          # 各測試集答對句數
 ```
@@ -37,7 +38,7 @@ eval/score.sh k10s3                                          # 各測試集答�
 |---|---|
 | `build.sh` | 建置；預設即採用的設定 k10s3 |
 | `tools/` | 建置各步驟、計數、讀音工具 |
-| `sources/` | 建置用的表：讀音補充、異體字、人工 bigram |
+| `sources/` | 建置用的表：讀音補充、異體字、熱詞、人工 bigram |
 | `corpus/local/` | 語料清單與爬蟲（不進版控） |
 | `eval/` | 評分；`probe.tsv` 是公開的探測句，其他測試集在 ChiaKey 的 `tmp/` |
 | `base.ref`、`count-tool.ref` | 固定的 V1 commit：詞表與讀音、斷詞工具 |
@@ -45,7 +46,7 @@ eval/score.sh k10s3                                          # 各測試集答�
 ## 授權
 
 - 建置程式：MIT，見 [LICENSE](LICENSE)。
-- 本專案新建的資料（讀音補充、異體字表、人工 bigram、語料統計）：CC BY 4.0。
+- 本專案新建的資料（讀音補充、異體字表、熱詞、人工 bigram、語料統計）：CC BY 4.0。
 - 沿用 V1 的詞表與讀音依各來源的授權，見 V1 的 [SourceReview](https://github.com/chiakich/ChiaKey-Lexicon/blob/main/Docs/SourceReview.md)。
 - 教育部辭典的讀音照原文保存（CC BY-ND 3.0 TW），修正另存在自建檔。
 

@@ -2,7 +2,7 @@
 # log10(mu*Bi + (1-mu)*Uni) and backoff is log10(1-mu), so the walker's
 # max(bigram, unigram + backoff) equals linear interpolation.
 #   build_lexicon.py BASE_DB OUT_DB LM_DIR MU
-# Environment: MAPCAP, SECCAP, READING_COUNTS, RC_MIN, WORD_READING_FIXES, VARIANT_POLICY, OVERLAY, START_GAP
+# Environment: MAPCAP, SECCAP, READING_COUNTS, RC_MIN, WORD_READING_FIXES, VARIANT_POLICY, OVERLAY, HOTWORDS, START_GAP
 import sys, sqlite3, math, shutil, os, bisect
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import variants as V
@@ -34,6 +34,16 @@ if env("READING_COUNTS"):
     for l in open(env("READING_COUNTS"), encoding='utf-8'):
         c, q, n = l.rstrip('\n').split('\t'); rcount.setdefault(c, {})[q] = int(n)
 RC_MIN = int(env("RC_MIN", "30")); measured = 0
+
+# Hotwords are new, so the corpus rarely has them. A hot word sits near where a rare word
+# is typed best (-4.5); one that has cooled drifts back to the unseen-word floor, or it
+# steals sentences (醫護 -> 一護).
+HOT = {'strong30': -4.0, 'strong14': -4.3, 'active': -4.5, 'decay': -6.0, 'cooling': -7.0, 'dormant': -8.0}
+hot = {}
+if env("HOTWORDS"):
+    for l in open(env("HOTWORDS"), encoding='utf-8'):
+        if l.startswith('#') or not l.strip(): continue
+        w, status = l.rstrip('\n').split('\t')[:2]; hot[w] = HOT[status]
 share = {}
 prob = {}   # (word, qstring) -> linear P
 upd = []; mapped = 0
@@ -41,6 +51,7 @@ for w, v in byword.items():
     top = max(p for _, _, p in v)
     if w in uni0 and uni0[w] > 1.5e-8: lp = math.log10(uni0[w])
     else: lp = min(qmap(top), MAPCAP); mapped += 1
+    if w in hot: lp = max(lp, hot[w])
     for rid, q, p in v:
         l = lp + k * (p - top)
         sh = 10 ** (k * (p - top))

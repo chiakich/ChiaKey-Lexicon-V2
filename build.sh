@@ -8,6 +8,7 @@ S="$ROOT/sources"
 
 COUNTS="${COUNTS:-$ROOT/data/counts}"
 BASE_LEXICON="$ROOT/out/base-$NAME.db"
+mkdir -p "$ROOT/out"
 python3 "$ROOT/tools/make_base.py" "$BASE_LEXICON"
 
 export SOURCES="${SOURCES:-news,ly,ptt-body,wiki,plurk,ptt-push,goss24,p4cap1000}"

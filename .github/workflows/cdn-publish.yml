@@ -53,7 +53,7 @@ jobs:
           for n in lexicon.db bigrams.ckb manifest.json manifest.json.sig; do
             r2 "$VERSION/$n" "pkg/$n" application/octet-stream "public, max-age=31536000, immutable"
           done
-          # the only mutable keys, written last and back to back; a short max-age keeps daily checks cheap 304s
-          r2 manifest.json pkg/manifest.json application/json "public, max-age=300"
-          r2 manifest.json.sig pkg/manifest.json.sig application/octet-stream "public, max-age=300"
+          # the only mutable keys, written last and back to back; no-cache per the contract, ETag still makes daily checks 304s
+          r2 manifest.json pkg/manifest.json application/json "no-cache"
+          r2 manifest.json.sig pkg/manifest.json.sig application/octet-stream "no-cache"
           echo "Mirrored $VERSION to https://cdn.chiaki.ch/chiakey/lexicon-v2/f2/" >> "$GITHUB_STEP_SUMMARY"

@@ -266,7 +266,7 @@ ChiaKey-Lexicon-V2/
   - LINE 的 frozen 切分維持不碰。
 - **成對檢定**（完成）：`eval/compare.py A B` 報告「A 對 B 錯」和「B 對 A 錯」的句數，並做精確 McNemar 檢定。
 - **CI 門檻只防退步**，不拿來挑模型。
-- **必過句**（未做）：`eval/behaviour/` 放 gold 集抓不到的行為。例如 gold 集裡完全沒有「什麼」，因為多音句都被濾掉了。
+- **必過句**：`eval/behaviour/must-pass.tsv`，放 gold 集抓不到的行為（什麼、得 ㄉㄜ˙、一/不 變調、常打讀音、讀音修正）。`tools/package.sh` 用打包後的檔案跑一次，有一句錯就失敗；V1 2026.12.1 在這份上錯 5 句。例如 gold 集裡完全沒有「什麼」，因為多音句都被濾掉了。
 - **可調參數清單**：寫在 `model.toml` 的註解裡。目前至少有 8 個來源權重、句首權重、MU、START_GAP、MAPCAP、SECCAP、混合比例。參數越多，越要守住 test 切分。
 
 ## 8. 授權
@@ -349,7 +349,8 @@ ChiaKey-Lexicon-V2/
    - 打包（2026-12-11）：`tools/package.sh NAME VERSION OUT` 用 `engine.lock` 釘住的 ChiaKey commit 編 BigramStoreTool，產出 `lexicon.db`（去掉 bigrams 表，寫入 `sources/parameters.tsv` 與 pairing_id）、`bigrams.ckb`、`manifest.json`。probe 來自 `eval/package-probes.tsv`（大千鍵位），打包時先用打包後的檔案跑一次 walker，有一句不過就失敗。
    - `release` workflow（手動觸發，輸入版本）：下載統計包與 libchewing 模型 → 建置 → 打包 → 簽章 → 建 **draft** release（附 `manifest-f2.json` 指標）。按下發佈才會成為 latest。發佈後 `cdn-publish` workflow 把套件鏡像到 R2（`cdn.chiaki.ch/chiakey/lexicon-v2/f2/`），資料檔不可變，`manifest.json` 與 `.sig` 最後寫入、`no-cache`（合約要求不得邊緣快取）。用戶端先向 CDN 取 manifest（每台每天一次、條件式請求），資料檔仍先走 GitHub；啟用中的安裝數從 Cloudflare 的請求統計看，不加任何識別碼。
    - 使用者學習相容性：用擁有者學習資料庫的唯讀副本跑 dev 引擎，沒有錯誤；舊紀錄裡只有「炎上」和 5 個使用者自建詞不在 V2 詞表，照常運作。帶學習資料時 V2 在 line-d1 少對 118 句，V1 也少 94 句，屬於學習本身的行為，不是 V2 不相容。
-   - 回滾演練要等引擎的下載程式。
+   - 2026.12.1 的 test 切分（每版只看一次，2026-12-11）：和使用者手上的 V1 2026.12.1 比，V2 對 11,921 句、V1 對 10,482 句，V2 獨對 1,806、V1 獨對 367（p < 0.001）；dev 切分是 +1,379，test 和 dev 一致，沒有過度調校的跡象。評的是本機 opencc 1.4.2 建置，和 Linux release 的表內容相同，只有浮點數末位不同。
+   - 回滾演練要等引擎把自動更新接進 app。
 4. **非語言模型表改由 `sources/engine` 產生**（2026-12-11 完成）：`tools/finish_tables.py` 依機率重排同讀音的詞（5,370 組同分），並由詞表產生注音字表和聯想詞（4,945 個字頭、160,799 個接續詞；V1 為 221,150）。各測試集 0 修 0 壞。
 5. **Rust 斷詞移植**（2026-12-11 完成）：見 2.3。之後改用 V2 自己的詞表斷詞重新計數，出了統計包 `stats-2026.12.11b`（`tools/pack_stats.sh` 打包）：dev 多對 18、多錯 5。
 6. **讀音先驗改由證據推得**：逐步拿掉讀音相關的 `pin`。2026-12-11 試了第 4 項（教育部審訂過的讀音，其他讀音壓低 0.5／1.0）：dev 10 對 10 錯、14 對 23 錯，沒有收益，不採用。V1 的分數差大多已經同分（Rime 與教育部同詞 13,628 組同分），剩下的問題要靠 g2pW 計數擴大覆蓋，尚未完成。
@@ -361,9 +362,10 @@ ChiaKey-Lexicon-V2/
 
 ## 11. 待你決定
 
-- **G. 問律師：CC BY 和 LGPL 合成同一個詞庫檔時，授權要怎麼標示。**
+- （無）
 
 已定（2026-12-11）：
+- 授權分開標示（決策 G）：各來源保留自己的授權，README、`sources/README.md` 與每個 release 的說明逐一列出。
 - libchewing 模型混合 30%（決策 F）。
 - 新建資料用 CC BY 4.0。
 - V1 不改建置程式；V1 與 V2 各自演進，熱詞與回報補詞分開維護。

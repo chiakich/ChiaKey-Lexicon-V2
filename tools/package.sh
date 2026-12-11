@@ -40,6 +40,7 @@ LP="$(awk -F'\t' '$1=="phrase_length_bonus"{print $2}' "$ROOT/sources/parameters
   --bigram-store "$OUT/bigrams.ckb" --length-prior "$LP" --mismatches "$T/probe-miss.tsv" > "$T/probe.log" 2>&1 \
   || { echo "probe run failed:" >&2; cat "$T/probe.log" >&2; exit 1; }
 if grep -qv '^#' "$T/probe-miss.tsv"; then echo "probes fail:" >&2; cat "$T/probe-miss.tsv" >&2; exit 1; fi
+"$ROOT/eval/behaviour/check.sh" "$OUT/lexicon.db" "$OUT/bigrams.ckb"
 
 python3 - "$OUT" "$VERSION" "$ROOT" <<'P'
 import sys, os, json, hashlib, datetime

@@ -1,0 +1,19 @@
+# Behaviours the gold sets cannot catch; every row must pass before a package is published.
+# bopomofo (syllables separated by spaces)	expected	why
+ㄋㄧˇ ㄗㄞˋ ㄗㄨㄛˋ ㄕㄣˊ ㄇㄜ˙	你在做什麼	什麼 over 甚麼 (owner's preference; gold sets drop polyphonic sentences)
+ㄨㄟˋ ㄕㄣˊ ㄇㄜ˙ ㄅㄨˋ ㄒㄧㄥˊ	為什麼不行	什麼 over 甚麼
+ㄕㄣˊ ㄇㄜ˙ ㄕˊ ㄏㄡˋ	什麼時候	什麼 over 甚麼
+ㄇㄟˊ ㄕㄣˊ ㄇㄜ˙	沒什麼	什麼 over 甚麼
+ㄨㄛˇ ㄐㄧˋ ㄉㄜ˙ ㄋㄧˇ	我記得你	得 typed with the neutral tone
+ㄨㄛˇ ㄐㄩㄝˊ ㄉㄜ˙ ㄏㄞˊ ㄏㄠˇ	我覺得還好	得 typed with the neutral tone
+ㄊㄚ ㄆㄠˇ ㄉㄜ˙ ㄏㄣˇ ㄎㄨㄞˋ	他跑得很快	complement 得 after a verb
+ㄉㄥˇ ㄧˊ ㄒㄧㄚˋ	等一下	一 typed with its sandhi tone
+ㄋㄧˇ ㄅㄨˊ ㄧㄠˋ ㄑㄩˋ	你不要去	不 typed with its sandhi tone
+ㄓㄜˋ ㄍㄜ˙ ㄉㄤˋ ㄢˋ	這個檔案	檔 typed ㄉㄤˋ, 個 typed ㄍㄜ˙
+ㄐㄧˋ ㄉㄜ˙ ㄒㄧㄝˊ ㄉㄞˋ	記得攜帶	攜 typed ㄒㄧㄝˊ
+ㄆㄧㄣˇ ㄓˋ ㄏㄣˇ ㄏㄠˇ	品質很好	質 typed ㄓˋ
+ㄗ ㄌㄧㄠˋ ㄐㄧㄚ	資料夾	夾 typed ㄐㄧㄚ
+ㄨㄛˇ ㄒㄧㄤˇ ㄊㄨˇ	我想吐	吐 typed ㄊㄨˇ in 想吐
+ㄕㄨㄟˋ ㄈㄨˊ ㄊㄚ	說服他	說服 typed ㄕㄨㄟˋ ㄈㄨˊ
+ㄋㄧˇ ㄏㄠˇ	你好	basic
+ㄒㄧㄚˋ ㄍㄜ˙ ㄩㄝˋ ㄧㄠˋ ㄑㄩˋ ㄊㄞˊ ㄅㄟˇ	下個月要去台北	台 as the everyday spelling

@@ -1,0 +1,8 @@
+# statistics, built lexicons and anything derived from corpus text stay local
+data/
+out/
+*.db
+*.ckb
+__pycache__/
+.DS_Store
+corpus/local/

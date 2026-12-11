@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# usage: ./build.sh NAME   -> out/NAME.db
+# Defaults are the chosen model (k10s3). Any variable below can be overridden from the environment.
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+NAME="${1:?usage: ./build.sh NAME}"
+S="$ROOT/sources"
+
+COUNTS="${COUNTS:-$ROOT/data/counts}"
+BASE_LEXICON="${BASE_LEXICON:-$ROOT/data/base/current/ChiaKeySource.db}"
+[ -f "$BASE_LEXICON" ] || { echo "no base lexicon: run tools/build_base.sh" >&2; exit 1; }
+BASE_DIR="$(dirname "$BASE_LEXICON")"
+
+export SOURCES="${SOURCES:-news,ly,ptt-body,wiki,plurk,ptt-push,goss24,p4cap1000}"
+WEIGHTS="${WEIGHTS:-1,1,1,0.2,30,1,5,10}"
+START_WEIGHTS="${START_WEIGHTS:-1,1,1,0.2,30,1,5,3}"
+MU="${MU:-0.7}"
+export MAPCAP="${MAPCAP:--8}" SECCAP="${SECCAP:-0.01}" RC_MIN="${RC_MIN:-20}" START_GAP="${START_GAP:-3}"
+export NUM_FOLLOWERS="${NUM_FOLLOWERS:-$COUNTS/num-followers.tsv}"
+export READING_COUNTS="${READING_COUNTS:-$COUNTS/reading-counts.tsv}"
+export WORD_READING_FIXES="${WORD_READING_FIXES:-$S/readings/word-reading-fixes.tsv:$S/readings/extra-readings.tsv:$S/readings/sandhi-readings.tsv:$S/readings/concise-readings.tsv}"
+export VARIANT_POLICY="${VARIANT_POLICY:-$BASE_DIR/smart-mandarin.tsv}"
+export OVERLAY="${OVERLAY:-$BASE_DIR/web-overlay-bigrams.tsv:$BASE_DIR/modern-overlay-bigrams.tsv:$S/overlays/bigrams.tsv}"
+
+LM="$ROOT/out/lm-$NAME"
+mkdir -p "$LM-raw" "$LM"
+python3 "$ROOT/tools/combine.py" "$COUNTS/all-c4.tsv" "$LM-raw" "$WEIGHTS" "$START_WEIGHTS"
+python3 "$ROOT/tools/merge_variants.py" "$LM-raw" "$LM" | tail -1
+python3 "$ROOT/tools/variant_fill.py" "$LM" "$BASE_LEXICON" | cut -c1-200
+python3 "$ROOT/tools/number_class.py" "$LM" "$BASE_LEXICON" | cut -c1-200
+python3 "$ROOT/tools/build_lexicon.py" "$BASE_LEXICON" "$ROOT/out/$NAME.db" "$LM" "$MU"
+rm -rf "$LM-raw"

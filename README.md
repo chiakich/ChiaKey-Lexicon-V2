@@ -1,0 +1,61 @@
+# 千秋輸入法綜合詞庫 V2
+
+<img width="256" height="256" alt="chiakey-lexicon-icon" src="https://github.com/user-attachments/assets/222e1ddb-65b4-419c-88df-1f10b841ef49" />
+
+千秋輸入法綜合詞庫 V2（ChiaKey Lexicon V2）是[千秋輸入法（ChiaKey）](https://github.com/chiakich/ChiaKey)下一代詞庫的建置專案。
+
+[V1](https://github.com/chiakich/ChiaKey-Lexicon) 的權重是各來源分數校準後的排序值，來源之間只能靠人工調整互相比較。V2 改成從真實文本計數，unigram 與 bigram 存的都是機率的 log10，同音詞怎麼選由語料決定：
+
+- 語料來源：政府新聞、立法院公報、PTT、噗浪與正體中文維基。
+- bigram 收錄語料中出現兩次以上的詞對，句首另有獨立的先驗。
+- 多音字各讀音的比例，取自 g2pW 標注的實際用法。
+- 詞表與讀音沿用 V1，固定在 `base.ref` 指定的 V1 commit。
+
+V1 會繼續發佈，直到 V2 取代它。設計見 [docs/Design.zh-TW.md](docs/Design.zh-TW.md)，詞庫格式見 ChiaKey 的 `Docs/LexiconV2Contract.md`。
+
+> 歡迎贊助與支持！您的贊助將支持本詞庫的持續開發、更新與維護。
+>
+> 台灣以外：[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/A0A21UAIV9)\
+> 台灣信用卡 / Apple Pay / ATM / 超商代碼：[綠界贊助連結](https://p.ecpay.com.tw/2A3B186)
+
+## 建置
+
+語料原文不進這個 repo，只有統計結果（`data/`，不進版控）。各語料的來源與格式見 [docs/Corpus.zh-TW.md](docs/Corpus.zh-TW.md)。
+
+```bash
+tools/build_base.sh                                          # V1 底，固定在 base.ref
+CORPUS_ROOT=../ChiaKey-Lexicon/tmp tools/count_corpus.sh data/counts   # 計數，只在有語料的機器上
+./build.sh k10s3                                             # -> out/k10s3.db
+eval/score.sh k10s3                                          # 各測試集答對句數
+```
+
+做成套件：ChiaKey 的 `Scripts/make-dev-lexicon-v2.sh`。
+
+## 目錄
+
+| 路徑 | 內容 |
+|---|---|
+| `build.sh` | 建置；預設即採用的設定 k10s3 |
+| `tools/` | 建置各步驟、計數、讀音工具 |
+| `sources/` | 建置用的表：讀音補充、異體字、人工 bigram |
+| `corpus/local/` | 語料清單與爬蟲（不進版控） |
+| `eval/` | 評分；`probe.tsv` 是公開的探測句，其他測試集在 ChiaKey 的 `tmp/` |
+| `base.ref`、`count-tool.ref` | 固定的 V1 commit：詞表與讀音、斷詞工具 |
+
+## 授權
+
+- 建置程式：MIT，見 [LICENSE](LICENSE)。
+- 本專案新建的資料（讀音補充、異體字表、人工 bigram、語料統計）：CC BY 4.0。
+- 沿用 V1 的詞表與讀音依各來源的授權，見 V1 的 [SourceReview](https://github.com/chiakich/ChiaKey-Lexicon/blob/main/Docs/SourceReview.md)。
+- 教育部辭典的讀音照原文保存（CC BY-ND 3.0 TW），修正另存在自建檔。
+
+## 致謝
+
+- **新酷音 / libchewing**、**Rime / rime-essay**、**唯音輸入法 / KeyKey-Boneyard**、**Mozc**、**國家教育研究院《通用詞頻表》**：V1 詞表與讀音的來源，V2 沿用。
+- **行政院、大陸委員會、中央研究院、客家委員會、新北市政府**：依政府資料開放授權條款釋出的新聞稿。
+- **立法院議事暨公報資訊網 / g0v `ly.govapi.tw`**：立法院公報發言。
+- **PTT、噗浪與中文維基百科**：論壇、公開貼文與百科文本；PTT 文本取自 Hugging Face 上的公開資料集。
+- **教育部《國語辭典簡編本》《重編國語辭典修訂本》**：多音詞的標準讀音。姓名標示：中華民國教育部。
+- **g2pW**：多音字讀音標注模型。
+- **OpenCC**：簡體字與異體字對照。
+- **金妤律師**：提供法律交流與意見。惟本致謝不構成其對本專案的正式法律意見、法律代理或任何擔保；本專案資料、授權與使用所生責任均不由其承擔。

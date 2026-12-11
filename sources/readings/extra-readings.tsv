@@ -1,0 +1,4 @@
+# Readings people type that the lexicon lacks, added beside an existing one
+# at the same score. Columns are key codes: new reading, word, existing reading.
+# 地 as a particle typed ㄉㄧ˙ (beside ㄉㄧˋ)
+in	地	:_

@@ -1,0 +1,24 @@
+# Readings people commonly type for a character that the lexicon gives another reading.
+# Every lexicon word reading with the character at the first reading also gets the second,
+# at the same score. Found from the round-2 typing errors (2026-12-11); add a character only
+# when the second reading is how most people say it in that use.
+# character	lexicon reading	also typed
+檔	ㄉㄤˇ	ㄉㄤˋ
+攜	ㄒㄧ	ㄒㄧㄝˊ
+質	ㄓˊ	ㄓˋ
+夾	ㄐㄧㄚˊ	ㄐㄧㄚ
+疵	ㄘ	ㄘˊ
+署	ㄕㄨˋ	ㄕㄨˇ
+檜	ㄎㄨㄞˋ	ㄍㄨㄟˋ
+偕	ㄐㄧㄝ	ㄒㄧㄝˊ
+穹	ㄑㄩㄥ	ㄑㄩㄥˊ
+汐	ㄒㄧˋ	ㄒㄧˊ
+遍	ㄆㄧㄢˋ	ㄅㄧㄢˋ
+斜	ㄒㄧㄚˊ	ㄒㄧㄝˊ
+賺	ㄓㄨㄢˋ	ㄗㄨㄢˋ
+血	ㄒㄩㄝˋ	ㄒㄧㄝˇ
+液	ㄧㄝˋ	ㄧˋ
+薄	ㄅㄛˊ	ㄅㄠˊ
+眶	ㄎㄨㄤˋ	ㄎㄨㄤ
+殼	ㄎㄜˊ	ㄑㄧㄠˋ
+個	ㄍㄜˋ	ㄍㄜ˙

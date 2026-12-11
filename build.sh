@@ -18,6 +18,7 @@ export MAPCAP="${MAPCAP:--8}" SECCAP="${SECCAP:-0.01}" RC_MIN="${RC_MIN:-20}" ST
 export NUM_FOLLOWERS="${NUM_FOLLOWERS:-$COUNTS/num-followers.tsv}"
 export READING_COUNTS="${READING_COUNTS:-$COUNTS/reading-counts.tsv}"
 export WORD_READING_FIXES="${WORD_READING_FIXES:-$S/readings/word-reading-fixes.tsv:$S/readings/extra-readings.tsv:$S/readings/sandhi-readings.tsv:$S/readings/concise-readings.tsv}"
+export CHAR_READINGS="${CHAR_READINGS-$S/readings/char-readings.tsv}"
 export VARIANT_POLICY="${VARIANT_POLICY:-$S/lexicon/opencc-variant-policy.tsv}"
 export OVERLAY="${OVERLAY:-$S/overlays/bigrams.tsv}"
 export HOTWORDS="${HOTWORDS:-$S/hotwords/hotwords.tsv}"
@@ -35,5 +36,6 @@ python3 "$ROOT/tools/merge_variants.py" "$LM-raw" "$LM" | tail -1
 python3 "$ROOT/tools/variant_fill.py" "$LM" "$BASE_LEXICON" | cut -c1-200
 python3 "$ROOT/tools/number_class.py" "$LM" "$BASE_LEXICON" | cut -c1-200
 python3 "$ROOT/tools/build_lexicon.py" "$BASE_LEXICON" "$ROOT/out/$NAME.db" "$LM" "$MU"
+python3 "$ROOT/tools/char_order.py" "$ROOT/out/$NAME.db"
 python3 "$ROOT/tools/finish_tables.py" "$ROOT/out/$NAME.db" "$BASE_LEXICON"
 rm -rf "$LM-raw" "$BASE_LEXICON"

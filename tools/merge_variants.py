@@ -38,10 +38,10 @@ for l in open(src + '/bi.tsv', encoding='utf8'):
     a, b, p = l.rstrip('\n').split('\t')
     if a not in touched and b not in touched: plain.write(l); continue
     ba, bb = variants.get(a, a), variants.get(b, b)
-    joint[(ba, bb)] += float(p) * uni.get(a, 0.0) if a != '<s>' else float(p)
+    joint[(ba, bb)] += float(p) * uni.get(a, 0.0)
 for (a, b), j in joint.items():
-    if a != '<s>' and not merged[a]: continue
-    p = j / merged[a] if a != '<s>' else j
+    if not merged[a]: continue
+    p = j / merged[a]
     plain.write('%s\t%s\t%.6g\n' % (a, b, p)); n += 1
     for v, bv in variants.items():
         if bv == a and v not in dropped: plain.write('%s\t%s\t%.6g\n' % (v, b, p)); n += 1

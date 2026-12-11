@@ -2,7 +2,7 @@
 # log10(mu*Bi + (1-mu)*Uni) and backoff is log10(1-mu), so the walker's
 # max(bigram, unigram + backoff) equals linear interpolation.
 #   build_lexicon.py BASE_DB OUT_DB LM_DIR MU
-# Environment: MAPCAP, SECCAP, READING_COUNTS, RC_MIN, WORD_READING_FIXES, VARIANT_POLICY, OVERLAY, HOTWORDS, START_GAP
+# Environment: MAPCAP, SECCAP, READING_COUNTS, RC_MIN, WORD_READING_FIXES, CHAR_READINGS, VARIANT_POLICY, OVERLAY, HOTWORDS, START_GAP
 import sys, sqlite3, math, shutil, os, bisect
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import variants as V
@@ -98,6 +98,31 @@ for fx in (fixes.split(':') if fixes else []):
         prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, old)]; fixed += 1
 if fixes: print("word readings added", fixed, flush=True)
 
+# Character-level readings people type (檔 as ㄉㄤˋ), spread to every word reading that has
+# the character at the lexicon's reading.
+if env("CHAR_READINGS"):
+    import bpmf
+    alt = {}
+    for l in open(env("CHAR_READINGS"), encoding='utf-8'):
+        if l.startswith('#') or not l.strip(): continue
+        c, a1, a2 = l.rstrip('\n').split('\t'); alt.setdefault(c, []).append((bpmf.qstring(a1), bpmf.qstring(a2)))
+    spread = 0
+    for w, v in list(byword.items()):
+        if not any(c in alt for c in w): continue
+        have = {x[1] for x in v}
+        for rid, q, p in list(v):
+            if len(q) != 2 * len(w): continue
+            new = list(q[i:i + 2] for i in range(0, len(q), 2))
+            for i, c in enumerate(w):
+                for a1, a2 in alt.get(c, ()):
+                    if new[i] == a1: new[i] = a2
+            got = ''.join(new)
+            if got == q or got in have: continue
+            lo = lrow[rid] if rid is not None else math.log10(prob[(w, q)])
+            added.append((got, w, lo)); v.append((None, got, p)); have.add(got)
+            prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
+    print("character readings spread to", spread, "word readings", flush=True)
+
 # The OpenCC t2tw variant policy names a standard form for each pair. It holds
 # unless the corpus clearly writes the other form more often (污染 over 汙染).
 demoted = kept_usage = 0
@@ -128,10 +153,8 @@ for l in open(lmdir + '/bi.tsv', encoding='utf-8'):
     prev, cur, p = l.rstrip('\n').split('\t'); p = float(p)
     rc = readings.get(cur)
     if not rc: continue
-    if prev == '<s>': rp = ['!']; pv = ''
-    else:
-        rp = readings.get(prev); pv = prev
-        if not rp: continue
+    rp = readings.get(prev); pv = prev
+    if not rp: continue
     for qc in rc:
         s = math.log10(mu * (p * share[(cur, qc)]) + (1 - mu) * prob[(cur, qc)])
         for qp in rp:

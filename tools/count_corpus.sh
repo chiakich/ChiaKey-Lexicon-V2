@@ -16,7 +16,7 @@ B="$ROOT/target/release/chiakey-segment"
 
 mkdir -p "$OUT"; T="$OUT/.text"; rm -rf "$T"; mkdir -p "$T"
 trap 'rm -rf "$T"' EXIT
-# Segment with the words in sources/. Stats pack 2026.12.11 used V1's list: pass SEG_LEXICON (sha in BUILD-INFO) to reproduce it.
+# Segment with the words in sources/. Stats pack 2026.12.11 used V1's list (seg-lexicon sha in its BUILD-INFO); later packs use this one.
 if [ -z "${SEG_LEXICON:-}" ]; then
   python3 "$ROOT/tools/make_base.py" "$T/base.db" >&2
   sqlite3 -separator $'\t' "$T/base.db" "select qstring, current, probability from unigrams where probability < 0" > "$T/seg-lexicon.tsv"

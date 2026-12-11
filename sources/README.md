@@ -23,8 +23,8 @@ CIN 字表、標點、聯想詞、預載訊息，照 V1 資料庫原樣保存（
 
 | 路徑 | 內容 | 授權 |
 |---|---|---|
-| `hotwords/` | 熱詞與狀態 | CC BY 4.0 |
-| `readings/` | 讀音補充；`concise-readings.tsv` 取自教育部《國語辭典簡編本》 | CC BY 4.0；簡編本讀音 CC BY-ND 3.0 TW |
+| `hotwords/` | 熱詞（`hotwords.tsv`）與收集程式的觀測狀態（`state.json`） | CC BY 4.0 |
+| `readings/` | 讀音補充；`char-readings.tsv` 是常見打法的字讀音；`concise-readings.tsv` 取自教育部《國語辭典簡編本》 | CC BY 4.0；簡編本讀音 CC BY-ND 3.0 TW |
 | `variants/` | 簡體與日文字形對照（OpenCC 產生） | CC BY 4.0 |
 | `overlays/` | 人工 bigram | CC BY 4.0 |
 

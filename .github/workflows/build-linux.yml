@@ -18,8 +18,8 @@ jobs:
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q zstd sqlite3 libsqlite3-dev clang cmake
-          # the same opencc as the reference build; apt's 1.1.x is older
-          git clone -q --depth 1 --branch ver.1.3.1 https://github.com/BYVoid/OpenCC.git "$RUNNER_TEMP/OpenCC"
+          # pinned; apt's 1.1.x is older and brew moves on its own
+          git clone -q --depth 1 --branch ver.1.4.2 https://github.com/BYVoid/OpenCC.git "$RUNNER_TEMP/OpenCC"
           cmake -S "$RUNNER_TEMP/OpenCC" -B "$RUNNER_TEMP/OpenCC/build" -DCMAKE_BUILD_TYPE=Release -DBUILD_DOCUMENTATION=OFF >/dev/null
           cmake --build "$RUNNER_TEMP/OpenCC/build" -j4 >/dev/null
           sudo cmake --install "$RUNNER_TEMP/OpenCC/build" >/dev/null

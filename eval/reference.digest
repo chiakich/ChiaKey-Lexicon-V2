@@ -1,4 +1,4 @@
-# tools/db_digest.py of the local build d2 (opencc 1.3.1, macOS); CI builds are compared against it
+# tools/db_digest.py of a local build with opencc 1.4.2 (equal to d2 on every eval set); CI builds are compared against it
 BopomofoCorrection-bopomofo-correction-cin	137	28b084f93038abec	68fa38e0c8dc8b37
 Generic-cj-cin	82937	052f4d60c402463e	f70bde5060522e1d
 Generic-simplex-cin	63298	c8389a21408f72d0	c13de9c8a528f089
@@ -6,7 +6,7 @@ Mandarin-bpmf-cin	383375	bed513b16fde0b2c	c2e0ab83c656ff78
 Punctuations-cj-halfwidth-cin	35	c556af808945a5ab	36c90d34c9471703
 Punctuations-cj-mixedwidth-cin	37	cdc8f4c9d2cc4ae3	60585cb54e2508fb
 associated_phrases	4980	2e2275572507a167	96509a33908defe0
-bigrams	21242723	e2ec39264c333a66	e5e0f7deab4d62b2
+bigrams	21243131	88f5d63116a3ccef	df950aeec36da47f
 chiaki_db_metadata	4	587a7c87a412f2e0	b7be32ad029bd801
 chiaki_db_sources	24	b3b360cd628446eb	2bd9b11d72f6825d
 cooked_information	1	1bb0d0608940186a	2e38e77b22c314a4

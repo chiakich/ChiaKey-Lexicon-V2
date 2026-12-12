@@ -5,11 +5,11 @@ Generic-simplex-cin	63298	c8389a21408f72d0	c13de9c8a528f089
 Mandarin-bpmf-cin	383228	dfcd3c48c2e121e2	eee0b0c7ab7d9de7
 Punctuations-cj-halfwidth-cin	35	c556af808945a5ab	36c90d34c9471703
 Punctuations-cj-mixedwidth-cin	37	cdc8f4c9d2cc4ae3	60585cb54e2508fb
-associated_phrases	4982	973d38d409eedfb8	52a350df562a07dc
-bigrams	24991682	f81d4e430031c77b	c409e4c1b966540d
-chiaki_db_metadata	4	dd31ccade7b202d8	b7be32ad029bd801
+associated_phrases	4996	08bc872dc45d5484	14a223b1cce8d2d8
+bigrams	25672009	e0953b73162513f9	41e203101a93ca4c
+chiaki_db_metadata	4	42743c1e1cc484c4	b7be32ad029bd801
 chiaki_db_sources	24	b3b360cd628446eb	2bd9b11d72f6825d
 cooked_information	1	1bb0d0608940186a	2e38e77b22c314a4
 prepopulated_service_data	2	efe6b804a7dd2658	c5db102e9e73fe4f
-single_char_order	39184	f215749e74e68d66	d2e96170f928e1e6
-unigrams	383126	451ce8cf3278f450	31047e2956047436
+single_char_order	39184	d4147404d8c64a0c	d2e96170f928e1e6
+unigrams	383126	451ce8cf3278f450	310defdd4594883a

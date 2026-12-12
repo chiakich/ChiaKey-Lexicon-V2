@@ -25,3 +25,5 @@
 得	ㄉㄜˊ	ㄉㄜ˙
 # 子 as a noun suffix is said ㄗ˙ but often typed ㄗˇ (車子, 杯子); without it the word fails and 仔 takes the slot (2026-12-12: +76 dev, 0 broken)
 子	ㄗ˙	ㄗˇ
+# 囉 as a sentence particle (謝謝囉) is said ˙ㄌㄨㄛ (moedict 囉囉嗦嗦); only the simplified 啰 had that reading
+囉	ㄌㄨㄛˊ	ㄌㄨㄛ˙

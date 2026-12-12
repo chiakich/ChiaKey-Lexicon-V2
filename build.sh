@@ -42,6 +42,7 @@ python3 "$ROOT/tools/merge_variants.py" "$LM-raw" "$LM" | tail -1
 python3 "$ROOT/tools/variant_fill.py" "$LM" "$BASE_LEXICON" | cut -c1-200
 python3 "$ROOT/tools/number_class.py" "$LM" "$BASE_LEXICON" | cut -c1-200
 python3 "$ROOT/tools/build_lexicon.py" "$BASE_LEXICON" "$ROOT/out/$NAME.db" "$LM" "$MU"
+python3 "$ROOT/tools/demote_variants.py" "$ROOT/out/$NAME.db"
 python3 "$ROOT/tools/char_order.py" "$ROOT/out/$NAME.db"
 python3 "$ROOT/tools/finish_tables.py" "$ROOT/out/$NAME.db" "$BASE_LEXICON"
 rm -rf "$LM-raw" "$BASE_LEXICON"

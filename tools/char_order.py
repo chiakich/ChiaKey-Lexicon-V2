@@ -32,10 +32,14 @@ for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'so
     try: q = bpmf.qstring(r)
     except Exception: continue
     eten[q] = {c: i for i, c in enumerate(dict.fromkeys(cs))}
+# simplified and Japanese forms after every Big5 character (tools/demote_variants.py)
+var = set()
+for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sources', 'variants', 'simplified.tsv'), encoding='utf-8'):
+    if not l.startswith('#') and '\t' in l: var.add(l.split('\t')[0])
 out = []
 for q, v in single.items():
     e = eten.get(q, {})
-    for i, w in enumerate(sorted(v, key=lambda w: (e.get(w, len(e)), -use[(w, q)], -v[w], w))):
+    for i, w in enumerate(sorted(v, key=lambda w: (w in var, e.get(w, len(e)), -use[(w, q)], -v[w], w))):
         out.append((q, w, i))
 db.execute("drop table if exists single_char_order")
 db.execute("create table single_char_order (qstring text not null, current text not null, rank integer not null, primary key (qstring, current))")

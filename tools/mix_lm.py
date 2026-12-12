@@ -22,4 +22,5 @@ with open(out + '/bi.tsv', 'w', encoding='utf-8') as f:
     for (x, y), j in bt.items():
         if um.get(x): f.write(f'{x}\t{y}\t{j / um[x]:.6g}\n')
 if os.path.exists(o + '/uni-start.tsv'): shutil.copy(o + '/uni-start.tsv', out)
+if os.path.exists(o + '/uni-end.tsv'): shutil.copy(o + '/uni-end.tsv', out)
 print('mixed', len(um), 'words')

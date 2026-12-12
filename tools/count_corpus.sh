@@ -28,7 +28,10 @@ while IFS=$'\t' read -r src prep paths; do
   case "$src" in ''|'#'*) continue;; esac
   files=(); for p in $paths; do files+=("$CORPUS_ROOT/$p"); done
   for f in "${files[@]}"; do
-    if [ -d "$f" ]; then (cd "$f" && shasum -a 256 out*.tsv | sed "s|  |  $src/|") >> "$OUT/inputs.sha256"
+    if [ -d "$f" ] && [ "$prep" = judgment ]; then
+      # one hash per month directory, over its judgments' own hashes
+      echo "$(cd "$f" && find . -name '*.json' | LC_ALL=C sort | tr '\n' '\0' | xargs -0 shasum -a 256 | shasum -a 256 | cut -d' ' -f1)  $src/$(basename "$f")" >> "$OUT/inputs.sha256"
+    elif [ -d "$f" ]; then (cd "$f" && shasum -a 256 out*.tsv | sed "s|  |  $src/|") >> "$OUT/inputs.sha256"
     else echo "$(shasum -a 256 < "$f" | cut -d' ' -f1)  $src/$(basename "$f")" >> "$OUT/inputs.sha256"; fi
   done
   case "$prep" in
@@ -38,6 +41,7 @@ while IFS=$'\t' read -r src prep paths; do
     ptt-split)
       [ -f "$T/ptt-body.txt" ] || python3 -I "$ROOT/tools/split_ptt.py" "${files[0]}" "$T" >&2
       text=("$T/$src.txt") ;;
+    judgment) python3 -I "$ROOT/tools/judgment_prep.py" "$T/$src.txt" "${files[@]}" >&2; text=("$T/$src.txt") ;;
     goss24) python3 -I "$ROOT/tools/goss24_prep.py" "${files[0]}" "$T/goss24.txt" >&2; text=("$T/goss24.txt") ;;
     plurk-crawl) CRAWL="$src"
       python3 -I "$ROOT/tools/plurk_prep.py" "${files[0]}" "$T/cap1000.txt" 1000 >&2
@@ -61,5 +65,6 @@ if [ -n "$CRAWL" ]; then
   tail -n +2 "$OUT/plurk-crawl-full.pairs.tsv" | awk -F'\t' -v k=$((${#SOURCES[@]}+1)) 'NF>=4 && $4>=2{print $1"\t"$2"\t"k"\t"$3}' \
     | LC_ALL=C sort -t$'\t' -k1,1 -k2,2 | LC_ALL=C sort -m -t$'\t' -k1,1 -k2,2 "$OUT/all-sorted.tsv" - > "$OUT/all-c4.tsv"
 fi
+python3 -I "$ROOT/tools/end_counts.py" "$OUT" "${SOURCES[@]}" ${CRAWL:+"$CRAWL=plurk-crawl-full.pairs.tsv"}
 { echo "seg-lexicon  $(shasum -a 256 < "$SEG_LEXICON" | cut -d' ' -f1)"; echo "count-tool  $(git -C "$ROOT" rev-parse HEAD)"; } > "$OUT/build-info.txt"
 echo "sources: ${SOURCES[*]} ${CRAWL}" >&2

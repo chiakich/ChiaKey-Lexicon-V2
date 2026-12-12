@@ -17,7 +17,7 @@ source<TAB>prep<TAB>path [path...]
 ```
 
 - `path` 相對於 `CORPUS_ROOT`；多個檔案算同一個來源。
-- `prep`：`plain`（直接計數）、`ptt-split`、`goss24`、`plurk-crawl`，見下。
+- `prep`：`plain`（直接計數）、`ptt-split`、`goss24`、`judgment`、`plurk-crawl`，見下。
 
 ## 各來源
 
@@ -30,6 +30,7 @@ source<TAB>prep<TAB>path [path...]
 | `wiki` | 中文維基百科，臺灣正體 | 維基百科 dump 轉臺灣正體，取一萬篇條目，一段一行 | `plain` |
 | `plurk` | 噗浪舊樣本：熱門、匿名、公開個人頁的公開噗文 | 已由 `p4cap1000` 取代，可省略 | `plain` |
 | `goss24` | PTT 八卦板問答 | Hugging Face 上的 PTT Gossiping 問答資料集（JSON 陣列，每筆 `article_id`、`question`、`answer`） | `goss24` |
+| `judicial` | 司法院裁判書（2024 年 1–3 月） | 司法院資料開放平臺的每月裁判書包（會員下載，RAR 內每則一個 JSON），解開後一個月一個目錄 | `judgment` |
 | `p4cap1000` | 噗浪公開噗文與回覆 | 爬蟲，格式見下 | `plurk-crawl` |
 
 ### `ptt-split`
@@ -41,6 +42,12 @@ source<TAB>prep<TAB>path [path...]
 ### `goss24`
 
 `tools/goss24_prep.py`：每篇文章的 `question` 只取一次，每則 `answer` 一行，只保留含 2 個以上漢字的文字。
+
+### `judgment`
+
+`tools/judgment_prep.py` 讀每則的 `JFULL`：接回固定寬度的斷行，略過「主文」或「理由」之前的案號與當事人欄，按句號、問號、驚嘆號切句，丟掉以當事人稱謂或「中華民國」等開頭的句子。同一個月內已出現三次以上的子句不再計入，免得制式文字主導計數。檔案依路徑排序讀取，結果固定。
+
+權重 0.01：三個月約 1.4 億詞，是新聞的十幾倍，權重高了會壓過聊天用語。2026 年的裁判書另做成測試集，不進計數。
 
 ### `plurk-crawl`
 

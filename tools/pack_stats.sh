@@ -9,6 +9,8 @@ T="$(mktemp -d)"; trap 'rm -rf "$T"' EXIT
 cp "$C"/all-c4.tsv "$C"/uni-*.tsv "$T/"
 # sentence-start counts, in packs from 2026-12-12 on
 cp "$C"/start-*.tsv "$T/" 2>/dev/null || true
+# sentence-end counts, in packs after stats-2026.12.11c
+cp "$C"/end-*.tsv "$T/" 2>/dev/null || true
 for f in reading-counts.tsv num-followers.tsv; do
   if [ -f "$C/$f" ]; then cp "$C/$f" "$T/"; else cp "$ROOT/data/counts/$f" "$T/"; fi
 done

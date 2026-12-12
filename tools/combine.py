@@ -57,3 +57,22 @@ if SC:
     with open(dst + '/uni-start.tsv', 'w', encoding='utf8') as f:
         for w, p in base.items(): f.write('%s\t%.6g\n' % (w, mix * st.get(w, 0.0) / runs + (1 - mix) * p))
     print('start counts', len(st), 'runs', int(runs))
+
+# How often each word ends a Han run (end-SOURCE.tsv from tools/end_counts.py), over its token
+# count, smoothed toward the mean by END_SMOOTH tokens: rare words' ratios are noise
+# (菜粥 and 庭師 end runs as often as they appear).
+EC = os.environ.get('END_COUNTS', '')
+if EC:
+    A = float(os.environ.get('END_SMOOTH', '200')); tok = {}; end = {}
+    for i, name in enumerate(SOURCES):
+        for n, l in enumerate(open(os.path.dirname(src) + '/uni-%s.tsv' % name, encoding='utf8')):
+            if n == 0: continue
+            w, c = l.split('\t')[:2]; tok[w] = tok.get(w, 0.0) + W[i] * int(c)
+        for l in open(EC + '/end-%s.tsv' % name, encoding='utf8'):
+            if l.startswith('#'): continue
+            w, c = l.split('\t')[:2]; end[w] = end.get(w, 0.0) + W[i] * int(c)
+    mean = sum(end.values()) / sum(tok.values())
+    with open(dst + '/uni-end.tsv', 'w', encoding='utf8') as f:
+        f.write('#mean\t%.6g\n' % mean)
+        for w, t in tok.items(): f.write('%s\t%.6g\n' % (w, (end.get(w, 0.0) + A * mean) / (t + A)))
+    print('end prior', len(tok), 'mean', round(mean, 4))

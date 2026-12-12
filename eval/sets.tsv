@@ -10,3 +10,5 @@ round2	$T/v2-llm-eval-20261210/round2/gold.tsv
 fair-a	$T/fair-eval/fresh-2026-12.gold.tsv
 fair-b	$T/fair-eval/fresh-2026-12-b.gold.tsv
 probe	$E/probe.tsv
+formal	$T/benchmark/goldsets/gold-formal-2026.tsv
+judicial	$T/benchmark/goldsets/gold-judicial-2026.tsv

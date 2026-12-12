@@ -2,7 +2,7 @@
 # log10(mu*Bi + (1-mu)*Uni) and backoff is log10(1-mu), so the walker's
 # max(bigram, unigram + backoff) equals linear interpolation.
 #   build_lexicon.py BASE_DB OUT_DB LM_DIR MU
-# Environment: MAPCAP, SECCAP, READING_COUNTS, RC_MIN, WORD_READING_FIXES, CHAR_READINGS, VARIANT_POLICY, OVERLAY, HOTWORDS, START_GAP
+# Environment: MAPCAP, SECCAP, READING_COUNTS, RC_MIN, WORD_READING_FIXES, CHAR_READINGS, VARIANT_POLICY, OVERLAY, HOTWORDS, START_GAP, END_WEIGHT, END_FLOOR
 import sys, sqlite3, math, shutil, os, bisect
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import variants as V
@@ -205,5 +205,19 @@ db.execute("delete from bigrams where previous = ''")
 db.executemany("insert into bigrams values(?,?,?,?)", rows_s)
 db.execute("update unigrams set backoff=? where qstring='!'", (bo - gap,))
 n += len(rows_s); print("start-prior rows", len(rows_s), flush=True)
+
+# The EOS node ($) scores END_WEIGHT * log10 P(run ends | last word) through rows with current ''.
+# Every word gets a row and $'s own unigram drops to END_FLOOR, so the flat backoff never wins.
+ew = float(env('END_WEIGHT', '0.5'))
+if ew > 0 and os.path.exists(lmdir + '/uni-end.tsv'):
+    pe = {}
+    for l in open(lmdir + '/uni-end.tsv', encoding='utf-8'):
+        w, p = l.rstrip('\n').split('\t'); pe[w] = float(p)
+    mean = pe.pop('#mean')
+    rows_e = [(q + ' $', w, '', min(ew * math.log10(pe.get(w, mean)), -0.0001))
+              for q, w in db.execute("select qstring, current from unigrams where probability < 0 and qstring not in ('!', '$') and current <> ''")]
+    db.executemany("insert into bigrams values(?,?,?,?)", rows_e)
+    db.execute("update unigrams set probability=? where qstring='$'", (float(env('END_FLOOR', '-5')),))
+    n += len(rows_e); print("end-prior rows", len(rows_e), flush=True)
 db.commit(); db.execute("vacuum"); db.close()
 print("bigram rows", n, "size MB", os.path.getsize(out_db) >> 20)

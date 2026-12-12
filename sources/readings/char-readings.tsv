@@ -23,3 +23,5 @@
 個	ㄍㄜˋ	ㄍㄜ˙
 # 得 as a complement is said ㄉㄜ˙; V1 assumed it is typed ㄉㄜˊ (reading-aliases.tsv), but LINE users type 記得 with ㄉㄜ˙
 得	ㄉㄜˊ	ㄉㄜ˙
+# 子 as a noun suffix is said ㄗ˙ but often typed ㄗˇ (車子, 杯子); without it the word fails and 仔 takes the slot (2026-12-12: +76 dev, 0 broken)
+子	ㄗ˙	ㄗˇ

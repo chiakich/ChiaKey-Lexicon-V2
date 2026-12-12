@@ -25,21 +25,23 @@ for q, w, p in rows:
     if len(w) == 1 and len(q) == 2: single[q][w] = max(p, single[q].get(w, -99))
 # 傳統注音 picks one syllable at a time, so it shows the 倚天 DOS (ㄅ半) order users know;
 # characters that order lacks follow, by usage
+# CHAR_ORDER picks the table (build.sh); the user rule is the IMD order exactly, nothing reordered within it
+order_file = os.environ.get('CHAR_ORDER') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sources', 'order', 'eten-dos-order.tsv')
 eten = {}
-for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sources', 'order', 'eten-dos-order.tsv'), encoding='utf8'):
+for l in open(order_file, encoding='utf8'):
     if l.startswith('#'): continue
     r, cs = l.rstrip('\n').split('\t')
     try: q = bpmf.qstring(r)
     except Exception: continue
     eten[q] = {c: i for i, c in enumerate(dict.fromkeys(cs))}
-# simplified and Japanese forms after every Big5 character (tools/demote_variants.py)
+# after the order table's own characters: Big5 by usage, then simplified and Japanese forms
 var = set()
 for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sources', 'variants', 'simplified.tsv'), encoding='utf-8'):
     if not l.startswith('#') and '\t' in l: var.add(l.split('\t')[0])
 out = []
 for q, v in single.items():
     e = eten.get(q, {})
-    for i, w in enumerate(sorted(v, key=lambda w: (w in var, e.get(w, len(e)), -use[(w, q)], -v[w], w))):
+    for i, w in enumerate(sorted(v, key=lambda w: (w not in e, e.get(w, 0), w in var, -use[(w, q)], -v[w], w))):
         out.append((q, w, i))
 db.execute("drop table if exists single_char_order")
 db.execute("create table single_char_order (qstring text not null, current text not null, rank integer not null, primary key (qstring, current))")

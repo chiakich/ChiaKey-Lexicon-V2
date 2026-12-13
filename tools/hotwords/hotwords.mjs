@@ -332,46 +332,24 @@ async function refresh(options) {
 }
 
 async function fetchGoogleTrends({ geo, hl, windowHours }) {
-  const pageUrl = `https://trends.google.com/trending?geo=${encodeURIComponent(geo)}&hl=${encodeURIComponent(hl)}`;
+  const pageUrl = `https://trends.google.com/trending?geo=${encodeURIComponent(geo)}&hl=${encodeURIComponent(hl)}&hours=${windowHours}`;
   const html = await fetchText(pageUrl, {
     headers: { "user-agent": "Mozilla/5.0" },
   });
-  const sid = html.match(/"FdrFJe":"([^"]+)"/)?.[1];
-  const bl = html.match(/"cfb2h":"([^"]+)"/)?.[1];
-  if (!sid || !bl) {
-    throw new Error(`Unable to find Google Trends request tokens: sid=${Boolean(sid)} bl=${Boolean(bl)}`);
-  }
+  return parseTrendingPage(html);
+}
 
-  const rpcUrl = new URL("https://trends.google.com/_/TrendsUi/data/batchexecute");
-  rpcUrl.searchParams.set("rpcids", "i0OFE");
-  rpcUrl.searchParams.set("source-path", "/trending");
-  rpcUrl.searchParams.set("f.sid", sid);
-  rpcUrl.searchParams.set("bl", bl);
-  rpcUrl.searchParams.set("hl", hl);
-  rpcUrl.searchParams.set("_reqid", "1");
-  rpcUrl.searchParams.set("rt", "c");
-
-  const requestPayload = JSON.stringify([
-    [["i0OFE", JSON.stringify([null, null, geo, 0, hl, windowHours, 1]), null, "generic"]],
-  ]);
-  const body = new URLSearchParams({ "f.req": requestPayload });
-  const text = await fetchText(rpcUrl.toString(), {
-    method: "POST",
-    headers: {
-      "content-type": "application/x-www-form-urlencoded;charset=UTF-8",
-      "x-same-domain": "1",
-      referer: pageUrl,
-      "user-agent": "Mozilla/5.0",
-    },
-    body,
-  });
-  const line = text.split("\n").find((item) => item.startsWith('[["wrb.fr","i0OFE"'));
-  if (!line) {
-    throw new Error("Google Trends response did not include the i0OFE payload");
+// The trending page stopped calling the i0OFE RPC in 2026-12 and now inlines the same rows as ds:0.
+function parseTrendingPage(html) {
+  const match = html.match(/AF_initDataCallback\(\{key: 'ds:0'[\s\S]*?data:([\s\S]*?), sideChannel: \{\}\}\);<\/script>/);
+  if (!match) {
+    throw new Error("Google Trends page did not include the ds:0 trending data");
   }
-  const outer = JSON.parse(line);
-  const payload = JSON.parse(outer[0][2]);
-  const rows = payload[1] || [];
+  const payload = JSON.parse(match[1]);
+  const rows = payload?.[1];
+  if (!Array.isArray(rows)) {
+    throw new Error("Google Trends ds:0 data did not include a row list");
+  }
   return rows
     .map((row) => ({
       term: row[0],
@@ -1441,4 +1419,4 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   });
 }
 
-export { filterShiftedPttFragments, shouldEmitSignal };
+export { filterShiftedPttFragments, parseTrendingPage, shouldEmitSignal };

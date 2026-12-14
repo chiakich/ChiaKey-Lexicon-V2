@@ -192,14 +192,14 @@ if env("OVERLAY"):
 
 # Sentence starts read BOS rows (previous '') in place of the unigram: each word's final
 # score rescaled by its start/overall mass ratio, so reading shares and fixes carry over.
-# <= 0: a punctuation table's first choice has probability 0 and needs its row too.
+# Every word gets a row: punctuation first choices sit at 0 or above and need theirs too.
 # BOS's backoff drops by START_GAP so the unigram cannot win a start back through max().
 st = {}
 for l in open(lmdir + '/uni-start.tsv', encoding='utf-8'):
     w, p = l.rstrip('\n').split('\t'); st[w] = float(p)
 bo = math.log10(1 - mu); gap = float(env('START_GAP', '3'))
 rows_s = []
-for q, w, p in db.execute("select qstring, current, probability from unigrams where probability <= 0 and qstring <> '!' and current <> ''"):
+for q, w, p in db.execute("select qstring, current, probability from unigrams where qstring <> '!' and current <> ''"):
     r = math.log10(st[w] / uni0[w]) if st.get(w, 0) > 0 and uni0.get(w, 0) > 0 else 0.0
     rows_s.append(('! ' + q, '', w, min(p + r + bo, -0.0001)))
 db.execute("delete from bigrams where previous = ''")
@@ -216,7 +216,7 @@ if ew > 0 and os.path.exists(lmdir + '/uni-end.tsv'):
         w, p = l.rstrip('\n').split('\t'); pe[w] = float(p)
     mean = pe.pop('#mean')
     rows_e = [(q + ' $', w, '', min(ew * math.log10(pe.get(w, mean)), -0.0001))
-              for q, w in db.execute("select qstring, current from unigrams where probability <= 0 and qstring not in ('!', '$') and current <> ''")]
+              for q, w in db.execute("select qstring, current from unigrams where qstring not in ('!', '$') and current <> ''")]
     db.executemany("insert into bigrams values(?,?,?,?)", rows_e)
     db.execute("update unigrams set probability=? where qstring='$'", (float(env('END_FLOOR', '-5')),))
     n += len(rows_e); print("end-prior rows", len(rows_e), flush=True)

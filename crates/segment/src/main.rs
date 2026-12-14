@@ -105,11 +105,48 @@ fn extract(args: &[String]) -> Result<(), Box<dyn std::error::Error>> {
     Ok(())
 }
 
+// One line per word trigram inside a Han run; the caller counts them with sort | uniq -c,
+// because ptt-body alone has far more distinct trigrams than fit in memory.
+fn trigrams(args: &[String]) -> Result<(), Box<dyn std::error::Error>> {
+    let mut lexicon_path = None;
+    let mut corpora = Vec::new();
+    let mut iter = args.iter();
+    while let Some(arg) = iter.next() {
+        match arg.as_str() {
+            "--lexicon" => lexicon_path = iter.next().cloned(),
+            other => corpora.push(other.to_string()),
+        }
+    }
+    let lexicon = load_lexicon(&lexicon_path.ok_or("--lexicon required")?)?;
+    let stdout = std::io::stdout();
+    let mut out = BufWriter::new(stdout.lock());
+    let mut run = Vec::<char>::new();
+    for corpus in &corpora {
+        for line in BufReader::new(File::open(corpus)?).lines() {
+            let line = line?;
+            for c in line.trim().chars().chain(std::iter::once(' ')) {
+                if is_han(c) {
+                    run.push(c);
+                    continue;
+                }
+                if run.len() >= 3 {
+                    for w in segment(&run, &lexicon).windows(3) {
+                        writeln!(out, "{}\t{}\t{}", w[0], w[1], w[2])?;
+                    }
+                }
+                run.clear();
+            }
+        }
+    }
+    Ok(())
+}
+
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let args: Vec<String> = env::args().skip(1).collect();
     match args.first().map(String::as_str) {
         Some("extract") => extract(&args[1..]),
         Some("unigrams") => unigram_counts::unigrams(&args[1..]),
-        _ => Err("usage: chiakey-segment extract|unigrams --lexicon FILE --out FILE CORPUS...".into()),
+        Some("trigrams") => trigrams(&args[1..]),
+        _ => Err("usage: chiakey-segment extract|unigrams|trigrams --lexicon FILE [--out FILE] CORPUS...".into()),
     }
 }

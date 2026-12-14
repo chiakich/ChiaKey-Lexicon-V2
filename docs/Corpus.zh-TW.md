@@ -58,6 +58,10 @@ source<TAB>prep<TAB>path [path...]
 - `drop_gold_rows.py`：凡含有測試集某列（6 字以上）的一整行都丟掉，免得測試句進入計數。測試集是私有的，所以這兩份計數無法只靠本專案重現，但輸入檔的雜湊記在 `inputs.sha256`。
 - 權重：`law` 0.1（法條用語特殊，拉高會讓正式文體集變差），`press` 6（12 時聊天類明顯變差）。
 
+### 詞 trigram（format 3）
+
+`STEPS=trigrams GOLD_ROOT=<引擎 repo 的 tmp/> tools/count_corpus.sh OUT` 為 `TRIGRAM_SOURCES`（預設 `news,ly,ptt-body,wiki,plurk,ptt-push,goss24,p4cap1000,press`）各寫一個 `tri-<來源>.tsv`（前前詞、前詞、詞、次數）。文字先經 `drop_gold_rows.py`，同一來源出現兩次以上才寫出。只給 `STEPS=trigrams` 時不重算其他計數，可以用統計包原本的斷詞詞表（`SEG_LEXICON`，見統計包 `BUILD-INFO` 的雜湊）補出一份加掛的 trigram 計數；`STEPS=pairs,trigrams` 兩者都算。
+
 ### `plurk-crawl`
 
 目錄下的 `out*.tsv`，每列一行清理過的文字：

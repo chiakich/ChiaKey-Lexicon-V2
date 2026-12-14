@@ -1,0 +1,5 @@
+# Probes only format 3 packages carry: the walker gets them wrong without chars.ckc and trigrams.ckt.
+# Written for this file (2026-12-14), not taken from any gold set; both fail on the format 2 package.
+# readings	expected	guessed_readings
+z? |J nq 3> 0_ 6d EE 6d GL	敵人的攻勢越來越強	0
+=f 5_ uT cf ]O Md G: BW Dk	會議改到禮拜三早上	0

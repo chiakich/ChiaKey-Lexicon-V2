@@ -2,7 +2,8 @@
 # built: the preferred form gets the combined mass and all the context rows.
 # Characters: pronoun variants. Words: spellings of the same word.
 CHARS = {'她': '他', '它': '他', '牠': '他', '祂': '他', '妳': '你'}
-WORDS = [('甚麼', '什麼')]
+# 糉: libchewing's LM spells every 粽 this way, so its rows put 吃糉 ahead of 吃粽子
+WORDS = [('甚麼', '什麼'), ('糉', '粽')]
 
 # Simplified-only characters (not in Big5; table made from the lexicon with
 # OpenCC s2t). A little simplified text in the corpus otherwise gives 个 its

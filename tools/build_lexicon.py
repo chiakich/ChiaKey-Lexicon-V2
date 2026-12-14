@@ -15,6 +15,14 @@ uni0 = {}
 for l in open(lmdir + '/uni.tsv', encoding='utf-8'):
     w, p = l.rstrip('\n').split('\t'); uni0[w] = float(p)
 rows = db.execute("select rowid, qstring, current, probability from unigrams where probability < 0").fetchall()
+_extras = set()
+for _l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sources', 'lexicon', 'chiaki-punctuation-extras.tsv'), encoding='utf-8'):
+    if not _l.startswith('#') and _l.strip(): _extras.add(tuple(_l.split('\t')[:2]))
+extra_rows = sorted((r for r in rows if (r[1], r[2]) in _extras), key=lambda r: r[0])
+rows = [r for r in rows if (r[1], r[2]) not in _extras]
+qrows = {}
+for rid, q, w, p in rows:
+    if q.startswith('_punctuation_'): qrows.setdefault(q, []).append(rid)
 byword = {}
 for rid, q, w, p in rows: byword.setdefault(w, []).append((rid, q, p))
 
@@ -145,6 +153,17 @@ if policy:
         if lrow[rv] > lrow[rb] - 0.3:
             lrow[rv] = lrow[rb] - 0.3; prob[(w, q)] = 10 ** lrow[rv]; demoted += 1
     print("variant policy: demoted", demoted, "left to usage", kept_usage, flush=True)
+
+# Candidates added to punctuation keys go after the existing ones in file order. They stay out of
+# the rescoring above, which would tie these unseen symbols and move their symbol-table rows.
+pext = {}
+for rid, q, w, p in extra_rows:
+    pext.setdefault(q, []).append(rid)
+for q, rids in pext.items():
+    old = [lrow[r] for r in qrows.get(q, []) if r in lrow]
+    start = min(old) if old else -8.0
+    for i, rid in enumerate(rids):
+        lrow[rid] = start - 1e-4 * (i + 1)
 
 upd = [(l, rid) for rid, l in lrow.items()]
 db.executemany("update unigrams set probability=? where rowid=?", upd)

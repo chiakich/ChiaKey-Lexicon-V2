@@ -56,7 +56,7 @@ jobs:
       - name: Sign
         env:
           LEXICON_SIGNING_KEY: ${{ secrets.LEXICON_SIGNING_KEY }}
-        run: tools/sign_manifest.sh pkg
+        run: for d in pkg/f*/; do tools/sign_manifest.sh "$d"; done
       # kept for a few days so a failed draft step does not cost a rebuild
       - uses: actions/upload-artifact@v7
         with:
@@ -68,13 +68,26 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           v="${{ inputs.version }}"
-          cp pkg/manifest.json pkg/manifest-f2.json
-          cp pkg/manifest.json.sig pkg/manifest-f2.json.sig
+          # One flat set of assets: every format's pointer, the newest format's manifest as manifest.json,
+          # and each data file once (the formats share lexicon.db and bigrams.ckb byte for byte).
+          mkdir rel
+          formats=()
+          for d in pkg/f*/; do
+            f="${d%/}"; f="${f##*/f}"; formats+=("$f")
+            cp "$d/manifest.json" "rel/manifest-f$f.json"
+            cp "$d/manifest.json.sig" "rel/manifest-f$f.json.sig"
+            for n in $(python3 -c 'import json,sys; print(" ".join(x["name"] for x in json.load(open(sys.argv[1]))["files"]))' "$d/manifest.json"); do
+              if [ -f "rel/$n" ]; then cmp "rel/$n" "$d/$n"; else cp "$d/$n" "rel/$n"; fi
+            done
+          done
+          newest="$(printf '%s\n' "${formats[@]}" | sort -n | tail -1)"
+          cp "rel/manifest-f$newest.json" rel/manifest.json
+          cp "rel/manifest-f$newest.json.sig" rel/manifest.json.sig
           # tag the built commit explicitly; creating it through the release API was refused (403) once main had moved on
           git tag "$v" "$GITHUB_SHA"
           git push origin "refs/tags/$v"
           gh release create "$v" --draft --verify-tag --title "$v" \
-            --notes "Lexicon package $v (format 2), signed with $(python3 -c 'import json;print(json.load(open("pkg/manifest.json"))["key_id"])'). Built from $GITHUB_SHA with engine $(awk '$1=="commit"{print $2}' engine.lock).
+            --notes "Lexicon package $v (formats ${formats[*]}), signed with $(python3 -c 'import json;print(json.load(open("rel/manifest.json"))["key_id"])'). Built from $GITHUB_SHA with engine $(awk '$1=="commit"{print $2}' engine.lock).
 
           Each source keeps its own licence: words and readings from libchewing-data (LGPL-2.1-or-later) and rime-essay (LGPL-3.0), the libchewing language model (CC BY 4.0), KeyKey and Mozc (BSD-3-Clause), the 倚天 DOS single-character order via vChewing (MIT), MOE readings (CC BY-ND 3.0 TW, unmodified), corpus statistics from Taiwan government open data under the Open Government Data License v1 (Executive Yuan and other agencies, Legislative Yuan, Judicial Yuan), and this project's own data (CC BY 4.0). Details and licence texts: https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/sources/README.md" \
-            pkg/manifest.json pkg/manifest.json.sig pkg/manifest-f2.json pkg/manifest-f2.json.sig pkg/lexicon.db pkg/bigrams.ckb
+            rel/*

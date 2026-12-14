@@ -234,6 +234,7 @@ ChiaKey-Lexicon-V2/
 ### 階段 4：package
 - `lexicon.db`：unigrams、parameters，以及由 `sources/engine` 產生的非語言模型表。
 - 另外產出 `bigrams.ckb` 和 `manifest.json`。
+- format 3 另有 `chars.ckc`（字對）與 `trigrams.ckt`（詞 trigram），見 9.6。`tools/package.sh` 寫出 `OUT/f2` 與 `OUT/f3` 兩個套件，共用同一份 `lexicon.db` 與 `bigrams.ckb`；release 把兩者攤平成一組 asset，`manifest.json` 是 format 3 的。
 - 契約的權威文件是 ChiaKey 的 `Docs/LexiconV2Contract.md`。manifest 帶契約版本和最低引擎版本，引擎遇到不相容的詞庫就拒絕載入。
 
 ### 階段 5：eval
@@ -332,6 +333,14 @@ ChiaKey-Lexicon-V2/
 - walker 對多音節詞每多一個音節加 `phrase_length_bonus`。V1 用 1.0；V2 由詞庫的 parameters 表帶（`sources/parameters.tsv`），引擎讀套件裡的值。
 - 用逐句路徑分數（ChiaKey #75 的 `--explain`）看 round2：146 句錯誤全部是分數輸，沒有組不出來的；其中 13 句是錯的路徑靠較長的詞勝出（需提供、第三張、門市）。
 - dev 掃描（對 1.0）：0.8 多對 39／多錯 23，0.7 61／33，0.5 99／64，0.4 123／86，0.3 142／112，0.2 157／144。0.4～0.7 都明顯較好，取 0.5。熱詞單打不受影響（1,697）。replay（neutral，學習兩輪）：手動選字 258→256、58→54，學習沒有變差。
+
+### 9.6 字對補底與詞 trigram（2026-12-14，format 3）
+- 兩種新資料，各成一檔，以 format 3 套件發佈；format 2 套件與舊引擎不受影響（舊引擎不認得的參數直接忽略，新引擎沒有這兩檔時權重無作用，dev 0 修 0 壞）。
+- **字對（`chars.ckc`）**：前詞最後一字與此詞第一字的 PMI（log10），只在這一步沒有已存 bigram 時加上，權重 `char_pair_weight` 0.15，表裡沒有的字對給 `char_pair_unseen` -1.5。由統計包現有的 `all-c4.tsv`（跨詞）與 `uni-*.tsv`（詞內）算出，按 `build.sh` 的來源權重加權，310 萬對。
+- **詞 trigram（`trigrams.ckt`）**：bonus = log10 P(t | q p) − log10 P(t | p)，權重 `trigram_weight` 0.75。計數來自 `count_corpus.sh STEPS=trigrams`（先丟掉含測試集列的整行，同一來源出現兩次以上才計），只留原始次數 ≥ 3 且 |bonus| ≥ 0.3 的條目，297 萬條；分母只用有 trigram 計數的來源。`judicial`、`law` 不計 trigram。
+- 兩張表都由 `tools/context_tables.py` 在 `build.sh` 的最後產生，統計包有 `tri-*.tsv` 時才有 format 3。
+- dev（fold2 詞庫，5064 詞表斷詞的 trigram 計數）：修好 263、改壞 88（chat +53、news +54、PK +13、judicial +55）。學習重播 LINE d1 兩輪的手動選字 1090 → 1052、226 → 223。每鍵平均 0.090 → 0.131 ms、p95 0.43 → 0.65 ms。
+- 試過沒採用：HPLT 新聞與部落格當新來源（新聞 +4～+11 不顯著，部落格 −74～−223）；HPLT 新聞併進 trigram 表（dev +19，但 Dcard 的進步有新聞重疊，先不放）。
 
 ### 9.3 人工 bigram
 - V1 的 11,104 列人工 bigram（web-overlay、modern-overlay）不帶到 V2：拿掉後 11 組題庫修好 13 句、弄壞 11 句，沒有幫助。

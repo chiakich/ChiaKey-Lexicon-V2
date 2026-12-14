@@ -339,7 +339,8 @@ ChiaKey-Lexicon-V2/
 - **字對（`chars.ckc`）**：前詞最後一字與此詞第一字的 PMI（log10），只在這一步沒有已存 bigram 時加上，權重 `char_pair_weight` 0.15，表裡沒有的字對給 `char_pair_unseen` -1.5。由統計包現有的 `all-c4.tsv`（跨詞）與 `uni-*.tsv`（詞內）算出，按 `build.sh` 的來源權重加權，310 萬對。
 - **詞 trigram（`trigrams.ckt`）**：bonus = log10 P(t | q p) − log10 P(t | p)，權重 `trigram_weight` 0.75。計數來自 `count_corpus.sh STEPS=trigrams`（先丟掉含測試集列的整行，同一來源出現兩次以上才計），只留原始次數 ≥ 3 且 |bonus| ≥ 0.3 的條目，297 萬條；分母只用有 trigram 計數的來源。`judicial`、`law` 不計 trigram。
 - 兩張表都由 `tools/context_tables.py` 在 `build.sh` 的最後產生，統計包有 `tri-*.tsv` 時才有 format 3。
-- dev（fold2 詞庫，5064 詞表斷詞的 trigram 計數）：修好 263、改壞 88（chat +53、news +54、PK +13、judicial +55）。學習重播 LINE d1 兩輪的手動選字 1090 → 1052、226 → 223。每鍵平均 0.090 → 0.131 ms、p95 0.43 → 0.65 ms。
+- dev（fold2 詞庫）：修好 263、改壞 88（chat +53、news +54、PK +13、judicial +55）。trigram 計數用統計包 12.12b 的斷詞詞表（b6ce…）重數，表和實驗用的 5064 詞表數出來的逐位元相同。
+- Project-Key fair 集（官方寬鬆計分，同一次建置的 f2 → f3，2026-12-14）：全部 1,464 → 1,483（89.9% → 91.0%，+23／−4），口語 92.6 → 93.7%、新聞 86.8 → 87.9%。dev 半參與過選擇（+15／−1）；test 半 90.9 → 91.5%（+8／−3，p=0.23），這是 test 半第二次被看。學習重播 LINE d1 兩輪的手動選字 1090 → 1052、226 → 223。每鍵平均 0.090 → 0.131 ms、p95 0.43 → 0.65 ms。
 - 試過沒採用：HPLT 新聞與部落格當新來源（新聞 +4～+11 不顯著，部落格 −74～−223）；HPLT 新聞併進 trigram 表（dev +19，但 Dcard 的進步有新聞重疊，先不放）。
 
 ### 9.3 人工 bigram

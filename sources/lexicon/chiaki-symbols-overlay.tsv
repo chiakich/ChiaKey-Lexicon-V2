@@ -275,6 +275,8 @@ _punctuation_Hsu_,	、	-0.001	punctuation,comma,alternative
 _punctuation_Standard_<	、	-0.001	punctuation,comma,alternative
 _punctuation_\	、	0.001	punctuation,comma,ideographic,primary
 _punctuation_|	、	0.001	punctuation,comma,ideographic,primary
+_punctuation_+	+	0.001	punctuation,plus,halfwidth,primary
+_punctuation_=	=	0.001	punctuation,equals,halfwidth,primary
 _punctuation_list	〄	-0.001058	cjk-symbol
 _punctuation_list	々	-0.001059	cjk-symbol
 _punctuation_list	〆	-0.00106	cjk-symbol

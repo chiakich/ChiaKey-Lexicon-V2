@@ -142,7 +142,8 @@ if env("CHAR_READINGS"):
             new = list(q[i:i + 2] for i in range(0, len(q), 2))
             for i, c in enumerate(w):
                 for a1, a2 in alt.get(c, ()):
-                    if new[i] == a1: new[i] = a2
+                    # match the lexicon's own reading, so a pair of opposite rules (個) adds both rather than cancelling
+                    if q[2 * i:2 * i + 2] == a1: new[i] = a2
             got = ''.join(new)
             if got == q: continue
             lo = lrow[rid] if rid is not None else math.log10(prob[(w, q)])

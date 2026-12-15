@@ -3,6 +3,8 @@
 # OUT_DIR/f2 is the format 2 package. When build.sh wrote out/NAME-chars.tsv and out/NAME-trigrams.tsv,
 # OUT_DIR/f3 is the format 3 one: the same lexicon.db and bigrams.ckb plus chars.ckc and trigrams.ckt.
 # CONTEXT=off leaves format 3 out; CONTEXT=on fails without it.
+# An engine that writes 12-bit bigram stores (store format 2) makes format 3 only: the released betas
+# read format 2 packages with 8-bit stores alone, so format 2 stays at the last release that had one.
 # Needs the engine repo (ENGINE_REPO, default ../ChiaKey) for the store tools and the probe check.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -54,6 +56,10 @@ cp "$DB" "$P/lexicon.db"
   echo "VACUUM;"
 } | sqlite3 "$P/lexicon.db"
 "$T/BigramStoreTool" verify --lexicon "$DB" --store "$P/bigrams.ckb"
+STORE_FORMAT="$(python3 -c 'import sys; print(int.from_bytes(open(sys.argv[1], "rb").read(8)[4:8], "little"))' "$P/bigrams.ckb")"
+if [ "$STORE_FORMAT" != 1 ]; then
+  [ "$F3" = 1 ] || { echo "bigrams.ckb is store format $STORE_FORMAT (12-bit scores), which only format 3 may carry; format 3 needs $CHARS and $TRIGRAMS" >&2; exit 1; }
+fi
 
 if [ "$F3" = 1 ]; then
   mkdir -p "$OUT/f3"
@@ -63,6 +69,7 @@ if [ "$F3" = 1 ]; then
   "$T/ContextStoreTool" verify --store "$OUT/f3/chars.ckc" --in "$CHARS" --pairing-id "$PAIRING_ID"
   "$T/ContextStoreTool" verify --store "$OUT/f3/trigrams.ckt" --in "$TRIGRAMS" --pairing-id "$PAIRING_ID"
 fi
+[ "$STORE_FORMAT" = 1 ] || rm -rf "$P"
 
 # The probes must pass on the packaged files themselves before they go into the manifest. Format 3
 # adds the probes in eval/package-probes-f3.tsv; the walker finds the stores next to lexicon.db.
@@ -94,6 +101,10 @@ for path in sys.argv[5:]:
         if l.startswith('#'): continue
         q, e = l.split('\t')[:2]
         probes.append({"layout": "Standard", "keys": bpmf.standard_keys(q.replace(' ', '')), "expect": e})
+# already-released betas read only 8-bit stores (header format 1)
+store_format = int.from_bytes(open(os.path.join(out, 'bigrams.ckb'), 'rb').read(8)[4:8], 'little')
+if fmt == 2 and store_format != 1:
+    sys.exit("bigrams.ckb is store format %d (12-bit scores); a format 2 manifest needs store format 1" % store_format)
 files = [entry("lexicon-db", "lexicon.db"), entry("bigram-store", "bigrams.ckb")]
 if fmt >= 3: files += [entry("char-pair-store", "chars.ckc"), entry("trigram-store", "trigrams.ckt")]
 m = {"format": fmt, "version": version,

@@ -74,6 +74,25 @@ for w, v in byword.items():
         prob[(w, q)] = 10 ** l; share[(w, q)] = sh; upd.append((l, rid))
 if rcount: print("readings set from measured counts", measured, flush=True)
 
+# A hot word stays just below a common word at its reading (簡婕 after 簡潔), so the
+# trend never takes the everyday word's slot; spellings of the hot word itself don't count.
+HOT_COMMON = float(env("HOT_COMMON", "-5.5")); HOT_GAP = float(env("HOT_GAP", "0.3"))
+if hot:
+    same = {frozenset(p) for p in (('台', '臺'), ('勛', '勳'))} | {frozenset(p) for p in V.WORDS if len(p[0]) == 1 == len(p[1])}
+    def spelling(a, b): return len(a) == len(b) and all(x == y or frozenset((x, y)) in same for x, y in zip(a, b))
+    lrow0 = {rid: l for l, rid in upd}; byq = {}
+    for w, v in byword.items():
+        if len(w) > 1:
+            for rid, q, _ in v: byq.setdefault(q, []).append((w, rid))
+    capped = 0
+    for q, ws in byq.items():
+        for w, rid in ws:
+            if w not in hot: continue
+            top = max((lrow0[r] for o, r in ws if o not in hot and not spelling(w, o)), default=None)
+            if top is not None and top >= HOT_COMMON and lrow0[rid] > top - HOT_GAP:
+                l = top - HOT_GAP; prob[(w, q)] = 10 ** l; upd.append((l, rid)); capped += 1
+    print("hot words kept below a common homophone", capped, flush=True)
+
 # A word spelt with a variant form (是甚麼) must not beat the preferred spelling:
 # the preferred form gets a row at the same reading, the variant stays one decade below.
 lrow = {rid: l for l, rid in upd}; added = []

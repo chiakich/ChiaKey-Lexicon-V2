@@ -132,7 +132,14 @@ if env("CHAR_READINGS"):
     alt = {}
     for l in open(env("CHAR_READINGS"), encoding='utf-8'):
         if l.startswith('#') or not l.strip(): continue
-        c, a1, a2 = l.rstrip('\n').split('\t'); alt.setdefault(c, []).append((bpmf.qstring(a1), bpmf.qstring(a2)))
+        f = l.rstrip('\n').split('\t')
+        alt.setdefault(f[0], []).append((bpmf.qstring(f[1]), bpmf.qstring(f[2]), f[3:4] == ['secondary']))
+    # a secondary reading only fills a gap: it raises no row and stays below the words really read that way (上漆 over 上期)
+    native = {}
+    for w, v in byword.items():
+        for rid, q, _ in v:
+            if rid is not None: native.setdefault(q, []).append((w, rid))
+    SEC_GAP = float(env("SECONDARY_GAP", "0.3"))
     spread = 0
     for w, v in list(byword.items()):
         if not any(c in alt for c in w): continue
@@ -140,13 +147,18 @@ if env("CHAR_READINGS"):
         for rid, q, p in list(v):
             if len(q) != 2 * len(w): continue
             new = list(q[i:i + 2] for i in range(0, len(q), 2))
+            secondary = False
             for i, c in enumerate(w):
-                for a1, a2 in alt.get(c, ()):
+                for a1, a2, sec in alt.get(c, ()):
                     # match the lexicon's own reading, so a pair of opposite rules (個) adds both rather than cancelling
-                    if q[2 * i:2 * i + 2] == a1: new[i] = a2
+                    if q[2 * i:2 * i + 2] == a1: new[i] = a2; secondary |= sec
             got = ''.join(new)
             if got == q: continue
             lo = lrow[rid] if rid is not None else math.log10(prob[(w, q)])
+            if secondary:
+                if got in have: continue
+                rivals = [lrow[r] for o, r in native.get(got, ()) if o != w]
+                if rivals: lo = min(lo, max(rivals) - SEC_GAP)
             if got in have:
                 # an existing row for the typed reading is raised to the same score (得 under ㄉㄜ˙)
                 for j, (rj, qj, pj) in enumerate(v):

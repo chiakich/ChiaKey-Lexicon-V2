@@ -2,7 +2,7 @@
 # Every lexicon word reading with the character at the first reading also gets the second,
 # at the same score. Found from the round-2 typing errors (2026-12-11); add a character only
 # when the second reading is how most people say it in that use.
-# character	lexicon reading	also typed
+# character	lexicon reading	also typed	[secondary: only where the word lacks it, below words read that way]
 檔	ㄉㄤˇ	ㄉㄤˋ
 攜	ㄒㄧ	ㄒㄧㄝˊ
 質	ㄓˊ	ㄓˋ
@@ -29,12 +29,12 @@
 囉	ㄌㄨㄛˊ	ㄌㄨㄛ˙
 # Colloquial readings missing from word entries, found from the 2026-12-15 dev error review
 # 個 as a classifier is said ㄍㄜ˙ but often typed ㄍㄜˋ (來個, 開個, 整個)
-個	ㄍㄜ˙	ㄍㄜˋ
+個	ㄍㄜ˙	ㄍㄜˋ	secondary
 # 期 typed ㄑㄧ (期中, 分期, 預期)
-期	ㄑㄧˊ	ㄑㄧ
+期	ㄑㄧˊ	ㄑㄧ	secondary
 # 亞 typed ㄧㄚˋ (亞馬遜)
-亞	ㄧㄚˇ	ㄧㄚˋ
+亞	ㄧㄚˇ	ㄧㄚˋ	secondary
 # 熟 typed ㄕㄨˊ (早熟)
-熟	ㄕㄡˊ	ㄕㄨˊ
+熟	ㄕㄡˊ	ㄕㄨˊ	secondary
 # 召 typed ㄓㄠˋ (教召)
-召	ㄓㄠ	ㄓㄠˋ
+召	ㄓㄠ	ㄓㄠˋ	secondary

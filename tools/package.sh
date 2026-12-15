@@ -54,6 +54,10 @@ for l in open(root + '/eval/package-probes.tsv', encoding='utf-8'):
     if l.startswith('#'): continue
     q, e = l.split('\t')[:2]
     probes.append({"layout": "Standard", "keys": bpmf.standard_keys(q.replace(' ', '')), "expect": e})
+# already-released betas read only 8-bit stores (header format 1); a 12-bit store belongs in format 3 only
+ckb_format = int.from_bytes(open(os.path.join(out, 'bigrams.ckb'), 'rb').read(8)[4:8], 'little')
+if ckb_format != 1:
+    sys.exit("bigrams.ckb is store format %d (12-bit scores); a format 2 manifest needs store format 1" % ckb_format)
 m = {"format": 2, "version": version,
      "published_at": datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
      "key_id": "dev" if version == "dev" else os.environ.get("KEY_ID", "2026a"),

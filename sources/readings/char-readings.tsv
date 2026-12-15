@@ -27,3 +27,14 @@
 子	ㄗ˙	ㄗˇ
 # 囉 as a sentence particle (謝謝囉) is said ˙ㄌㄨㄛ (moedict 囉囉嗦嗦); only the simplified 啰 had that reading
 囉	ㄌㄨㄛˊ	ㄌㄨㄛ˙
+# Colloquial readings missing from word entries, found from the 2026-12-15 dev error review
+# 個 as a classifier is said ㄍㄜ˙ but often typed ㄍㄜˋ (來個, 開個, 整個)
+個	ㄍㄜ˙	ㄍㄜˋ
+# 期 typed ㄑㄧ (期中, 分期, 預期)
+期	ㄑㄧˊ	ㄑㄧ
+# 亞 typed ㄧㄚˋ (亞馬遜)
+亞	ㄧㄚˇ	ㄧㄚˋ
+# 熟 typed ㄕㄨˊ (早熟)
+熟	ㄕㄡˊ	ㄕㄨˊ
+# 召 typed ㄓㄠˋ (教召)
+召	ㄓㄠ	ㄓㄠˋ

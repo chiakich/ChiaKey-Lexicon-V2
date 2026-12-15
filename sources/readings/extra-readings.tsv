@@ -2,3 +2,7 @@
 # at the same score. Columns are key codes: new reading, word, existing reading.
 # 地 as a particle typed ㄉㄧ˙ (beside ㄉㄧˋ)
 in	地	:_
+# 北陸 typed ㄅㄟˇ ㄌㄨˋ (beside ㄌㄧㄡˋ)
+vUS_	北陸	vU6h
+# 塞住 typed ㄙㄜˋ ㄓㄨˋ (beside ㄙㄞ)
+ObZ_	塞住	r5Z_

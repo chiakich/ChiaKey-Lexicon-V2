@@ -3,7 +3,7 @@
 # max(bigram, unigram + backoff) equals linear interpolation.
 #   build_lexicon.py BASE_DB OUT_DB LM_DIR MU
 # Environment: MAPCAP, SECCAP, READING_COUNTS, RC_MIN, WORD_READING_FIXES, CHAR_READINGS, VARIANT_POLICY, OVERLAY, HOTWORDS, START_GAP, END_WEIGHT, END_FLOOR
-import sys, sqlite3, math, shutil, os, bisect
+import sys, sqlite3, math, shutil, os, bisect, itertools
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import variants as V
 src_db, out_db, lmdir, mu = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4])
@@ -74,6 +74,25 @@ for w, v in byword.items():
         prob[(w, q)] = 10 ** l; share[(w, q)] = sh; upd.append((l, rid))
 if rcount: print("readings set from measured counts", measured, flush=True)
 
+# A hot word stays just below a common word at its reading (簡婕 after 簡潔), so the
+# trend never takes the everyday word's slot; spellings of the hot word itself don't count.
+HOT_COMMON = float(env("HOT_COMMON", "-5.5")); HOT_GAP = float(env("HOT_GAP", "0.3"))
+if hot:
+    same = {frozenset(p) for p in (('台', '臺'), ('勛', '勳'))} | {frozenset(p) for p in V.WORDS if len(p[0]) == 1 == len(p[1])}
+    def spelling(a, b): return len(a) == len(b) and all(x == y or frozenset((x, y)) in same for x, y in zip(a, b))
+    lrow0 = {rid: l for l, rid in upd}; byq = {}
+    for w, v in byword.items():
+        if len(w) > 1:
+            for rid, q, _ in v: byq.setdefault(q, []).append((w, rid))
+    capped = 0
+    for q, ws in byq.items():
+        for w, rid in ws:
+            if w not in hot: continue
+            top = max((lrow0[r] for o, r in ws if o not in hot and not spelling(w, o)), default=None)
+            if top is not None and top >= HOT_COMMON and lrow0[rid] > top - HOT_GAP:
+                l = top - HOT_GAP; prob[(w, q)] = 10 ** l; upd.append((l, rid)); capped += 1
+    print("hot words kept below a common homophone", capped, flush=True)
+
 # A word spelt with a variant form (是甚麼) must not beat the preferred spelling:
 # the preferred form gets a row at the same reading, the variant stays one decade below.
 lrow = {rid: l for l, rid in upd}; added = []
@@ -113,28 +132,42 @@ if env("CHAR_READINGS"):
     alt = {}
     for l in open(env("CHAR_READINGS"), encoding='utf-8'):
         if l.startswith('#') or not l.strip(): continue
-        c, a1, a2 = l.rstrip('\n').split('\t'); alt.setdefault(c, []).append((bpmf.qstring(a1), bpmf.qstring(a2)))
+        f = l.rstrip('\n').split('\t')
+        alt.setdefault(f[0], []).append((bpmf.qstring(f[1]), bpmf.qstring(f[2]), f[3:4] == ['secondary']))
+    # a secondary reading only fills a gap: it raises no row and stays below the words really read that way (上漆 over 上期)
+    native = {}
+    for w, v in byword.items():
+        for rid, q, _ in v:
+            if rid is not None: native.setdefault(q, []).append((w, rid))
+    SEC_GAP = float(env("SECONDARY_GAP", "0.3"))
     spread = 0
     for w, v in list(byword.items()):
         if not any(c in alt for c in w): continue
         have = {x[1] for x in v}
         for rid, q, p in list(v):
             if len(q) != 2 * len(w): continue
-            new = list(q[i:i + 2] for i in range(0, len(q), 2))
-            for i, c in enumerate(w):
-                for a1, a2 in alt.get(c, ()):
-                    if new[i] == a1: new[i] = a2
-            got = ''.join(new)
-            if got == q: continue
-            lo = lrow[rid] if rid is not None else math.log10(prob[(w, q)])
-            if got in have:
-                # an existing row for the typed reading is raised to the same score (得 under ㄉㄜ˙)
-                for j, (rj, qj, pj) in enumerate(v):
-                    if qj == got and rj is not None and lrow[rj] < lo:
-                        lrow[rj] = lo; prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
-                continue
-            added.append((got, w, lo)); v.append((None, got, p)); have.add(got)
-            prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
+            # match the lexicon's own reading, so a pair of opposite rules (個) adds both rather than cancelling
+            hits = [(i, a2, sec) for i, c in enumerate(w) for a1, a2, sec in alt.get(c, ()) if q[2 * i:2 * i + 2] == a1]
+            # every combination of the matched characters, so 檔期 keeps ㄉㄤˋ ㄑㄧˊ beside ㄉㄤˋ ㄑㄧ
+            combos = [cb for n in range(1, len(hits) + 1) for cb in itertools.combinations(hits, n)] if len(hits) <= 4 else [tuple(hits)]
+            for cb in combos:
+                new = list(q[i:i + 2] for i in range(0, len(q), 2))
+                for i, a2, _ in cb: new[i] = a2
+                got = ''.join(new); secondary = any(sec for _, _, sec in cb)
+                if got == q: continue
+                lo = lrow[rid] if rid is not None else math.log10(prob[(w, q)])
+                if secondary:
+                    if got in have: continue
+                    rivals = [lrow[r] for o, r in native.get(got, ()) if o != w]
+                    if rivals: lo = min(lo, max(rivals) - SEC_GAP)
+                if got in have:
+                    # an existing row for the typed reading is raised to the same score (得 under ㄉㄜ˙)
+                    for j, (rj, qj, pj) in enumerate(v):
+                        if qj == got and rj is not None and lrow[rj] < lo:
+                            lrow[rj] = lo; prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
+                    continue
+                added.append((got, w, lo)); v.append((None, got, p)); have.add(got)
+                prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
     print("character readings spread to", spread, "word readings", flush=True)
 
 # The OpenCC t2tw variant policy names a standard form for each pair. It holds

@@ -3,7 +3,7 @@
 # max(bigram, unigram + backoff) equals linear interpolation.
 #   build_lexicon.py BASE_DB OUT_DB LM_DIR MU
 # Environment: MAPCAP, SECCAP, READING_COUNTS, RC_MIN, WORD_READING_FIXES, CHAR_READINGS, VARIANT_POLICY, OVERLAY, HOTWORDS, START_GAP, END_WEIGHT, END_FLOOR
-import sys, sqlite3, math, shutil, os, bisect
+import sys, sqlite3, math, shutil, os, bisect, itertools
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import variants as V
 src_db, out_db, lmdir, mu = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4])
@@ -146,27 +146,28 @@ if env("CHAR_READINGS"):
         have = {x[1] for x in v}
         for rid, q, p in list(v):
             if len(q) != 2 * len(w): continue
-            new = list(q[i:i + 2] for i in range(0, len(q), 2))
-            secondary = False
-            for i, c in enumerate(w):
-                for a1, a2, sec in alt.get(c, ()):
-                    # match the lexicon's own reading, so a pair of opposite rules (個) adds both rather than cancelling
-                    if q[2 * i:2 * i + 2] == a1: new[i] = a2; secondary |= sec
-            got = ''.join(new)
-            if got == q: continue
-            lo = lrow[rid] if rid is not None else math.log10(prob[(w, q)])
-            if secondary:
-                if got in have: continue
-                rivals = [lrow[r] for o, r in native.get(got, ()) if o != w]
-                if rivals: lo = min(lo, max(rivals) - SEC_GAP)
-            if got in have:
-                # an existing row for the typed reading is raised to the same score (得 under ㄉㄜ˙)
-                for j, (rj, qj, pj) in enumerate(v):
-                    if qj == got and rj is not None and lrow[rj] < lo:
-                        lrow[rj] = lo; prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
-                continue
-            added.append((got, w, lo)); v.append((None, got, p)); have.add(got)
-            prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
+            # match the lexicon's own reading, so a pair of opposite rules (個) adds both rather than cancelling
+            hits = [(i, a2, sec) for i, c in enumerate(w) for a1, a2, sec in alt.get(c, ()) if q[2 * i:2 * i + 2] == a1]
+            # every combination of the matched characters, so 檔期 keeps ㄉㄤˋ ㄑㄧˊ beside ㄉㄤˋ ㄑㄧ
+            combos = [cb for n in range(1, len(hits) + 1) for cb in itertools.combinations(hits, n)] if len(hits) <= 4 else [tuple(hits)]
+            for cb in combos:
+                new = list(q[i:i + 2] for i in range(0, len(q), 2))
+                for i, a2, _ in cb: new[i] = a2
+                got = ''.join(new); secondary = any(sec for _, _, sec in cb)
+                if got == q: continue
+                lo = lrow[rid] if rid is not None else math.log10(prob[(w, q)])
+                if secondary:
+                    if got in have: continue
+                    rivals = [lrow[r] for o, r in native.get(got, ()) if o != w]
+                    if rivals: lo = min(lo, max(rivals) - SEC_GAP)
+                if got in have:
+                    # an existing row for the typed reading is raised to the same score (得 under ㄉㄜ˙)
+                    for j, (rj, qj, pj) in enumerate(v):
+                        if qj == got and rj is not None and lrow[rj] < lo:
+                            lrow[rj] = lo; prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
+                    continue
+                added.append((got, w, lo)); v.append((None, got, p)); have.add(got)
+                prob[(w, got)] = 10 ** lo; share[(w, got)] = share[(w, q)]; spread += 1
     print("character readings spread to", spread, "word readings", flush=True)
 
 # The OpenCC t2tw variant policy names a standard form for each pair. It holds

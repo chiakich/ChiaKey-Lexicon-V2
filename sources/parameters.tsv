@@ -1,3 +1,11 @@
 # Values for lexicon.db's parameters table (key<TAB>value); the engine reads them from the package.
 # phrase_length_bonus: per extra syllable of a word. 1.0 was V1's; 0.5 measured 2026-12-11 on dev: 99 fixed / 64 broken (0.4-0.7 all better than 1.0, 0.2 no gain).
 phrase_length_bonus	0.5
+# Format 3 only: the engine adds these from chars.ckc and trigrams.ckt, and a format 2 package has neither file,
+# so the same lexicon.db serves both. Measured 2026-12-14 on dev against fold2: 263 fixed / 88 broken.
+# char_pair_weight: times the PMI of the last character of one word and the first of the next, where no stored bigram scored the step.
+char_pair_weight	0.15
+# char_pair_unseen: the PMI used for a character pair chars.ckc does not have.
+char_pair_unseen	-1.5
+# trigram_weight: times the trigram bonus log10 P(t | q p) - log10 P(t | p).
+trigram_weight	0.75

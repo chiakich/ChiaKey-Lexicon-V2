@@ -1,5 +1,6 @@
 name: cdn-publish
-# Mirrors a published package release to R2 (cdn.chiaki.ch/chiakey/lexicon-v2/f2/).
+# Mirrors a published package release to R2 (cdn.chiaki.ch/chiakey/lexicon-v2/f<F>/), one folder per
+# format whose pointer in the release names this version.
 # Runs on publish, not on draft, because clients read the CDN manifest first.
 on:
   release:
@@ -32,28 +33,45 @@ jobs:
           if [[ ! "$VERSION" =~ ^[0-9]{4}\.[0-9]{2}\.[0-9]+$ ]]; then echo "not a package release: $VERSION"; exit 0; fi
           [[ -n "$R2_S3_ENDPOINT" && -n "$R2_ACCESS_KEY_ID" ]] || { echo "R2 secrets not configured" >&2; exit 1; }
           mkdir pkg
-          gh release download "$VERSION" --repo "$GITHUB_REPOSITORY" --dir pkg \
-            --pattern manifest.json --pattern manifest.json.sig --pattern lexicon.db --pattern bigrams.ckb
-          python3 - <<'P'
-          import json, hashlib, os
-          m = json.load(open('pkg/manifest.json'))
-          assert m['version'] == os.environ['VERSION'] and m['format'] == 2
-          for f in m['files']:
-              p = 'pkg/' + f['name']
-              assert os.path.getsize(p) == f['size'], f['name']
-              assert hashlib.sha256(open(p, 'rb').read()).hexdigest() == f['sha256'], f['name']
+          # releases before format 3 have no chars.ckc or trigrams.ckt; a missing pattern is not an error then
+          gh release download "$VERSION" --repo "$GITHUB_REPOSITORY" --dir pkg --pattern 'manifest-f*.json*' \
+            --pattern lexicon.db --pattern bigrams.ckb --pattern chars.ckc --pattern trigrams.ckt
+          # a pointer to an older version (a format this release does not build) is mirrored by that version's run
+          formats="$(python3 - <<'P'
+          import json, hashlib, os, glob, re
+          out = []
+          for path in sorted(glob.glob('pkg/manifest-f*.json')):
+              m = json.load(open(path))
+              f = int(re.search(r'manifest-f(\d+)\.json$', path).group(1))
+              assert m['format'] == f, path
+              if m['version'] != os.environ['VERSION']: continue
+              for e in m['files']:
+                  p = 'pkg/' + e['name']
+                  assert os.path.getsize(p) == e['size'], e['name']
+                  assert hashlib.sha256(open(p, 'rb').read()).hexdigest() == e['sha256'], e['name']
+              out.append(str(f))
+          assert out, 'no pointer names ' + os.environ['VERSION']
+          print(' '.join(out))
           P
+          )"
           r2() {
             local key="$1" file="$2" type="$3" cache="$4"
             curl --fail --silent --show-error --aws-sigv4 "aws:amz:auto:s3" \
               --user "${R2_ACCESS_KEY_ID}:${R2_SECRET_ACCESS_KEY}" -X PUT --upload-file "$file" \
               -H "Content-Type: $type" -H "Cache-Control: $cache" \
-              "${R2_S3_ENDPOINT}/${R2_BUCKET}/chiakey/lexicon-v2/f2/${key}"
+              "${R2_S3_ENDPOINT}/${R2_BUCKET}/chiakey/lexicon-v2/${key}"
           }
-          for n in lexicon.db bigrams.ckb manifest.json manifest.json.sig; do
-            r2 "$VERSION/$n" "pkg/$n" application/octet-stream "public, max-age=31536000, immutable"
+          for f in $formats; do
+            m="pkg/manifest-f$f.json"
+            for n in $(python3 -c 'import json,sys; print(" ".join(x["name"] for x in json.load(open(sys.argv[1]))["files"]))' "$m"); do
+              r2 "f$f/$VERSION/$n" "pkg/$n" application/octet-stream "public, max-age=31536000, immutable"
+            done
+            r2 "f$f/$VERSION/manifest.json" "$m" application/octet-stream "public, max-age=31536000, immutable"
+            r2 "f$f/$VERSION/manifest.json.sig" "$m.sig" application/octet-stream "public, max-age=31536000, immutable"
           done
           # the only mutable keys, written last and back to back; no-cache per the contract, ETag still makes daily checks 304s
-          r2 manifest.json pkg/manifest.json application/json "no-cache"
-          r2 manifest.json.sig pkg/manifest.json.sig application/octet-stream "no-cache"
-          echo "Mirrored $VERSION to https://cdn.chiaki.ch/chiakey/lexicon-v2/f2/" >> "$GITHUB_STEP_SUMMARY"
+          for f in $formats; do
+            r2 "f$f/manifest.json" "pkg/manifest-f$f.json" application/json "no-cache"
+            r2 "f$f/manifest.json.sig" "pkg/manifest-f$f.json.sig" application/octet-stream "no-cache"
+            echo "Mirrored $VERSION to https://cdn.chiaki.ch/chiakey/lexicon-v2/f$f/" >> "$GITHUB_STEP_SUMMARY"
+          done

@@ -234,6 +234,7 @@ ChiaKey-Lexicon-V2/
 ### 階段 4：package
 - `lexicon.db`：unigrams、parameters，以及由 `sources/engine` 產生的非語言模型表。
 - 另外產出 `bigrams.ckb` 和 `manifest.json`。
+- format 3 另有 `chars.ckc`（字對）與 `trigrams.ckt`（詞 trigram），見 9.6。`engine.lock` 的引擎寫出 12 bit 的 `bigrams.ckb`（ChiaKey #136），已發佈的 beta 只讀得了 8 bit，所以 `tools/package.sh` 只寫出 `OUT/f3`，沒有 trigram 計數時直接失敗；format 2 停在 2026.12.6。
 - 契約的權威文件是 ChiaKey 的 `Docs/LexiconV2Contract.md`。manifest 帶契約版本和最低引擎版本，引擎遇到不相容的詞庫就拒絕載入。
 
 ### 階段 5：eval
@@ -333,6 +334,15 @@ ChiaKey-Lexicon-V2/
 - 用逐句路徑分數（ChiaKey #75 的 `--explain`）看 round2：146 句錯誤全部是分數輸，沒有組不出來的；其中 13 句是錯的路徑靠較長的詞勝出（需提供、第三張、門市）。
 - dev 掃描（對 1.0）：0.8 多對 39／多錯 23，0.7 61／33，0.5 99／64，0.4 123／86，0.3 142／112，0.2 157／144。0.4～0.7 都明顯較好，取 0.5。熱詞單打不受影響（1,697）。replay（neutral，學習兩輪）：手動選字 258→256、58→54，學習沒有變差。
 
+### 9.6 字對補底與詞 trigram（2026-12-14，format 3）
+- 兩種新資料，各成一檔，以 format 3 套件發佈；同一份 `lexicon.db` 對沒有這兩檔的套件與舊引擎沒有影響（舊引擎不認得的參數直接忽略，新引擎沒有這兩檔時權重無作用，dev 0 修 0 壞）。
+- **字對（`chars.ckc`）**：前詞最後一字與此詞第一字的 PMI（log10），只在這一步沒有已存 bigram 時加上，權重 `char_pair_weight` 0.15，表裡沒有的字對給 `char_pair_unseen` -1.5。由統計包現有的 `all-c4.tsv`（跨詞）與 `uni-*.tsv`（詞內）算出，按 `build.sh` 的來源權重加權，310 萬對。
+- **詞 trigram（`trigrams.ckt`）**：bonus = log10 P(t | q p) − log10 P(t | p)，權重 `trigram_weight` 0.75。計數來自 `count_corpus.sh STEPS=trigrams`（先丟掉含測試集列的整行，同一來源出現兩次以上才計），只留原始次數 ≥ 3 且 |bonus| ≥ 0.3 的條目，297 萬條；分母只用有 trigram 計數的來源。`judicial`、`law` 不計 trigram。
+- 兩張表都由 `tools/context_tables.py` 在 `build.sh` 的最後產生，統計包有 `tri-*.tsv` 時才有 format 3。
+- dev（fold2 詞庫）：修好 263、改壞 88（chat +53、news +54、PK +13、judicial +55）。trigram 計數用統計包 12.12b 的斷詞詞表（b6ce…）重數，表和實驗用的 5064 詞表數出來的逐位元相同。
+- Project-Key fair 集（官方寬鬆計分，同一次建置的 f2 → f3，2026-12-14）：全部 1,464 → 1,483（89.9% → 91.0%，+23／−4），口語 92.6 → 93.7%、新聞 86.8 → 87.9%。dev 半參與過選擇（+15／−1）；test 半 90.9 → 91.5%（+8／−3，p=0.23），這是 test 半第二次被看。學習重播 LINE d1 兩輪的手動選字 1090 → 1052、226 → 223。每鍵平均 0.090 → 0.131 ms、p95 0.43 → 0.65 ms。
+- 試過沒採用：HPLT 新聞與部落格當新來源（新聞 +4～+11 不顯著，部落格 −74～−223）；HPLT 新聞併進 trigram 表（dev +19，但 Dcard 的進步有新聞重疊，先不放）。
+
 ### 9.3 人工 bigram
 - V1 的 11,104 列人工 bigram（web-overlay、modern-overlay）不帶到 V2：拿掉後 11 組題庫修好 13 句、弄壞 11 句，沒有幫助。
 - V2 只保留自己的 `sources/overlays/bigrams.tsv`（目前 4 列，「等一下再聊」），由維護者直接改，不開放 issue 回報。
@@ -347,7 +357,7 @@ ChiaKey-Lexicon-V2/
 2. **一次性匯出 V1 底成來源表**（2026-12-11 完成）：按來源分檔到 `sources/lexicon/`，熱詞併入 `sources/hotwords/`，引擎用的表到 `sources/engine/`，由 `tools/make_base.py` 建出底。重建後所有表都和切換前逐列相同。和第 3 節的格式還有兩點不同：讀音欄是按鍵碼（qstring）不是注音，也還沒有 `kind` 欄（目前每列都等於 `pin`）；等第 6 步改由證據推分數時一起改。
 3. **打包、manifest、契約版本、簽章、回滾演練**：做完就出第一個 V2 詞庫。簽章金鑰 `2026a` 已建立（2026-12-11）：公鑰在 `keys/2026a.pub`，私鑰在 GitHub secret `LEXICON_SIGNING_KEY`，備份在擁有者的 iCloud 密碼；`tools/sign_manifest.sh` 簽完會用公鑰自我驗證，`signing-key-check` workflow 可確認 secret 與公鑰相符。
    - 打包（2026-12-11）：`tools/package.sh NAME VERSION OUT` 用 `engine.lock` 釘住的 ChiaKey commit 編 BigramStoreTool，產出 `lexicon.db`（去掉 bigrams 表，寫入 `sources/parameters.tsv` 與 pairing_id）、`bigrams.ckb`、`manifest.json`。probe 來自 `eval/package-probes.tsv`（大千鍵位），打包時先用打包後的檔案跑一次 walker，有一句不過就失敗。
-   - `release` workflow（手動觸發，輸入版本）：下載統計包與 libchewing 模型 → 建置 → 打包 → 簽章 → 建 **draft** release（附 `manifest-f2.json` 指標）。按下發佈才會成為 latest。發佈後 `cdn-publish` workflow 把套件鏡像到 R2（`cdn.chiaki.ch/chiakey/lexicon-v2/f2/`），資料檔不可變，`manifest.json` 與 `.sig` 最後寫入、`no-cache`（合約要求不得邊緣快取）。用戶端先向 CDN 取 manifest（每台每天一次、條件式請求），資料檔仍先走 GitHub；啟用中的安裝數從 Cloudflare 的請求統計看，不加任何識別碼。
+   - `release` workflow（手動觸發，輸入版本）：下載統計包與 libchewing 模型 → 建置 → 打包 → 簽章 → 建 **draft** release（附 `manifest-f3.json` 指標）。按下發佈才會成為 latest。發佈後 `cdn-publish` workflow 把套件鏡像到 R2（`cdn.chiaki.ch/chiakey/lexicon-v2/f3/`），資料檔不可變，`manifest.json` 與 `.sig` 最後寫入、`no-cache`（合約要求不得邊緣快取）。用戶端先向 CDN 取 manifest（每台每天一次、條件式請求），資料檔仍先走 GitHub；啟用中的安裝數從 Cloudflare 的請求統計看，不加任何識別碼。
    - 使用者學習相容性：用擁有者學習資料庫的唯讀副本跑 dev 引擎，沒有錯誤；舊紀錄裡只有「炎上」和 5 個使用者自建詞不在 V2 詞表，照常運作。帶學習資料時 V2 在 line-d1 少對 118 句，V1 也少 94 句，屬於學習本身的行為，不是 V2 不相容。
    - 2026.12.1 的 test 切分（每版只看一次，2026-12-11）：和使用者手上的 V1 2026.12.1 比，V2 對 11,921 句、V1 對 10,482 句，V2 獨對 1,806、V1 獨對 367（p < 0.001）；dev 切分是 +1,379，test 和 dev 一致，沒有過度調校的跡象。評的是本機 opencc 1.4.2 建置，和 Linux release 的表內容相同，只有浮點數末位不同。
    - 回滾演練要等引擎把自動更新接進 app。

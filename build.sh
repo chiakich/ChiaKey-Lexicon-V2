@@ -46,3 +46,8 @@ python3 "$ROOT/tools/demote_variants.py" "$ROOT/out/$NAME.db"
 python3 "$ROOT/tools/char_order.py" "$ROOT/out/$NAME.db"
 python3 "$ROOT/tools/finish_tables.py" "$ROOT/out/$NAME.db" "$BASE_LEXICON"
 rm -rf "$LM-raw" "$BASE_LEXICON"
+# format 3's chars.ckc and trigrams.ckt, as text for tools/package.sh; only stats packs with tri-*.tsv have the trigram counts
+rm -f "$ROOT/out/$NAME-chars.tsv" "$ROOT/out/$NAME-trigrams.tsv"
+if [ "${CONTEXT_TABLES:-1}" != 0 ] && ls "$COUNTS"/tri-*.tsv >/dev/null 2>&1; then
+  WEIGHTS="$WEIGHTS" python3 "$ROOT/tools/context_tables.py" "$COUNTS" "$ROOT/out/$NAME-chars.tsv" "$ROOT/out/$NAME-trigrams.tsv"
+fi

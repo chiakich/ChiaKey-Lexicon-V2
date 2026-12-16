@@ -43,7 +43,7 @@ tools/package.sh k10s3 2026.12.1 out/pkg                     # 打包成 format 
 | `crates/segment/` | 重新計數用的斷詞程式（Rust） |
 | `sources/` | 詞與讀音、引擎用的表、熱詞、讀音補充、異體字、人工 bigram；各檔授權見 [sources/README.md](sources/README.md) |
 | `corpus/local/` | 語料清單與爬蟲（不進版控） |
-| `eval/` | 評分；`probe.tsv` 是公開的探測句，其他測試集在 ChiaKey 的 `tmp/` |
+| `eval/` | 評分；`probe.tsv` 是公開的探測句，`acceptance/` 是發佈前驗收句，其他測試集在 ChiaKey 的 `tmp/` |
 | `stats.lock` | 建置用的統計包版本 |
 
 ## 授權

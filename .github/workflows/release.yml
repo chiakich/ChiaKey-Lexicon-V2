@@ -83,6 +83,7 @@ jobs:
           newest="$(printf '%s\n' "${formats[@]}" | sort -n | tail -1)"
           cp "rel/manifest-f$newest.json" rel/manifest.json
           cp "rel/manifest-f$newest.json.sig" rel/manifest.json.sig
+          tools/carry_pointers.sh rel
           # tag the built commit explicitly; creating it through the release API was refused (403) once main had moved on
           git tag "$v" "$GITHUB_SHA"
           git push origin "refs/tags/$v"

@@ -24,6 +24,9 @@ db.execute("delete from \"Mandarin-bpmf-cin\"")
 db.executemany("insert into \"Mandarin-bpmf-cin\" values(?,?)", tsv('bpmf-cin-properties.tsv'))
 db.execute("insert into \"Mandarin-bpmf-cin\" select qstring, current from temp.u where current <> ''")
 db.executemany("insert into \"Mandarin-bpmf-cin\" values(?,?)", sorted(tsv('bpmf-cin-extra.tsv'), key=lambda r: r[0]))
+# Ext-B characters 傳統注音 adds on request; those the table above already lists stay there.
+db.execute("delete from \"ExtensionB-bpmf\" where exists (select 1 from \"Mandarin-bpmf-cin\" m "
+           "where m.key = \"ExtensionB-bpmf\".key and m.value = \"ExtensionB-bpmf\".value)")
 
 # Associated phrases: after a typed head character, the tails of 2-4 character words that
 # start with it. Only words the corpus or the hotword list gives a probability above the
@@ -42,7 +45,8 @@ for h in sorted(tails):
 db.execute("delete from associated_phrases")
 db.executemany("insert into associated_phrases values(?,?)", rows)
 for k, v in (('unigram_count', "select count(*) from unigrams"),
-             ('associated_phrase_head_count', "select count(*) from associated_phrases")):
+             ('associated_phrase_head_count', "select count(*) from associated_phrases"),
+             ('extension_b_count', "select count(*) from \"ExtensionB-bpmf\"")):
     db.execute("delete from chiaki_db_metadata where key=?", (k,))
     db.execute("insert into chiaki_db_metadata values(?, (%s))" % v, (k,))
 db.commit(); db.execute("vacuum"); db.close()

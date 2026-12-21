@@ -17,7 +17,7 @@
 
 ## engine/：引擎用的表
 
-CIN 字表、標點、聯想詞、預載訊息，照 V1 資料庫原樣保存（`schema.sql` 是表結構）。來自 Yahoo! KeyKey（BSD-3-Clause），顏文字來自 Mozc（BSD-3-Clause，[全文](licenses/mozc.BSD-3-Clause.txt)）。`Mandarin-bpmf-cin` 的注音字表與 `associated_phrases` 在建置時由詞表產生（`tools/finish_tables.py`），這裡只存 CIN 屬性（`bpmf-cin-properties.tsv`）和詞表外的字（`bpmf-cin-extra.tsv`）。
+CIN 字表、標點、聯想詞、預載訊息，照 V1 資料庫原樣保存（`schema.sql` 是表結構）。來自 Yahoo! KeyKey（BSD-3-Clause），顏文字來自 Mozc（BSD-3-Clause，[全文](licenses/mozc.BSD-3-Clause.txt)）。`Mandarin-bpmf-cin` 的注音字表與 `associated_phrases` 在建置時由詞表產生（`tools/finish_tables.py`），這裡只存 CIN 屬性（`bpmf-cin-properties.tsv`）和詞表外的字（`bpmf-cin-extra.tsv`）。`ExtensionB-bpmf.tsv` 是 `bpmf-ext.cin` 的擴充 B 區字（公有領域，`tools/extension_b.py` 產生），傳統注音只在使用者打開選項時接在候選最後；只列在 ㄇㄡˇ 的 3,524 字照收，隨機抽查 12 字（加上 𩼣），全字庫標的國語讀音都是 ㄇㄡˇ。
 
 ## 其他
 

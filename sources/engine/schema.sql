@@ -23,3 +23,5 @@ CREATE TABLE "BopomofoCorrection-bopomofo-correction-cin" (key, value);
 CREATE INDEX "BopomofoCorrection-bopomofo-correction-cin-index" ON "BopomofoCorrection-bopomofo-correction-cin" ("key");
 CREATE TABLE associated_phrases (headchar, data);
 CREATE INDEX associated_phrases_index ON associated_phrases (headchar);
+CREATE TABLE "ExtensionB-bpmf" (key, value);
+CREATE INDEX "ExtensionB-bpmf-index-on-key" ON "ExtensionB-bpmf" ("key");

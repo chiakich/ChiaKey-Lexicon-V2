@@ -1,4 +1,4 @@
-# characters that had no reading: CNS 11643 readings first, then Unihan's Mandarin reading where CNS has none or another one
+# characters that had no reading: CNS 11643 readings first, then Unihan's Mandarin reading where CNS has none or another one with a tone
 # qstring	word	weight	tags
 =X	䇆	-3.350	character-supplement,cns11643
 uh	䇉	-3.350	character-supplement,cns11643
@@ -65,7 +65,6 @@ p@	嚹	-3.350	character-supplement,cns11643
 m0	圕	-3.350	character-supplement,cns11643
 B@	圕	-3.351	character-supplement,unihan
 o=	坙	-3.350	character-supplement,cns11643
-T;	垊	-3.350	character-supplement,cns11643
 H<	堏	-3.350	character-supplement,cns11643
 p;	堒	-3.350	character-supplement,cns11643
 q;	堒	-3.351	character-supplement,unihan
@@ -182,13 +181,11 @@ m_	烥	-3.351	character-supplement,unihan
 9j	烪	-3.350	character-supplement,cns11643
 `j	焑	-3.350	character-supplement,cns11643
 H:	焑	-3.351	character-supplement,unihan
-z0	焒	-3.350	character-supplement,cns11643
 :P	焒	-3.351	character-supplement,unihan
 0\	焹	-3.350	character-supplement,cns11643
 <k	焹	-3.351	character-supplement,unihan
 Ck	焻	-3.350	character-supplement,cns11643
 tO	焽	-3.350	character-supplement,cns11643
-]]	焽	-3.351	character-supplement,unihan
 >i	焾	-3.350	character-supplement,cns11643
 ^Y	焾	-3.351	character-supplement,unihan
 n1	煱	-3.350	character-supplement,cns11643

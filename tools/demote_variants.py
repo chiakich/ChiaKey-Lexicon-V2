@@ -2,6 +2,7 @@
 # (2026-12-12 user rule): a variant that outscores the lowest Big5 single is moved just below it,
 # keeping the variants' own order. The characters of character-supplements.tsv go between the two, and
 # lose their bigrams: unseen ones get a floor above seen rare ones (屗 would replace 顢 for ㄇㄢ).
+# Even the ones in real use: with their bigrams, 瓩 took 千克 and 磘 took 瓦窯.
 #   demote_variants.py DB
 import sys, os, sqlite3, collections
 var = set()

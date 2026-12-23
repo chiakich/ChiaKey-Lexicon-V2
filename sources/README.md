@@ -13,7 +13,7 @@
 | `keykey-boneyard-bootstrap`、`keykey-punctuations-cin` | 5,541 | Yahoo! KeyKey（經 vChewing KeyKey-Boneyard） | BSD-3-Clause（[全文](licenses/yahoo-keykey.BSD-3-Clause.txt)） |
 | `bpmf-ext-cin` | 12,916 | KeyKey Boneyard `bpmf-ext.cin` | 公有領域（[說明](licenses/bpmf-ext-cin.public-domain.txt)） |
 | `reading-supplements` | 18,376 | 教育部《重編國語辭典修訂本》讀音 | CC BY-ND 3.0 TW，姓名標示：中華民國教育部 |
-| `character-supplements` | 368 | 原本沒有讀音的字。讀音取自全字庫（2026-08-05 版 `Properties.zip`）；全字庫沒有或不同的，另列 Unihan 的國語讀音（經 macOS 內建資料取得），「嫑」的 ㄅㄧㄠˊ 取自 Wiktionary。建置時一律排在同音的原有繁體字後面 | 全字庫：政府資料開放授權條款第 1 版，姓名標示：數位發展部；Unihan：Unicode License v3 |
+| `character-supplements` | 365 | 原本沒有讀音的字。讀音取自全字庫（2026-08-05 版 `Properties.zip`）；全字庫沒有，或 Unihan 的國語讀音帶聲調且與它不同的，另列 Unihan（經 macOS 內建資料取得），「嫑」的 ㄅㄧㄠˊ 取自 Wiktionary。建置時排在同音的原有繁體字後面 | 全字庫：政府資料開放授權條款第 1 版，姓名標示：數位發展部；Unihan：[Unicode License v3](licenses/unicode.Unicode-3.0.txt) |
 | `chiaki-*`、`*-policy`、`generated-character-phrase-evidence` | 15,722 | 本專案 | CC BY 4.0 |
 
 ## engine/：引擎用的表

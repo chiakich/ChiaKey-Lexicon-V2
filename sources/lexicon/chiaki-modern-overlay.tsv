@@ -130,6 +130,7 @@ H0EM	丕平	-3.424255	manual,corpus-verified
 0_ecg6	世界杯	-1.580638	manual,corpus-verified
 0_afPYIY	世貿展覽	-1.486924	chiaki-synthetic-overlay,reviewed,gpt-5.5-synthetic,synthetic-taiwan-internet-usage
 0_O@ad	世足賽	-2.1	manual
+68	嫑	-3.352	manual,character-supplement
 =MWk	丞相	-1.149748	manual,frequency-review,multichar-homophone-rerank
 SlIP?1	並把它	-2.843102	generated,pronoun-order,it-below-he
 9>?04W	中之島	-2.228257	manual,reviewed,japan-travel
@@ -4675,6 +4676,7 @@ ac:L	烈陽	-3.0	chiaki-synthetic-overlay,reviewed,gpt-5.5-synthetic,synthetic-t
 9Ws\;:	烤餅乾	-1.891489	chiaki-synthetic-overlay,reviewed,single-char-collocation
 9Wh<4L	烤香腸	-1.891489	chiaki-synthetic-overlay,reviewed,single-char-collocation
 9W[L	烤黃	-1.891489	chiaki-synthetic-overlay,reviewed,single-char-collocation
+PG	嫑	-3.351	manual,character-supplement
 i=	烴	-1.6073434999999998	polyphone-reading-weight,vanguard-fixed-anchor
 {hTO	焊死	-2.723421	unreviewed
 VedRdR	焙可可	-2.48285	chiaki-synthetic-overlay,reviewed,single-char-collocation
@@ -7700,6 +7702,7 @@ H0=_0\	霹靂網	-1.925721	chiaki-synthetic-overlay,reviewed,gpt-5.5-synthetic,s
 KM:j	靈櫬	-3.0	chiaki-synthetic-overlay,reviewed,gpt-5.5-synthetic,synthetic-taiwan-daily-usage
 KMK_	靈物	-3.0	chiaki-synthetic-overlay,reviewed,gpt-5.5-synthetic,synthetic-taiwan-daily-usage
 KM:hC:	靈鷲山	-3.303496	manual,corpus-verified
+fG	嫑	-3.35	manual,character-supplement
 p=lI	青函	-2.183674	manual,reviewed,japan-travel
 p=ok=f	青創會	-2.405936	chiaki-synthetic-overlay,reviewed,gpt-5.5-synthetic,synthetic-taiwan-internet-usage
 p=nk	青壯	-3.0	chiaki-synthetic-overlay,reviewed,gpt-5.5-synthetic,synthetic-taiwan-daily-usage
@@ -8080,6 +8083,7 @@ tA	麼	-1.378338	polyphone-reading-weight,vanguard-fixed-anchor
 [L];oTOd	黃金買賣	-1.213871	chiaki-synthetic-overlay,reviewed,gpt-5.5-synthetic,synthetic-taiwan-internet-usage
 [LA:	黃霑	-3.127439	manual,corpus-verified
 }?lZ	黎錦	-3.327294	manual,corpus-verified
+}g	孧	-3.35	manual,character-supplement
 ~Inq	黏得	-3.747036	generated,compositional-cap,homophone-collision
 ~I~@	黏牙	-3.0	chiaki-synthetic-overlay,reviewed,gpt-5.5-synthetic,synthetic-taiwan-daily-usage
 ~Inq	黏的	-3.697036	generated,compositional-cap,homophone-collision

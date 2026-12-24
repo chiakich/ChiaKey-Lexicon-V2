@@ -24,15 +24,15 @@ if [ "$F3" = 1 ]; then
   for f in "$CHARS" "$TRIGRAMS"; do
     [ -s "$f" ] || { echo "format 3 needs $f (build.sh writes it from tri-*.tsv counts)" >&2; exit 1; }
   done
-  [ -f "$SRC/Frameworks/Manjusri/Tools/ContextStoreTool.cpp" ] \
+  [ -f "$SRC/Frameworks/Senshu/Tools/ContextStoreTool.cpp" ] \
     || { echo "the engine at $ENGINE_REPO has no ContextStoreTool; format 3 needs a newer engine.lock" >&2; exit 1; }
 fi
 T="$(mktemp -d)"; trap 'rm -rf "$T"' EXIT
 tool() {
   ${CXX:-clang++} -std=c++17 -O2 -DOV_USE_SQLITE \
     -I"$SRC/Frameworks/HeaderShims" -I"$SRC/Frameworks/OpenVanilla/Headers" \
-    -I"$SRC/Frameworks/PlainVanilla/Headers" -I"$SRC/Frameworks/Manjusri/Headers" \
-    "$SRC/Frameworks/Manjusri/Tools/$1.cpp" -lsqlite3 -o "$T/$1"
+    -I"$SRC/Frameworks/PlainVanilla/Headers" -I"$SRC/Frameworks/Senshu/Headers" \
+    "$SRC/Frameworks/Senshu/Tools/$1.cpp" -lsqlite3 -o "$T/$1"
 }
 tool BigramStoreTool
 [ "$F3" = 1 ] && tool ContextStoreTool

@@ -45,6 +45,7 @@ tools/package.sh k10s3 2026.12.1 out/pkg                     # 打包成 format 
 | `corpus/local/` | 語料清單與爬蟲（不進版控） |
 | `eval/` | 評分；`probe.tsv` 是公開的探測句，`acceptance/` 是發佈前驗收句，其他測試集在 ChiaKey 的 `tmp/` |
 | `stats.lock` | 建置用的統計包版本 |
+| `chewing-lm.lock` | 建置用的 libchewing 語言模型版本 |
 
 ## 授權
 

@@ -187,6 +187,11 @@ if policy:
             lrow[rv] = lrow[rb] - 0.3; prob[(w, q)] = 10 ** lrow[rv]; demoted += 1
     print("variant policy: demoted", demoted, "left to usage", kept_usage, flush=True)
 
+# The symbol table (Ctrl+0) is browsed, so it keeps its source order: word scores put 卅 and 十
+# before 、 and tied every unseen symbol.
+table = sorted((r for r in rows if r[1] == '_punctuation_list'), key=lambda r: (-r[3], r[0]))
+for i, (rid, q, w, p) in enumerate(table): lrow[rid] = -8.0 - 1e-4 * i
+
 # Candidates added to punctuation keys go after the existing ones in file order. They stay out of
 # the rescoring above, which would tie these unseen symbols and move their symbol-table rows.
 pext = {}

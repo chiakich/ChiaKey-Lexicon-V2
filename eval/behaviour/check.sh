@@ -14,6 +14,8 @@ for l in open(sys.argv[1] + '/eval/behaviour/must-pass.tsv', encoding='utf-8'):
     r, e = l.rstrip('\n').split('\t')[:2]
     out.write(' '.join(bpmf.syllable(s) for s in r.split()) + '\t' + e + '\t0\n')
 P
+marks="$(sqlite3 "$LEX" "select group_concat(current, '') from (select current from unigrams where qstring = '_punctuation_list' order by probability desc, rowid limit 8)")"
+[ "$marks" = "，、。．；：？！" ] || { echo "the symbol table no longer starts with the common marks: $marks" >&2; exit 1; }
 LP="$(awk -F'\t' '$1=="phrase_length_bonus"{print $2}' "$ROOT/sources/parameters.tsv")"
 args=(--gold "$T/gold.tsv" --lexicon "$LEX" --length-prior "$LP" --mismatches "$T/miss.tsv")
 [ -n "$STORE" ] && args+=(--bigram-store "$STORE")

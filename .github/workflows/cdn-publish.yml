@@ -20,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Mirror to R2
+        id: mirror
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ inputs.version || github.event.release.tag_name }}
@@ -75,3 +76,21 @@ jobs:
             r2 "f$f/manifest.json.sig" "pkg/manifest-f$f.json.sig" application/octet-stream "no-cache"
             echo "Mirrored $VERSION to https://cdn.chiaki.ch/chiakey/lexicon-v2/f$f/" >> "$GITHUB_STEP_SUMMARY"
           done
+          echo "formats=$formats" >> "$GITHUB_OUTPUT"
+      # The new version is already live from here on, so nothing below may fail the run.
+      - uses: actions/checkout@v7
+        if: ${{ steps.mirror.outputs.formats != '' }}
+        continue-on-error: true
+        timeout-minutes: 5
+      - name: Prune old versions from R2
+        if: ${{ steps.mirror.outputs.formats != '' }}
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          VERSION: ${{ inputs.version || github.event.release.tag_name }}
+          FORMATS: ${{ steps.mirror.outputs.formats }}
+          R2_S3_ENDPOINT: ${{ secrets.R2_S3_ENDPOINT }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: bash tools/prune_cdn.sh || { echo "::warning::CDN cleanup failed; old versions are still stored"; exit 1; }
